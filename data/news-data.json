@@ -1,11 +1,12 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-11-28T11:59:38.307Z",
+  "updated": "2026-11-28T19:54:47.497Z",
   "counts": {
-    "news": 37,
+    "news": 35,
+    "injury": 1,
     "offfield": 8,
-    "preview": 2,
-    "celebration": 1
+    "celebration": 2,
+    "preview": 2
   },
   "items": [
     {
@@ -24,7 +25,7 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 201
+      "score": 190
     },
     {
       "id": "50610076",
@@ -42,35 +43,71 @@
       "players": [
         "Harry Kane"
       ],
-      "score": 165
+      "score": 154
     },
     {
-      "id": "50619950",
-      "headline": "Transfer rumors, news: Manchester United's Bruno Fernandes still eyeing way out",
-      "description": "Manchester United captain Bruno Fernandes is still considering his options despite his contract extension. Transfer Talk has the latest.",
-      "published": "2026-11-28T09:57:13Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50619950/transfer-rumors-news-fernandes-manchester-united",
-      "image": "https://a.espncdn.com/photo/2026/1107/r1742541_1296x729_16-9.jpg",
-      "byline": "ESPN",
+      "id": "50622565",
+      "headline": "Scott Parker claims first West Ham win despite Jarrod Bowen injury",
+      "description": "West Ham overcame the worrying loss of talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under new manager Scott Parker.",
+      "published": "2026-11-28T17:36:45Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622565/scott-parker-west-ham-jarrod-bowen-injury",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752509_1148x646_16-9.jpg",
+      "byline": "PA",
+      "kind": "injury",
+      "kindLabel": "Injury",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Jarrod Bowen",
+        "Lionel Messi"
+      ],
+      "score": 144
+    },
+    {
+      "id": "50622757",
+      "headline": "'Keep our home, not our owners' - Man United fans protest during Brentford loss",
+      "description": "Manchester United fans continued to express anger at the ownership and plans to demolish Old Trafford as team lose to Brentford.",
+      "published": "2026-11-28T18:03:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622757/manchester-united-fan-protest-brentford-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752521_1296x729_16-9.jpg",
+      "byline": "ESPN News Services",
       "kind": "offfield",
       "kindLabel": "Off the field",
       "teams": [
         "Argentina"
       ],
       "players": [
-        "Bruno Fernandes",
         "Lionel Messi"
       ],
       "score": 142
     },
     {
-      "id": "50388883",
-      "headline": "Every eliminated MLS team: What worked and what didn't in 2026, what needs improving in 2027?",
-      "description": "After every team in MLS is eliminated from postseason contention, ESPN details the best and worst of their seasons, and their priorities for 2027.",
-      "published": "2026-11-28T11:21:39Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752364_1296x729_16-9.jpg",
-      "byline": "Ryan Rosenblatt",
+      "id": "50621721",
+      "headline": "Man United's dreadful defence breaks unwanted Premier League record",
+      "description": "Manchester United have become the first side in history to concede two or more goals in seven successive halves of Premier League football.",
+      "published": "2026-11-28T17:30:36Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50621721/man-united-brentford-premier-league-record",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752459_1296x729_16-9.jpg",
+      "byline": "Jamie Barton",
+      "kind": "celebration",
+      "kindLabel": "Celebration",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 136
+    },
+    {
+      "id": "50623135",
+      "headline": "Barnet boss hammers his player for 'chatting,' says 'I can't rely on him'",
+      "description": "Barnet manager Dean Brennan branded his team's performance \"abysmal\" as he let the expletives fly after a 2-1 defeat against Rochdale at Spotland.",
+      "published": "2026-11-28T18:38:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50623135/dean-brennan-barnet-romoney-crichlow",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752535_1296x729_16-9.jpg",
+      "byline": "PA",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
@@ -79,35 +116,15 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 132
+      "score": 131
     },
     {
-      "id": "50620227",
-      "headline": "Matildas take a 3-1 win in Canberra",
-      "description": "Steph Catley and Caitlin Foord steer Australia to a 3-1 win as they take out the first of two friendlies against Colombia.",
-      "published": "2026-11-28T11:04:48Z",
-      "url": "https://www.espn.com/video/clip/_/id/50620227/matildas-take-3-1-win-canberra",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_Soccer_HIGHLIGHT_Matildas_take_a_3_1_win_in_Canberra_20261128_AUS/dm_261128_Soccer_HIGHLIGHT_Matildas_take_a_3_1_win_in_Canberra_20261128_AUS.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina",
-        "Australia",
-        "Colombia"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 132
-    },
-    {
-      "id": "50620092",
-      "headline": "Brook nets a beautiful curler against the Mariners",
-      "description": "Lachie Brook scores a long-range stunner for Auckland FC against the Central Coast Mariners.",
-      "published": "2026-11-28T10:10:32Z",
-      "url": "https://www.espn.com/video/clip/_/id/50620092/brook-nets-beautiful-curler-mariners",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_Soccer_HIGHLIGHT_Brook_nets_a_beautiful_curler_against_the_Mariners_20261128_AUS/dm_261128_Soccer_HIGHLIGHT_Brook_nets_a_beautiful_curler_against_the_Mariners_20261128_AUS.jpg",
+      "id": "50623297",
+      "headline": "Pochettino admits Man United's confidence is low after 'painful' defeat vs. Brentford",
+      "description": "Manchester United head coach Mauricio Pochettino reacts to their 4-0 home defeat to Brentford in the Premier League.",
+      "published": "2026-11-28T18:38:07Z",
+      "url": "https://www.espn.com/video/clip/_/id/50623297/pochettino-admits-man-united-confidence-low-painful-defeat-vs-brentford",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_press_conference_Pochettino_admits_Man_UnitedE28099s_confidence_is_low_after_painful_defeat_vs/dm_261128_COM_SOC_press_conference_Pochettino_admits_Man_UnitedE28099s_confidence_is_low_after_painful_defeat_vs.jpg",
       "byline": null,
       "kind": "news",
       "kindLabel": "News",
@@ -117,54 +134,52 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 130
+      "score": 131
     },
     {
-      "id": "50618473",
-      "headline": "The USWNT is going to the World Cup. Now the real work begins",
-      "description": "The U.S. women's national team's 8-0 demolition of El Salvador on Friday clinched its place in next summer's World Cup, but qualifying was the easy part.",
-      "published": "2026-11-28T09:52:14Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50618473/uswnt-qualify-womens-world-cup",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752335_1296x729_16-9.jpg",
-      "byline": "Jeff Kassouf",
+      "id": "50622950",
+      "headline": "Youri Tielemans denies Man United mentality problem after heavy Brentford loss",
+      "description": "Youri Tielemans has denied that there is a mentality problem in the dressing room after Manchester United slumped to another 4-0 defeat at home to Brentford on Saturday.",
+      "published": "2026-11-28T18:36:07Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622950/youri-tielemans-man-united-brentford",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752531_1296x729_16-9.jpg",
+      "byline": "Jamie Barton",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
-        "Argentina",
-        "USA"
+        "Argentina"
+      ],
+      "players": [
+        "Youri Tielemans",
+        "Lionel Messi"
+      ],
+      "score": 131
+    },
+    {
+      "id": "50622501",
+      "headline": "Manchester United have the worst defense in Europe's top five leagues",
+      "description": "After 18 matches this season in all competitions, Manchester United have conceded 40 goals. No other team in Europe's top five leagues can match that.",
+      "published": "2026-11-28T18:18:30Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752454_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
       ],
       "players": [
         "Lionel Messi"
       ],
-      "score": 130
+      "score": 131
     },
     {
-      "id": "50620057",
-      "headline": "Hot start in Canberra as the Matildas and Colombia trade goals",
-      "description": "Alanna Kennedy scores first for Australia following a beautiful team move before Linda Caicedo equalises with a lovely solo effort.",
-      "published": "2026-11-28T09:47:25Z",
-      "url": "https://www.espn.com/video/clip/_/id/50620057/hot-start-canberra-matildas-colombia-trade-goals",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_Soccer_HIGHLIGHT_Hot_start_in_Canberra_as_the_Matildas_and_Colombia_trade_goals_20261128_AUS/dm_261128_Soccer_HIGHLIGHT_Hot_start_in_Canberra_as_the_Matildas_and_Colombia_trade_goals_20261128_AUS.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina",
-        "Australia",
-        "Colombia"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 130
-    },
-    {
-      "id": "50619993",
-      "headline": "Igor Jesus nets beauty against Cheslea",
-      "description": "Igor Jesus scores a goal-of-the-year contender for Nottingham Forest in a 3-2 win over Chelsea.",
-      "published": "2026-11-28T09:41:32Z",
-      "url": "https://www.espn.com/video/clip/_/id/50619993/igor-jesus-nets-beauty-cheslea",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_Soccer_HIGHLIGHT_Igor_Jesus_nets_beauty_against_Cheslea_20261128_AUS/dm_261128_Soccer_HIGHLIGHT_Igor_Jesus_nets_beauty_against_Cheslea_20261128_AUS.jpg",
+      "id": "50622715",
+      "headline": "Hislop: Man United don't have the grit for a relegation fight",
+      "description": "Shaka Hislop discusses Manchester United's performance after their 4-0 loss to Brentford.",
+      "published": "2026-11-28T17:56:38Z",
+      "url": "https://www.espn.com/video/clip/_/id/50622715/man-united-grit-relegation-fight",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Hislop_Man_United_don_have_the_grit_for_a_relegation_fight_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Hislop_Man_United_don_have_the_grit_for_a_relegation_fight_20261128_GLOBAL.jpg",
       "byline": null,
       "kind": "news",
       "kindLabel": "News",
@@ -190,7 +205,7 @@
         "Japan"
       ],
       "players": [],
-      "score": 85
+      "score": 73
     },
     {
       "id": "50587357",
@@ -832,20 +847,6 @@
       ],
       "players": [],
       "score": 10
-    },
-    {
-      "id": "50529522",
-      "headline": "FIFA confirms Infantino rivals as Diallo, Tashima for 2027 election",
-      "description": "FIFA has named Philippe Diallo and Kohzo Tashima as Gianni Infantino's rivals in next year's presidential election.",
-      "published": "2026-11-19T17:03:59Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50529522/fifa-gianni-infantino-phillipe-diallo-kohzo-tashima",
-      "image": "https://a.espncdn.com/photo/2026/1110/r1743884_1296x729_16-9.jpg",
-      "byline": "ESPN News Services",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [],
-      "players": [],
-      "score": 6
     }
   ]
 }
