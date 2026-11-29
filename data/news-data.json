@@ -1,12 +1,11 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-11-28T19:54:47.497Z",
+  "updated": "2026-11-29T01:03:23.931Z",
   "counts": {
-    "news": 35,
-    "injury": 1,
-    "offfield": 8,
-    "celebration": 2,
-    "preview": 2
+    "news": 37,
+    "preview": 3,
+    "offfield": 7,
+    "celebration": 1
   },
   "items": [
     {
@@ -25,7 +24,7 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 190
+      "score": 182
     },
     {
       "id": "50610076",
@@ -43,71 +42,58 @@
       "players": [
         "Harry Kane"
       ],
-      "score": 154
+      "score": 146
     },
     {
-      "id": "50622565",
-      "headline": "Scott Parker claims first West Ham win despite Jarrod Bowen injury",
-      "description": "West Ham overcame the worrying loss of talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under new manager Scott Parker.",
-      "published": "2026-11-28T17:36:45Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622565/scott-parker-west-ham-jarrod-bowen-injury",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752509_1148x646_16-9.jpg",
-      "byline": "PA",
-      "kind": "injury",
-      "kindLabel": "Injury",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Jarrod Bowen",
-        "Lionel Messi"
-      ],
-      "score": 144
-    },
-    {
-      "id": "50622757",
-      "headline": "'Keep our home, not our owners' - Man United fans protest during Brentford loss",
-      "description": "Manchester United fans continued to express anger at the ownership and plans to demolish Old Trafford as team lose to Brentford.",
-      "published": "2026-11-28T18:03:44Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622757/manchester-united-fan-protest-brentford-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752521_1296x729_16-9.jpg",
-      "byline": "ESPN News Services",
-      "kind": "offfield",
-      "kindLabel": "Off the field",
+      "id": "50625823",
+      "headline": "Did José Mourinho get the lineup wrong for Real Madrid?",
+      "description": "The ESPN FC crew discuss Real Madrid's 2-1 loss to Deportivo Alavés in LaLiga.",
+      "published": "2026-11-28T22:33:37Z",
+      "url": "https://www.espn.com/video/clip/_/id/50625823/did-jose-mourinho-get-lineup-wrong-real-madrid",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Did_Jose_Mourinho_get_the_lineup_wrong_for_Real_Madrid_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Did_Jose_Mourinho_get_the_lineup_wrong_for_Real_Madrid_20261128_GLOBAL.jpg",
+      "byline": null,
+      "kind": "preview",
+      "kindLabel": "Match preview",
       "teams": [
         "Argentina"
       ],
       "players": [
         "Lionel Messi"
       ],
-      "score": 142
+      "score": 138
     },
     {
-      "id": "50621721",
-      "headline": "Man United's dreadful defence breaks unwanted Premier League record",
-      "description": "Manchester United have become the first side in history to concede two or more goals in seven successive halves of Premier League football.",
-      "published": "2026-11-28T17:30:36Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50621721/man-united-brentford-premier-league-record",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752459_1296x729_16-9.jpg",
-      "byline": "Jamie Barton",
-      "kind": "celebration",
-      "kindLabel": "Celebration",
+      "id": "50626629",
+      "headline": "Philadelphia Union vs. New England Revolution - Game Highlights",
+      "description": "Watch the Game Highlights from Philadelphia Union vs. New England Revolution, 11/28/2026",
+      "published": "2026-11-29T00:20:19Z",
+      "url": "https://www.espn.com/video/clip/_/id/50626629/philadelphia-union-vs-new-england-revolution-game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/44fd8ebf-91fc-4078-b53e-0146f1c93b49/44fd8ebf-91fc-4078-b53e-0146f1c93b49.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
       "teams": [
-        "Argentina"
+        "Argentina",
+        "England"
       ],
       "players": [
+        "Matt Turner",
+        "Luca Langoni",
+        "Frankie Westfield",
+        "Bruno Damiani",
+        "Milan Iloski",
         "Lionel Messi"
       ],
-      "score": 136
+      "score": 132
     },
     {
-      "id": "50623135",
-      "headline": "Barnet boss hammers his player for 'chatting,' says 'I can't rely on him'",
-      "description": "Barnet manager Dean Brennan branded his team's performance \"abysmal\" as he let the expletives fly after a 2-1 defeat against Rochdale at Spotland.",
-      "published": "2026-11-28T18:38:44Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50623135/dean-brennan-barnet-romoney-crichlow",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752535_1296x729_16-9.jpg",
-      "byline": "PA",
+      "id": "50626826",
+      "headline": "Ramón Sosa scores the winner as Palmeiras secure fourth Copa Libertadores crown",
+      "description": "A surprise starter delivered the winner as Palmeiras beat Estudiantes 1-0 to claim their fourth Copa Libertadores title.",
+      "published": "2026-11-28T23:58:25Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50626826/ramon-sosa-palmeiras-copa-libertadores-crown",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752731_1296x729_16-9.jpg",
+      "byline": "AP",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
@@ -119,12 +105,32 @@
       "score": 131
     },
     {
-      "id": "50623297",
-      "headline": "Pochettino admits Man United's confidence is low after 'painful' defeat vs. Brentford",
-      "description": "Manchester United head coach Mauricio Pochettino reacts to their 4-0 home defeat to Brentford in the Premier League.",
-      "published": "2026-11-28T18:38:07Z",
-      "url": "https://www.espn.com/video/clip/_/id/50623297/pochettino-admits-man-united-confidence-low-painful-defeat-vs-brentford",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_press_conference_Pochettino_admits_Man_UnitedE28099s_confidence_is_low_after_painful_defeat_vs/dm_261128_COM_SOC_press_conference_Pochettino_admits_Man_UnitedE28099s_confidence_is_low_after_painful_defeat_vs.jpg",
+      "id": "50626435",
+      "headline": "José Mourinho defends Vinícius Júnior after difficult reception from Real Madrid fans",
+      "description": "José Mourinho urged journalists not to \"invent\" stories about Vinícius Júnior after he was whistled by fans.",
+      "published": "2026-11-28T23:38:26Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50626435/jose-mourinho-vinicius-junior-real-madrid-alaves",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752719_1296x729_16-9.jpg",
+      "byline": "Alex Kirkland",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Vinícius Júnior",
+        "Arda Güler",
+        "Lionel Messi"
+      ],
+      "score": 131
+    },
+    {
+      "id": "50626133",
+      "headline": "Burley: Man United players are weak",
+      "description": "Craig Burley discusses Manchester United's 4-0 loss to Brentford in the Premier League.",
+      "published": "2026-11-28T23:07:10Z",
+      "url": "https://www.espn.com/video/clip/_/id/50626133/man-united-players-weak",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Burley_Man_United_players_are_weak_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Burley_Man_United_players_are_weak_20261128_GLOBAL.jpg",
       "byline": null,
       "kind": "news",
       "kindLabel": "News",
@@ -134,52 +140,15 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 131
+      "score": 130
     },
     {
-      "id": "50622950",
-      "headline": "Youri Tielemans denies Man United mentality problem after heavy Brentford loss",
-      "description": "Youri Tielemans has denied that there is a mentality problem in the dressing room after Manchester United slumped to another 4-0 defeat at home to Brentford on Saturday.",
-      "published": "2026-11-28T18:36:07Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622950/youri-tielemans-man-united-brentford",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752531_1296x729_16-9.jpg",
-      "byline": "Jamie Barton",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Youri Tielemans",
-        "Lionel Messi"
-      ],
-      "score": 131
-    },
-    {
-      "id": "50622501",
-      "headline": "Manchester United have the worst defense in Europe's top five leagues",
-      "description": "After 18 matches this season in all competitions, Manchester United have conceded 40 goals. No other team in Europe's top five leagues can match that.",
-      "published": "2026-11-28T18:18:30Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752454_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 131
-    },
-    {
-      "id": "50622715",
-      "headline": "Hislop: Man United don't have the grit for a relegation fight",
-      "description": "Shaka Hislop discusses Manchester United's performance after their 4-0 loss to Brentford.",
-      "published": "2026-11-28T17:56:38Z",
-      "url": "https://www.espn.com/video/clip/_/id/50622715/man-united-grit-relegation-fight",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Hislop_Man_United_don_have_the_grit_for_a_relegation_fight_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Hislop_Man_United_don_have_the_grit_for_a_relegation_fight_20261128_GLOBAL.jpg",
+      "id": "50626046",
+      "headline": "Leboeuf: There are no leaders stepping up at Chelsea",
+      "description": "Frank Leboeuf discusses what needs to change at Chelsea after their 3-2 loss to Nottingham Forest in the Premier League.",
+      "published": "2026-11-28T23:06:52Z",
+      "url": "https://www.espn.com/video/clip/_/id/50626046/there-no-leaders-stepping-chelsea",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Leboeuf_There_are_no_leaders_stepping_up_at_Chelsea_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Leboeuf_There_are_no_leaders_stepping_up_at_Chelsea_20261128_GLOBAL.jpg",
       "byline": null,
       "kind": "news",
       "kindLabel": "News",
@@ -187,6 +156,45 @@
         "Argentina"
       ],
       "players": [
+        "Lionel Messi"
+      ],
+      "score": 130
+    },
+    {
+      "id": "50600616",
+      "headline": "Matildas overcome Colombia, but defending pace is a concern heading into the World Cup",
+      "description": "The Matildas banked a nice win over Colombia on Saturday, but the class of Linda Caicedo put a spotlight on Australia's backline.",
+      "published": "2026-11-28T22:54:08Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50600616/matildas-beat-colombia-womens-world-cup-defending-concern",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752686_1296x729_16-9.jpg",
+      "byline": "Marissa Lordanic",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina",
+        "Australia",
+        "Colombia"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 130
+    },
+    {
+      "id": "50625979",
+      "headline": "Arsenal's Mikel Arteta hails impact of 'phenomenal' Ezri Konsa",
+      "description": "Ezri Konsa still has another level to reach following his exceptional start to life at Arsenal, Mikel Arteta believes.",
+      "published": "2026-11-28T22:49:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50625979/arsenal-mikel-arteta-ezri-konsa",
+      "image": "https://a.espncdn.com/photo/2026/1124/r1750743_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Ezri Konsa",
         "Lionel Messi"
       ],
       "score": 130
@@ -205,7 +213,7 @@
         "Japan"
       ],
       "players": [],
-      "score": 73
+      "score": 70
     },
     {
       "id": "50587357",
