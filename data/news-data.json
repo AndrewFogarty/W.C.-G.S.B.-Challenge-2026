@@ -1,20 +1,85 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-05T11:49:15.489Z",
+  "updated": "2026-12-05T19:34:56.054Z",
   "counts": {
-    "preview": 3,
-    "offfield": 8,
-    "news": 36,
+    "offfield": 7,
+    "preview": 5,
+    "news": 35,
     "celebration": 1
   },
   "items": [
     {
+      "id": "50691496",
+      "headline": "Man United arrive late at Old Trafford for Coventry clash after fan protest",
+      "description": "Manchester United players and staff arrived at Old Trafford more than two hours late after a fan protest stopped the team from leaving its training base ahead of the Premier League fixture against Coventry.",
+      "published": "2026-12-05T18:08:22Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755902_1296x729_16-9.jpg",
+      "byline": "Rob Dawson",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 143
+    },
+    {
+      "id": "50692410",
+      "headline": "How Man United fans delayed game vs. Coventry and why they are protesting",
+      "description": "A group of Man United fans tried to stop their team from reaching Old Trafford to face Coventry City in the Premier League. Here's why they were protesting.",
+      "published": "2026-12-05T18:57:28Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50692410/man-united-fan-protests-glazers-coventry-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755891_1296x729_16-9.jpg",
+      "byline": "Rob Dawson and Mark Ogden",
+      "kind": "preview",
+      "kindLabel": "Match preview",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 141
+    },
+    {
+      "id": "50692152",
+      "headline": "South Africa vs. Uzbekistan - Banyana Banyana advance in intercontinental Women's World Cup qualifiers",
+      "description": "Banyana Banyana face Uzbekistan on Saturday in their last preliminary round game of the FIFA Women's World Cup Intercontinental Qualifying Playoffs.",
+      "published": "2026-12-05T18:54:34Z",
+      "url": "https://www.espn.com/espn/story/_/id/50692152/south-africa-vs-uzbekistan-banyana-banyana-advance-intercontinental-women-world-cup-qualifiers",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755885_1296x729_16-9.jpg",
+      "byline": "Leonard Solms",
+      "kind": "preview",
+      "kindLabel": "Match preview",
+      "teams": [
+        "Argentina",
+        "South Africa",
+        "Uzbekistan"
+      ],
+      "players": [
+        "Thembi Kgatlana",
+        "Ronnel Donnelly",
+        "Linda Motlhalo",
+        "Refiloe Jane",
+        "Bongeka Gamede",
+        "Amogelang Motau",
+        "Kaylin Swart",
+        "Hildah Magaia",
+        "Kebotseng Moletsane",
+        "Lionel Messi"
+      ],
+      "score": 141
+    },
+    {
       "id": "50677506",
-      "headline": "Premier League live updates: Chelsea welcome Liverpool in early match",
-      "description": "Chelsea take on Liverpool, while Mauricio Pochettino seeks his first win as Manchester United coach in a busy Saturday of Premier League action.",
-      "published": "2026-12-05T11:31:33Z",
+      "headline": "Premier League recap: Man United earn crucial win after fan protests",
+      "description": "Manchester United's clash with Coventry was delayed over fan protests at the club's training ground.",
+      "published": "2026-12-05T18:38:45Z",
       "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755823_1296x729_16-9.jpg",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755948_1296x729_16-9.jpg",
       "byline": "ESPN",
       "kind": "preview",
       "kindLabel": "Match preview",
@@ -24,26 +89,98 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 142
+      "score": 141
     },
     {
-      "id": "50690750",
-      "headline": "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
-      "description": "Bayern Munich remain keen on signing Liverpool teenager Rio Ngumoha. Transfer Talk has the latest.",
-      "published": "2026-12-05T09:44:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755808_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "offfield",
-      "kindLabel": "Off the field",
+      "id": "50678266",
+      "headline": "Man United record much-needed win over Coventry after day of fan protests",
+      "description": "Manchester United completed a remarkable escape to victory as Mauricio Pochettino's side overcame a protesters' blockade and Coventry on their way to a vital 3-1 win in Saturday's heavily delayed Old Trafford fixture.",
+      "published": "2026-12-05T18:48:56Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879210",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755969_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "news",
+      "kindLabel": "News",
       "teams": [
         "Argentina"
       ],
       "players": [
-        "Rio Ngumoha",
         "Lionel Messi"
       ],
-      "score": 142
+      "score": 132
+    },
+    {
+      "id": "50693190",
+      "headline": "José Mourinho on Endrick reports: Real Madrid players not looking to leave",
+      "description": "José Mourinho has insisted that \"none\" of his Real Madrid players want to leave in January, after reports this week that Endrick had informed the club of his wish to depart in the winter window.",
+      "published": "2026-12-05T17:51:51Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50693190/jose-mourinho-endrick-real-madrid-la-liga",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755936_1296x729_16-9.jpg",
+      "byline": "Alex Kirkland",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Endrick",
+        "Lionel Messi"
+      ],
+      "score": 130
+    },
+    {
+      "id": "50693083",
+      "headline": "What could have been: Xabi Alonso enjoys Chelsea high at the hands of Liverpool",
+      "description": "In an alternate universe, Xabi Alonso would've be standing in the Liverpool dugout at Stamford Bridge. Instead, he had his best day yet as Chelsea manager.",
+      "published": "2026-12-05T17:40:14Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50693083/chelsea-liverpool-premier-league-xabi-alonso-iraola",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755926_1296x729_16-9.jpg",
+      "byline": "Beth Lindop",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 130
+    },
+    {
+      "id": "50693161",
+      "headline": "Alonso labels Chelsea's win vs. Liverpool as 'complete'",
+      "description": "Chelsea manager Xabi Alonso has praised their dominant performance against Liverpool in the Premier League.",
+      "published": "2026-12-05T17:35:33Z",
+      "url": "https://www.espn.com/video/clip/_/id/50693161/alonso-labels-chelsea-win-vs-liverpool-complete",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Alonso_labels_ChelseaE28099s_win_vs_Liverpool_as_E28098completeE28099_GLOBAL_2026-12-05/dm_261205_COM_SOC_Analysis_Alonso_labels_ChelseaE28099s_win_vs_Liverpool_as_E28098completeE28099_GLOBAL_2026-12-05.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 130
+    },
+    {
+      "id": "50678896",
+      "headline": "Wrexham held by Norwich in 1-1 draw as Canaries extend unbeaten run",
+      "description": "Norwich stretched their unbeaten run to eight games but were held to a third successive draw as Wrexham battled to a 1-1 stalemate at Carrow Road.",
+      "published": "2026-12-05T17:26:31Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401880118",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755929_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Julián Álvarez"
+      ],
+      "score": 130
     },
     {
       "id": "50675901",
@@ -57,118 +194,7 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 141
-    },
-    {
-      "id": "50687290",
-      "headline": "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
-      "description": "Dan Thomas is joined by Steve Nicol, Shaka Hislop, Nedum Onuoha and Archie Rhind-Tutt to react to Bayern Munich 1-0 victory over Paderborn in the Bundesliga.",
-      "published": "2026-12-04T22:56:01Z",
-      "url": "https://www.espn.com/video/clip/_/id/50687290/do-bayern-need-enter-transfer-market-victory-vs-paderborn",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL/dm_261204_COM_SOC_Analysis_Do_Bayern_need_to_enter_the_transfer_market_despite_victory_vs_Paderborn3F_GLOBAL.jpg",
-      "byline": null,
-      "kind": "offfield",
-      "kindLabel": "Off the field",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 126
-    },
-    {
-      "id": "50689315",
-      "headline": "Hayes stresses USWNT 'still in development' following Jamaica stunner",
-      "description": "U.S. women's national team coach Emma Hayes said her team needs to show resilience against Mexico on Saturday to put the historic 1-0 loss to Jamaica behind them.",
-      "published": "2026-12-05T04:36:48Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50689315/hayes-says-developing-uswnt-ready-rebound-jamaica-shock",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755771_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina",
-        "USA",
-        "Mexico"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 122
-    },
-    {
-      "id": "50688657",
-      "headline": "South Carolina vs. SMU: Game Highlights",
-      "description": "South Carolina vs. SMU: Game Highlights",
-      "published": "2026-12-05T02:24:14Z",
-      "url": "https://www.espn.com/video/clip/_/id/50688657/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/9afc648f-0e11-441d-8043-875006199f86/9afc648f-0e11-441d-8043-875006199f86.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 119
-    },
-    {
-      "id": "50688583",
-      "headline": "Oregon State vs. Indiana: Game Highlights",
-      "description": "Oregon State vs. Indiana: Game Highlights",
-      "published": "2026-12-05T02:09:46Z",
-      "url": "https://www.espn.com/video/clip/_/id/50688583/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/2a439df2-d2e7-4e43-93bf-1c1a25e74dad/2a439df2-d2e7-4e43-93bf-1c1a25e74dad.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 119
-    },
-    {
-      "id": "50687686",
-      "headline": "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
-      "description": "Paris Saint-Germain extended their Ligue 1 winning streak to 10 games with a 2-0 victory at Toulouse on Friday, opening up a nine-point lead at the top.",
-      "published": "2026-12-05T00:38:51Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401876378",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755707_1296x729_16-9.jpg",
-      "byline": "PA",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 116
-    },
-    {
-      "id": "50687523",
-      "headline": "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
-      "description": "Third-choice goalkeeper Sven Ulreich delivered a man-of-the-match performance on a rare start as Bayern Munich earned a hard-fought 1-0 victory against promoted Paderborn on Friday.",
-      "published": "2026-12-04T23:31:35Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755681_1296x729_16-9.jpg",
-      "byline": "ESPN News Services",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Sven Ulreich",
-        "Lionel Messi"
-      ],
-      "score": 115
+      "score": 129
     },
     {
       "id": "50586803",
@@ -184,7 +210,7 @@
         "Australia"
       ],
       "players": [],
-      "score": 87
+      "score": 80
     },
     {
       "id": "47978642",
@@ -825,22 +851,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50237763/premier-league-best-place-develop-japanese-talent",
       "image": "https://a.espncdn.com/photo/2026/0515/r1658476_1296x729_16-9.jpg",
       "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Japan"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50225613",
-      "headline": "Gianni Infantino courts Asian Football Confederation in reelection campaign bid",
-      "description": "Gianni Infantino's campaign for reelection as FIFA president is set to move this week to Japan and a meeting scheduled for Wednesday with the Asian Football Confederation.",
-      "published": "2026-10-20T10:51:10Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50225613/gianni-infantino-asian-football-federations-reelection-campaign-fifa-president",
-      "image": "https://a.espncdn.com/photo/2026/1020/r1733302_1296x729_16-9.jpg",
-      "byline": "Associated Press",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
