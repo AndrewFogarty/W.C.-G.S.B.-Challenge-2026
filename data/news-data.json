@@ -1,80 +1,78 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-06T08:57:20.071Z",
+  "updated": "2026-12-06T17:45:23.704Z",
   "counts": {
-    "news": 39,
+    "injury": 3,
+    "news": 36,
     "offfield": 6,
     "preview": 2,
     "celebration": 1
   },
   "items": [
     {
-      "id": "50699867",
-      "headline": "Takeaways from USWNT's finish at CONCACAF W",
-      "description": "Jeff Kassouf breaks down what USWNT coaches and players are saying after their third-place finish at the CONCACAF W Championship.",
-      "published": "2026-12-06T04:58:15Z",
-      "url": "https://www.espn.com/video/clip/_/id/50699867/takeaways-uswnt-finish-concacaf-w",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_USWNT_Kassouf_ThirdConcacaf/dm_261205_USWNT_Kassouf_ThirdConcacaf.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
+      "id": "50702888",
+      "headline": "Barcelona's Pedri out of Man City Champions League clash with groin injury",
+      "description": "Pedri will miss Barcelona's Champions League game against Manchester City on Tuesday after injuring his groin in Saturday's win over Celta Vigo.",
+      "published": "2026-12-06T16:30:43Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50702888/pedri-miss-barcelona-man-city-champions-league-game",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756338_594x334_16-9.jpg",
+      "byline": "Sam Marsden",
+      "kind": "injury",
+      "kindLabel": "Injury",
       "teams": [
-        "Argentina",
-        "USA"
+        "Argentina"
       ],
       "players": [
+        "Pedri",
         "Lionel Messi"
       ],
-      "score": 127
+      "score": 145
     },
     {
-      "id": "50698825",
-      "headline": "New England Revolution vs. Columbus Crew SC - Game Highlights",
-      "description": "Watch the Game Highlights from New England Revolution vs. Columbus Crew SC, 12/05/2026",
-      "published": "2026-12-06T04:09:45Z",
-      "url": "https://www.espn.com/video/clip/_/id/50698825/new-england-revolution-vs-columbus-crew-sc-game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/97032d3b-ff7e-4fe7-8608-01327f4bc3ad/97032d3b-ff7e-4fe7-8608-01327f4bc3ad.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina",
-        "England"
-      ],
-      "players": [
-        "Carles Gil",
-        "Gonzalo Tapia",
-        "Jack Harrison",
-        "Lionel Messi"
-      ],
-      "score": 126
-    },
-    {
-      "id": "50699273",
-      "headline": "Cornell vs. UCLA: Game Highlights",
-      "description": "Cornell vs. UCLA: Game Highlights",
-      "published": "2026-12-06T03:29:29Z",
-      "url": "https://www.espn.com/video/clip/_/id/50699273/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/8454a7d5-cdd4-428c-b379-76722e02a8e6/8454a7d5-cdd4-428c-b379-76722e02a8e6.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
+      "id": "50678316",
+      "headline": "Sunderland emerge victorious from Tyne-Wear derby again with 1-0 win over 10-man Newcastle",
+      "description": "Regis Le Bris celebrated a hat trick of Tyne-Wear derby victories as his injury-ravaged Sunderland upset the form-book to continue their stranglehold over 10-man Newcastle.",
+      "published": "2026-12-06T16:19:13Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401878748",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756336_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "injury",
+      "kindLabel": "Injury",
       "teams": [
         "Argentina"
       ],
       "players": [
         "Lionel Messi"
       ],
-      "score": 125
+      "score": 145
     },
     {
-      "id": "50698756",
-      "headline": "Gil's late penalty sends Revs past Columbus, to Eastern Conference final",
-      "description": "Carles Gil scored an 89th-minute penalty to send the New England Revolution to the Eastern Conference final after a 2-1 victory over the Columbus Crew.",
-      "published": "2026-12-06T03:21:02Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401937601",
-      "image": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401937601.png?templateId=espn.applewatch.awayhome.1",
-      "byline": "ESPN News Services",
+      "id": "50702448",
+      "headline": "Pochettino blames rushed warm-up after protests for Yoro injury, calls for PL review",
+      "description": "Mauricio Pochettino blamed heavily delayed Manchester United's rushed warm-up for Leny Yoro's injury and called on the Premier League to review associated protocols.",
+      "published": "2026-12-06T15:49:49Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50702448/man-united-leny-yoro-injury-pochettino-protests",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756318_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "injury",
+      "kindLabel": "Injury",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Leny Yoro",
+        "Lionel Messi"
+      ],
+      "score": 144
+    },
+    {
+      "id": "50678182",
+      "headline": "Premier League live updates: Tottenham host Arsenal in North London derby",
+      "description": "One of England's fiercest rivalries resumes as Tottenham Hotspur host Arsenal in the first North London derby of the Premier League season.",
+      "published": "2026-12-06T16:40:43Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50678182/premier-league-live-updates-tottenham-arsenal-north-london-derby",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756349_1296x729_16-9.jpg",
+      "byline": "ESPN",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
@@ -82,18 +80,74 @@
         "England"
       ],
       "players": [
-        "Carles Gil",
         "Lionel Messi"
       ],
-      "score": 125
+      "score": 131
     },
     {
-      "id": "50698520",
-      "headline": "Marshall vs. Kansas City: Game Highlights",
-      "description": "Marshall vs. Kansas City: Game Highlights",
-      "published": "2026-12-06T02:29:22Z",
-      "url": "https://www.espn.com/video/clip/_/id/50698520/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/ba3be343-f0a3-4cf2-a41d-0ad9f31314bd/ba3be343-f0a3-4cf2-a41d-0ad9f31314bd.jpg",
+      "id": "50678314",
+      "headline": "Kenny Tete's late equaliser rescues Fulham as Everton's winless run hits four",
+      "description": "Kenny Tete's first goal in a year salvaged a point for Fulham as Everton's failures at both ends of the pitch saw their winless run extend to four matches after a 2-2 draw.",
+      "published": "2026-12-06T16:32:08Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879212",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756339_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 131
+    },
+    {
+      "id": "50388883",
+      "headline": "Every eliminated MLS team: What worked and what didn't in 2026, what needs improving in 2027?",
+      "description": "After every team in MLS is eliminated from postseason contention, ESPN details the best and worst of their seasons, and their priorities for 2027.",
+      "published": "2026-12-06T16:21:47Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756342_1296x729_16-9.jpg",
+      "byline": "Ryan Rosenblatt",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 131
+    },
+    {
+      "id": "50702260",
+      "headline": "Osasuna vs. Elche - Game Highlights",
+      "description": "Watch the Game Highlights from Osasuna vs. Elche, 12/06/2026",
+      "published": "2026-12-06T15:00:00Z",
+      "url": "https://www.espn.com/video/clip/_/id/50702260/osasuna-vs-elche-game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/3a104a27-e5d4-4ec4-8ce9-d7e28d7572d5/3a104a27-e5d4-4ec4-8ce9-d7e28d7572d5.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Raúl Moro",
+        "Ante Budimir",
+        "Aimar Oroz",
+        "Lionel Messi"
+      ],
+      "score": 129
+    },
+    {
+      "id": "50702197",
+      "headline": "Maresca: Manchester City were 'unlucky' to concede late",
+      "description": "Enzo Maresca reflects on Manchester City's 1-1 draw with Brentford after a late equaliser, following Marc Guehi's clearance error.",
+      "published": "2026-12-06T14:51:34Z",
+      "url": "https://www.espn.com/video/clip/_/id/50702197/manchester-city-were-unlucky-concede-late",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Maresca_Manchester_City_were_unlucky_to_concede_late/dm_261206_Maresca_Manchester_City_were_unlucky_to_concede_late.jpg",
       "byline": null,
       "kind": "news",
       "kindLabel": "News",
@@ -103,62 +157,7 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 123
-    },
-    {
-      "id": "50698344",
-      "headline": "Kansas vs. Notre Dame: Game Highlights",
-      "description": "Kansas vs. Notre Dame: Game Highlights",
-      "published": "2026-12-06T02:09:41Z",
-      "url": "https://www.espn.com/video/clip/_/id/50698344/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/4bf242fd-3d9c-4a9e-9fd4-d64633d87b14/4bf242fd-3d9c-4a9e-9fd4-d64633d87b14.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 123
-    },
-    {
-      "id": "50698258",
-      "headline": "Purdue vs. Wake Forest: Game Highlights",
-      "description": "Purdue vs. Wake Forest: Game Highlights",
-      "published": "2026-12-06T01:59:46Z",
-      "url": "https://www.espn.com/video/clip/_/id/50698258/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/ebbb291e-3eb2-445e-93b9-740a52c0f5ad/ebbb291e-3eb2-445e-93b9-740a52c0f5ad.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 123
-    },
-    {
-      "id": "50678875",
-      "headline": "Canada wins Concacaf W Championship after easing past Jamaica",
-      "description": "Delaney Pridham scored in the first half and Canada went on to beat upstart Jamaica 3-1 in the CONCACAF W Championship final on Saturday.",
-      "published": "2026-12-06T02:08:12Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401917873",
-      "image": null,
-      "byline": "Associated Press",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina",
-        "Canada"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 117
+      "score": 129
     },
     {
       "id": "50675901",
@@ -172,7 +171,7 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 109
+      "score": 96
     },
     {
       "id": "50586803",
