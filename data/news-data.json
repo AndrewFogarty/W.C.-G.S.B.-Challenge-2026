@@ -1,21 +1,64 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-05T19:34:56.054Z",
+  "updated": "2026-12-06T01:13:26.234Z",
   "counts": {
-    "offfield": 7,
-    "preview": 5,
+    "offfield": 9,
+    "preview": 3,
     "news": 35,
     "celebration": 1
   },
   "items": [
     {
-      "id": "50691496",
-      "headline": "Man United arrive late at Old Trafford for Coventry clash after fan protest",
-      "description": "Manchester United players and staff arrived at Old Trafford more than two hours late after a fan protest stopped the team from leaving its training base ahead of the Premier League fixture against Coventry.",
-      "published": "2026-12-05T18:08:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755902_1296x729_16-9.jpg",
-      "byline": "Rob Dawson",
+      "id": "50694664",
+      "headline": "Iceland qualifies for 1st Women's World Cup, joined by England, Italy",
+      "description": "Iceland qualified for the Women's World Cup for the first time on Saturday, and was joined by Ireland, England, the Netherlands, Norway and Sweden.",
+      "published": "2026-12-06T00:49:38Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50694664/womens-world-cup-2027-qualifying-iceland-england-netherlands",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1756014_1296x729_16-9.jpg",
+      "byline": "Associated Press",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Argentina",
+        "England",
+        "Netherlands",
+        "Norway",
+        "Sweden",
+        "Austria"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 144
+    },
+    {
+      "id": "50696828",
+      "headline": "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
+      "description": "Barcelona coach Hansi Flick lauded the \"amazing\" Raphinha as the Brazilian brought up 100 goals for the LaLiga side with a brace in Saturday's 4-1 win over Celta Vigo.",
+      "published": "2026-12-06T00:33:40Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50696828/hansi-flick-raphinha-barcelona-celta-vigo",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1756092_1296x729_16-9.jpg",
+      "byline": "Sam Marsden",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Argentina",
+        "Brazil"
+      ],
+      "players": [
+        "Raphinha",
+        "Lionel Messi"
+      ],
+      "score": 144
+    },
+    {
+      "id": "50696708",
+      "headline": "Was Barcelona's victory vs. Celta Vigo 'perfect' for Flick?",
+      "description": "ESPN's Craig Burley and Steve Nicol join Dan Thomas to react to Barcelona's 4-1 over Celta Vigo in LaLiga.",
+      "published": "2026-12-05T23:22:17Z",
+      "url": "https://www.espn.com/video/clip/_/id/50696708/was-barcelona-victory-vs-celta-vigo-perfect-flick",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102.jpg",
+      "byline": null,
       "kind": "offfield",
       "kindLabel": "Off the field",
       "teams": [
@@ -24,81 +67,74 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 143
+      "score": 142
     },
     {
-      "id": "50692410",
-      "headline": "How Man United fans delayed game vs. Coventry and why they are protesting",
-      "description": "A group of Man United fans tried to stop their team from reaching Old Trafford to face Coventry City in the Premier League. Here's why they were protesting.",
-      "published": "2026-12-05T18:57:28Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50692410/man-united-fan-protests-glazers-coventry-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755891_1296x729_16-9.jpg",
-      "byline": "Rob Dawson and Mark Ogden",
-      "kind": "preview",
-      "kindLabel": "Match preview",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 141
-    },
-    {
-      "id": "50692152",
-      "headline": "South Africa vs. Uzbekistan - Banyana Banyana advance in intercontinental Women's World Cup qualifiers",
-      "description": "Banyana Banyana face Uzbekistan on Saturday in their last preliminary round game of the FIFA Women's World Cup Intercontinental Qualifying Playoffs.",
-      "published": "2026-12-05T18:54:34Z",
-      "url": "https://www.espn.com/espn/story/_/id/50692152/south-africa-vs-uzbekistan-banyana-banyana-advance-intercontinental-women-world-cup-qualifiers",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755885_1296x729_16-9.jpg",
-      "byline": "Leonard Solms",
+      "id": "50697008",
+      "headline": "USWNT beats Mexico, but Concacaf W Championship has exposed deeper World Cup concerns",
+      "description": "Beating Mexico steadied Emma Hayes' ship, but a turbulent Concacaf W Championship highlighted the mountain of work the USWNT still requires ahead of next year's World Cup.",
+      "published": "2026-12-06T00:53:13Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50697008/uswnt-concacaf-w-championship-mexico-troubling-displays",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756107_1296x729_16-9.jpg",
+      "byline": "Jeff Kassouf",
       "kind": "preview",
       "kindLabel": "Match preview",
       "teams": [
         "Argentina",
-        "South Africa",
-        "Uzbekistan"
+        "USA",
+        "Mexico"
       ],
       "players": [
-        "Thembi Kgatlana",
-        "Ronnel Donnelly",
-        "Linda Motlhalo",
-        "Refiloe Jane",
-        "Bongeka Gamede",
-        "Amogelang Motau",
-        "Kaylin Swart",
-        "Hildah Magaia",
-        "Kebotseng Moletsane",
         "Lionel Messi"
       ],
       "score": 141
     },
     {
-      "id": "50677506",
-      "headline": "Premier League recap: Man United earn crucial win after fan protests",
-      "description": "Manchester United's clash with Coventry was delayed over fan protests at the club's training ground.",
-      "published": "2026-12-05T18:38:45Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755948_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "preview",
-      "kindLabel": "Match preview",
+      "id": "50697421",
+      "headline": "Guehi's 'unlucky moment' costs Man City to give Arsenal chance to extend lead",
+      "description": "Enzo Maresca absolved Manchester City defender Marc Guéhi of any blame after his part in an \"unlucky moment\" proved costly in a 1-1 draw at Brentford.",
+      "published": "2026-12-06T00:58:05Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50697421/manchester-city-brentford-marc-guehi-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756110_1296x729_16-9.jpg",
+      "byline": "ESPN News Services",
+      "kind": "news",
+      "kindLabel": "News",
       "teams": [
         "Argentina"
       ],
       "players": [
+        "Marc Guéhi",
         "Lionel Messi"
       ],
-      "score": 141
+      "score": 133
     },
     {
-      "id": "50678266",
-      "headline": "Man United record much-needed win over Coventry after day of fan protests",
-      "description": "Manchester United completed a remarkable escape to victory as Mauricio Pochettino's side overcame a protesters' blockade and Coventry on their way to a vital 3-1 win in Saturday's heavily delayed Old Trafford fixture.",
-      "published": "2026-12-05T18:48:56Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879210",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755969_1296x729_16-9.jpg",
-      "byline": "PA",
+      "id": "50696819",
+      "headline": "USWNT coach Hayes hits back at criticism after 3rd-place Concacaf finish",
+      "description": "USWNT head coach Emma Hayes said her players \"have been absolutely f---ing superb\" despite a third-place finish at the Concacaf W Championship.",
+      "published": "2026-12-06T00:50:15Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50696819/usa-women-soccer-emma-hayes-concacaf-w-championship",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1756096_1296x729_16-9.jpg",
+      "byline": "Jeff Kassouf",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina",
+        "USA"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 132
+    },
+    {
+      "id": "50697379",
+      "headline": "Man United claim much-needed win after fan protests",
+      "description": "After furious Manchester United fan protests delayed kick-off, three goals within the space of 30 minutes lift the Red Devils to victory over Coventry.",
+      "published": "2026-12-06T00:43:27Z",
+      "url": "https://www.espn.com/video/clip/_/id/50697379/man-united-claim-much-needed-win-fan-protests",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_EPL_Highlight_Man_United_claim_muchneeded_win_after_fan_protests___20261226_AUS_ONLY/dm_261205_EPL_Highlight_Man_United_claim_muchneeded_win_after_fan_protests___20261226_AUS_ONLY.jpg",
+      "byline": null,
       "kind": "news",
       "kindLabel": "News",
       "teams": [
@@ -110,49 +146,12 @@
       "score": 132
     },
     {
-      "id": "50693190",
-      "headline": "José Mourinho on Endrick reports: Real Madrid players not looking to leave",
-      "description": "José Mourinho has insisted that \"none\" of his Real Madrid players want to leave in January, after reports this week that Endrick had informed the club of his wish to depart in the winter window.",
-      "published": "2026-12-05T17:51:51Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50693190/jose-mourinho-endrick-real-madrid-la-liga",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755936_1296x729_16-9.jpg",
-      "byline": "Alex Kirkland",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Endrick",
-        "Lionel Messi"
-      ],
-      "score": 130
-    },
-    {
-      "id": "50693083",
-      "headline": "What could have been: Xabi Alonso enjoys Chelsea high at the hands of Liverpool",
-      "description": "In an alternate universe, Xabi Alonso would've be standing in the Liverpool dugout at Stamford Bridge. Instead, he had his best day yet as Chelsea manager.",
-      "published": "2026-12-05T17:40:14Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50693083/chelsea-liverpool-premier-league-xabi-alonso-iraola",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755926_1296x729_16-9.jpg",
-      "byline": "Beth Lindop",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 130
-    },
-    {
-      "id": "50693161",
-      "headline": "Alonso labels Chelsea's win vs. Liverpool as 'complete'",
-      "description": "Chelsea manager Xabi Alonso has praised their dominant performance against Liverpool in the Premier League.",
-      "published": "2026-12-05T17:35:33Z",
-      "url": "https://www.espn.com/video/clip/_/id/50693161/alonso-labels-chelsea-win-vs-liverpool-complete",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Alonso_labels_ChelseaE28099s_win_vs_Liverpool_as_E28098completeE28099_GLOBAL_2026-12-05/dm_261205_COM_SOC_Analysis_Alonso_labels_ChelseaE28099s_win_vs_Liverpool_as_E28098completeE28099_GLOBAL_2026-12-05.jpg",
+      "id": "50697056",
+      "headline": "Baylor vs. Vanderbilt: Game Highlights",
+      "description": "Baylor vs. Vanderbilt: Game Highlights",
+      "published": "2026-12-06T00:25:08Z",
+      "url": "https://www.espn.com/video/clip/_/id/50697056/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/bd7f5e70-a018-499e-895a-bb4a8a43548c/bd7f5e70-a018-499e-895a-bb4a8a43548c.jpg",
       "byline": null,
       "kind": "news",
       "kindLabel": "News",
@@ -162,25 +161,7 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 130
-    },
-    {
-      "id": "50678896",
-      "headline": "Wrexham held by Norwich in 1-1 draw as Canaries extend unbeaten run",
-      "description": "Norwich stretched their unbeaten run to eight games but were held to a third successive draw as Wrexham battled to a 1-1 stalemate at Carrow Road.",
-      "published": "2026-12-05T17:26:31Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401880118",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755929_1296x729_16-9.jpg",
-      "byline": "PA",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Julián Álvarez"
-      ],
-      "score": 130
+      "score": 132
     },
     {
       "id": "50675901",
@@ -194,7 +175,7 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 129
+      "score": 121
     },
     {
       "id": "50586803",
@@ -851,6 +832,22 @@
       "url": "https://www.espn.com/soccer/story/_/id/50237763/premier-league-best-place-develop-japanese-talent",
       "image": "https://a.espncdn.com/photo/2026/0515/r1658476_1296x729_16-9.jpg",
       "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Japan"
+      ],
+      "players": [],
+      "score": 10
+    },
+    {
+      "id": "50225613",
+      "headline": "Gianni Infantino courts Asian Football Confederation in reelection campaign bid",
+      "description": "Gianni Infantino's campaign for reelection as FIFA president is set to move this week to Japan and a meeting scheduled for Wednesday with the Asian Football Confederation.",
+      "published": "2026-10-20T10:51:10Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50225613/gianni-infantino-asian-football-federations-reelection-campaign-fifa-president",
+      "image": "https://a.espncdn.com/photo/2026/1020/r1733302_1296x729_16-9.jpg",
+      "byline": "Associated Press",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
