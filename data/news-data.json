@@ -1,11 +1,11 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-08T16:52:56.607Z",
+  "updated": "2026-12-09T02:15:12.888Z",
   "counts": {
-    "news": 33,
-    "offfield": 10,
-    "preview": 4,
-    "celebration": 1
+    "news": 36,
+    "offfield": 8,
+    "celebration": 2,
+    "preview": 2
   },
   "items": [
     {
@@ -22,56 +22,18 @@
         "Korea Republic"
       ],
       "players": [],
-      "score": 203
+      "score": 188
     },
     {
-      "id": "50722349",
-      "headline": "Arsenal's Arteta sidesteps questions about Vinícius Júnior ahead of Real Madrid clash",
-      "description": "Mikel Arteta has sidestepped questions on Vinícius Júnior's future after Arsenal failed with a move to sign the Real Madrid winger last summer.",
-      "published": "2026-12-08T15:42:52Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50722349/arsenal-vinicius-junior-real-madrid-transfer-rumours",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757261_1296x729_16-9.jpg",
-      "byline": "James Olley",
+      "id": "50726029",
+      "headline": "For Manchester United, Premier League survival trumps European nights",
+      "description": "It's a sign of the times at Old Trafford that a weekend trip to Crystal Palace in the Premier League can overshadow a Champions League night under the lights.",
+      "published": "2026-12-08T23:54:31Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757506_1296x729_16-9.jpg",
+      "byline": "Rob Dawson",
       "kind": "offfield",
       "kindLabel": "Off the field",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Vinícius Júnior",
-        "Lionel Messi"
-      ],
-      "score": 143
-    },
-    {
-      "id": "50722249",
-      "headline": "Alisson confirms Liverpool contract talks, says club want him to stay",
-      "description": "Alisson Becker has confirmed talks remain ongoing with Liverpool over a new contract and says the club have shown they want him to stay at Anfield.",
-      "published": "2026-12-08T14:59:41Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50722249/alisson-liverpool-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/0212/r1614409_1296x729_16-9.jpg",
-      "byline": "Beth Lindop",
-      "kind": "offfield",
-      "kindLabel": "Off the field",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Alisson Becker",
-        "Lionel Messi"
-      ],
-      "score": 142
-    },
-    {
-      "id": "50714829",
-      "headline": "Champions League live updates: Barcelona host Manchester City in huge clash",
-      "description": "Matchday 6 of the UEFA Champions League begins, with huge matches such as Barcelona vs. Manchester City and Paris Saint-Germain vs. Aston Villa.",
-      "published": "2026-12-08T16:07:50Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756896_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "preview",
-      "kindLabel": "Match preview",
       "teams": [
         "Argentina"
       ],
@@ -81,98 +43,140 @@
       "score": 141
     },
     {
-      "id": "50722498",
-      "headline": "Iraola and Alisson preview 'emotional' Jota tribute ahead of Liverpool vs. Porto",
-      "description": "Liverpool's Andoni Iraola and Alisson remember Diogo Jota, ahead of a planned tribute to the player in Liverpool and Porto's UEFA Champions League fixture.",
-      "published": "2026-12-08T15:46:29Z",
-      "url": "https://www.espn.com/video/clip/_/id/50722498/iraola-alisson-preview-emotional-jota-tribute-ahead-liverpool-vs-porto",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/dm_261208_Iraola_and_Alisson_preview_emotional_Jota_tribute_ahead_of_Liverpool_vs_Porto/dm_261208_Iraola_and_Alisson_preview_emotional_Jota_tribute_ahead_of_Liverpool_vs_Porto.jpg",
+      "id": "50726039",
+      "headline": "Enzo Maresca: Elliot Anderson's early sub vs. Barcelona due to red card fears",
+      "description": "Enzo Maresca said he substituted Elliot Anderson after 49 minutes of Manchester City's 2-1 defeat against Barcelona to save him from a red card in Camp Nou.",
+      "published": "2026-12-08T23:30:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50726039/enzo-maresca-elliot-anderson-man-city-barcelona",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757498_1296x729_16-9.jpg",
+      "byline": "Mark Ogden",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Elliot Anderson",
+        "Lionel Messi"
+      ],
+      "score": 141
+    },
+    {
+      "id": "50726043",
+      "headline": "Rodri calls Barça win over former team Man City 'special' and 'emotional'",
+      "description": "",
+      "published": "2026-12-08T23:41:50Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50726043/rodri-barcelona-manchester-city-champions-league",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757504_1296x729_16-9.jpg",
+      "byline": "Sam Marsden",
+      "kind": "celebration",
+      "kindLabel": "Celebration",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Rodri",
+        "Lionel Messi"
+      ],
+      "score": 136
+    },
+    {
+      "id": "50726218",
+      "headline": "'Greedy' Wrexham eager for more after closing in on Championship playoff places",
+      "description": "Wrexham coach David Jones said his side are \"greedy\" and want more after George Thomason's spectacular strike and a late header from Jacques Ekomie gave the Dragons a 2-0 victory over Charlton at the Racecourse Ground.",
+      "published": "2026-12-08T23:52:12Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50726218/wrexham-greedy-championship-playoff-places",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757508_594x334_16-9.jpg",
+      "byline": "PA",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 129
+    },
+    {
+      "id": "50724810",
+      "headline": "Rodri reminds Man City what they lost in Barcelona's Champions League win",
+      "description": "Man City's three big-money midfield signings weren't enough to replace Rodri, who ran the show for Barcelona in a hard-fought Champions League win.",
+      "published": "2026-12-08T23:51:02Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757489_1296x729_16-9.jpg",
+      "byline": "Sam Marsden and Mark Ogden",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 129
+    },
+    {
+      "id": "43810752",
+      "headline": "Who has the most Champions League goals, assists all time?",
+      "description": "Cristiano Ronaldo leads the Champions League in all-time goals and assists. Check out which other soccer stars are behind him.",
+      "published": "2026-12-08T23:50:54Z",
+      "url": "https://www.espn.com/soccer/story/_/id/43810752/who-most-champions-league-goals-assists-all",
+      "image": "https://a.espncdn.com/photo/2018/0411/r355065_608x342_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Cristiano Ronaldo",
+        "Lionel Messi",
+        "Neymar",
+        "Ángel Di María",
+        "Robert Lewandowski",
+        "Karim Benzema",
+        "Thomas Müller",
+        "Kevin De Bruyne",
+        "Mohamed Salah"
+      ],
+      "score": 129
+    },
+    {
+      "id": "50726139",
+      "headline": "Unai Emery 'confused' by Aston Villa's form after matching European champs PSG",
+      "description": "Aston Villa boss Unai Emery says he is \"confused\" by his side's inconsistency after they were denied a famous Champions League win over Paris Saint-Germain.",
+      "published": "2026-12-08T23:42:17Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league",
+      "image": "https://a.espncdn.com/photo/2026/1208/r1757507_1296x729_16-9.jpg",
+      "byline": "ESPN News Services",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 129
+    },
+    {
+      "id": "50726144",
+      "headline": "Pochettino: Man United draw vs. RB Leipzig 'very positive given the circumstances'",
+      "description": "Manchester United head coach Mauricio Pochettino thinks his team gave a 'good performance' after drawing 1-1 at home vs. RB Leipzig in the UEFA Champions League.",
+      "published": "2026-12-08T23:32:04Z",
+      "url": "https://www.espn.com/video/clip/_/id/50726144/man-united-draw-vs-rb-leipzig-very-positive-given-circumstances",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/dm_261208_Pochettino_Man_United_draw_vs_RB_Leipzig_very_positive_given_the_circumstances/dm_261208_Pochettino_Man_United_draw_vs_RB_Leipzig_very_positive_given_the_circumstances.jpg",
       "byline": null,
-      "kind": "preview",
-      "kindLabel": "Match preview",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Diogo Jota",
-        "Lionel Messi"
-      ],
-      "score": 140
-    },
-    {
-      "id": "50721399",
-      "headline": "Man United fan group: No protest before Leipzig game",
-      "description": "The Manchester United fan group who protested at Carrington on Saturday have confirmed that they will not stage a repeat on Tuesday.",
-      "published": "2026-12-08T12:43:15Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50721399/man-united-fan-group-protest-leipzig",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756781_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "offfield",
-      "kindLabel": "Off the field",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 139
-    },
-    {
-      "id": "50720518",
-      "headline": "Transfer rumors, news: Vinícius Júnior to leave Real Madrid for Arsenal?",
-      "description": "Real Madrid would let Vinícius Júnior leave the club in January if they received an offer of €130 million. Transfer Talk has the latest.",
-      "published": "2026-12-08T12:03:08Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
-      "image": "https://a.espncdn.com/photo/2026/1117/r1747010_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "offfield",
-      "kindLabel": "Off the field",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Vinícius Júnior",
-        "Lionel Messi"
-      ],
-      "score": 138
-    },
-    {
-      "id": "50722129",
-      "headline": "Liverpool's Giovanni Leoni feels 'positive' after first return to action in 14 months",
-      "description": "Liverpool defender Giovanni Leoni has said he \"felt really good\" upon his return to match action for the first time in more than a year, during an Under-21s friendly.",
-      "published": "2026-12-08T14:41:38Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50722129/giovanni-leoni-liverpool-italy-acl-injury-updates",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757239_1296x729_16-9.jpg",
-      "byline": "ESPN",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
         "Argentina"
       ],
       "players": [
-        "Giovanni Leoni",
         "Lionel Messi"
       ],
-      "score": 130
-    },
-    {
-      "id": "50721289",
-      "headline": "Declan Rice: Arsenal's Champions League final defeat still 'hurts'",
-      "description": "Declan Rice has said that Arsenal not winning the Champions League still \"hurts\" and insisted that the club \"deserves\" to win Europe's biggest club competition.",
-      "published": "2026-12-08T12:08:33Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50721289/arsenal-declan-rice-new-contract-champions-league",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757189_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Declan Rice",
-        "Lionel Messi"
-      ],
-      "score": 126
+      "score": 129
     },
     {
       "id": "50675901",
