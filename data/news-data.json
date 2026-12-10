@@ -1,10 +1,11 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-09T15:03:28.300Z",
+  "updated": "2026-12-10T05:40:35.212Z",
   "counts": {
-    "news": 38,
+    "news": 36,
     "offfield": 7,
-    "preview": 2,
+    "injury": 1,
+    "preview": 3,
     "celebration": 1
   },
   "items": [
@@ -22,75 +23,88 @@
         "Korea Republic"
       ],
       "players": [],
-      "score": 169
+      "score": 147
     },
     {
-      "id": "50730499",
-      "headline": "Man United said Harry Kane, Declan Rice 'too old, too much' - Steve McClaren",
-      "description": "Manchester United refused to sign Harry Kane and Declan Rice due to their age and price respectively, according to Steve McClaren.",
-      "published": "2026-12-09T10:48:25Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50730499/man-united-harry-kane-declan-rice-steve-mcclaren",
-      "image": "https://a.espncdn.com/photo/2026/0618/r1675359_1296x729_16-9.jpg",
-      "byline": "ESPN",
+      "id": "50736918",
+      "headline": "Saudi Pro League to raise foreign player cap from 10 to 16 for 2028-29",
+      "description": "The Saudi Pro League will allow each club to sign up to 16 foreign players starting in the 2028-29 season.",
+      "published": "2026-12-10T02:02:21Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50736918/saudi-pro-league-expand-foreign-players-limit-16-club",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1757984_1296x729_16-9.jpg",
+      "byline": "Associated Press",
       "kind": "offfield",
       "kindLabel": "Off the field",
       "teams": [
         "Argentina"
       ],
       "players": [
-        "Harry Kane",
-        "Declan Rice",
+        "Lionel Messi"
+      ],
+      "score": 140
+    },
+    {
+      "id": "50735846",
+      "headline": "Mourinho: 'Perfection' impossible, but Real Madrid on track atop UCL",
+      "description": "José Mourinho defended his work at Real Madrid after his team beat Arsenal 4-2 to make it six wins out of six in the Champions League -- topping the table, and qualifying for the round of 16 -- despite their struggles in LaLiga.",
+      "published": "2026-12-10T00:05:48Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757931_1296x729_16-9.jpg",
+      "byline": "Alex Kirkland",
+      "kind": "injury",
+      "kindLabel": "Injury",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
         "Lionel Messi"
       ],
       "score": 139
     },
     {
-      "id": "50731453",
-      "headline": "Dani Alves acquittal upheld by Supreme Court after sexual assault conviction",
-      "description": "Spain's Supreme Court has unanimously upheld the acquittal of former Brazil player Dani Alves after a sexual assault charge.",
-      "published": "2026-12-09T14:56:55Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50731453/dani-alves-acquittal-upheld-barcelona",
-      "image": "https://a.espncdn.com/photo/2024/0325/r1309852_1296x729_16-9.jpg",
-      "byline": "Adriana Garcia",
+      "id": "50737778",
+      "headline": "UEFA Champions League stats: Mbappe breaks Messi, Ronaldo records; Slavia Prague snap Bayern Munich's big streak",
+      "description": "ESPN brings you the best stats from matchweek 6 of the 2026-27 UEFA Champions League.",
+      "published": "2026-12-10T05:31:06Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50737778/uefa-champions-league-2026-27-ucl-stats-kylian-mbappe-breaks-messi-ronaldo-records-goal-slavia-prague-snap-bayern-munich-big-streak",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757865_608x342_16-9.jpg",
+      "byline": "Zenia D'Cunha",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
-        "Argentina",
-        "Brazil",
-        "Spain"
+        "Japan"
       ],
       "players": [
-        "Dani Alves",
-        "Rodrigo De Paul"
+        "Yukinari Sugawara"
       ],
       "score": 133
     },
     {
-      "id": "50731010",
-      "headline": "Christian Eriksen retires from football, aged 34",
-      "description": "Christian Eriksen has announced his retirement from professional football at the age of 34.",
-      "published": "2026-12-09T12:42:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757654_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "news",
-      "kindLabel": "News",
+      "id": "50735872",
+      "headline": "Wirtz shines, but Liverpool's attacking dysfunction remains a concern",
+      "description": "Despite Florian Wirtz's good form, Liverpool's wastefulness in attack and poor game management are cause for concern ahead of a pivotal run of matches.",
+      "published": "2026-12-09T23:47:03Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50735872/liverpools-inconsistent-attack-struggles-continue",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757928_1296x729_16-9.jpg",
+      "byline": "Beth Lindop",
+      "kind": "preview",
+      "kindLabel": "Match preview",
       "teams": [
         "Argentina"
       ],
       "players": [
-        "Christian Eriksen",
+        "Florian Wirtz",
         "Lionel Messi"
       ],
-      "score": 129
+      "score": 133
     },
     {
-      "id": "50731019",
-      "headline": "Klinsmann: Every game is a step closer for Pochettino at Manchester United",
-      "description": "Jürgen Klinsmann explains why Mauricio Pochettino must convince those around him that progress is being made at Manchester United, game by game.",
-      "published": "2026-12-09T12:24:55Z",
-      "url": "https://www.espn.com/video/clip/_/id/50731019/every-game-step-closer-pochettino-manchester-united",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Klinsmann_Every_game_is_a_step_closer_for_Pochettino_at_Manchester_United/dm_261209_Klinsmann_Every_game_is_a_step_closer_for_Pochettino_at_Manchester_United.jpg",
+      "id": "50738090",
+      "headline": "Mbappé, Real Madrid best Arsenal after wild first half",
+      "description": "Kylian Mbappé scores a double and one of the great UCL goals as Real Madrid book their place in the Round of 16 with a 4-2 win over the Gunners.",
+      "published": "2026-12-10T03:56:57Z",
+      "url": "https://www.espn.com/video/clip/_/id/50738090/mbappe-real-madrid-best-arsenal-wild-first-half",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_UCL_Highlight_Mbappe_Real_Madrid_best_Arsenal_after_wild_first_half_20261210_AUS_ONLY/dm_261209_UCL_Highlight_Mbappe_Real_Madrid_best_Arsenal_after_wild_first_half_20261210_AUS_ONLY.jpg",
       "byline": null,
       "kind": "news",
       "kindLabel": "News",
@@ -100,102 +114,80 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 129
+      "score": 130
     },
     {
-      "id": "50730919",
-      "headline": "Emi Martínez blasts Birmingham: 'A cemetery, very ugly'",
-      "description": "Chelsea goalkeeper Emi Martínez has likened Birmingham, where his former club Aston Villa is based, to a \"cemetery.\"",
-      "published": "2026-12-09T12:10:49Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50730919/emi-martinez-aston-villa-birmingham-chelsea-argentina",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757646_1296x729_16-9.jpg",
-      "byline": "Adriana Garcia",
+      "id": "50732988",
+      "headline": "Champions League talking points: Bayern Munich stunned by Slavia, Mbappé runs riot",
+      "description": "Gab Marcotti, Sam Tighe, Beth Lindop and James Olley run the rule over Bayern's shock loss to Slavia Prague, plus all the other moments that mattered from Matchday 6.",
+      "published": "2026-12-10T02:23:25Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50732988/champions-league-talking-points-bayern-munich-kylian-mbappe",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1757968_1296x729_16-9.jpg",
+      "byline": "Multiple contributors",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
         "Argentina"
       ],
       "players": [
-        "Lionel Messi"
-      ],
-      "score": 129
-    },
-    {
-      "id": "50730579",
-      "headline": "Matthijs de Ligt: Mauricio Pochettino 'not a magician,' needs time",
-      "description": "Matthijs de Ligt has asked for patience while Mauricio Pochettino negotiates the early weeks of his Manchester United reign and said the new coach is \"not a magician.\"",
-      "published": "2026-12-09T12:00:35Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50730579/matthijs-de-ligt-mauricio-pochettino-manchester-united",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757631_1296x729_16-9.jpg",
-      "byline": "Rob Dawson",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Matthijs de Ligt",
         "Lionel Messi"
       ],
       "score": 128
     },
     {
-      "id": "50730607",
-      "headline": "Man City wronged by Arsenal goal and Viktor Gyökeres handball appeal - KMI panel",
-      "description": "Arsenal benefited from two incorrect decisions by the match officials in their 2-2 draw against Manchester City last month, the Key Match Incident panel said.",
-      "published": "2026-12-09T11:24:15Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50730607/man-city-arsenal-gyokeres-var",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1753107_1296x729_16-9.jpg",
-      "byline": "Mark Ogden",
+      "id": "50735817",
+      "headline": "Kostas Tsimikas: Liverpool kept making 'same mistake' in defeat to Porto",
+      "description": "Liverpool defender Kostas Tsimikas has blamed his team for making the \"same mistake\" in their 2-1 defeat to Porto and says the Reds must work harder if they want performances to improve.",
+      "published": "2026-12-10T00:45:17Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50735817/kostas-tsimikas-liverpool-porto",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757929_1296x729_16-9.jpg",
+      "byline": "Beth Lindop",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
         "Argentina"
       ],
       "players": [
-        "Viktor Gyökeres",
-        "Lionel Messi"
-      ],
-      "score": 128
-    },
-    {
-      "id": "50730554",
-      "headline": "Man United warned by Leipzig's Antonio Nusa: 'Crazy it ended 1-1' after 28 shots",
-      "description": "RB Leipzig winger Antonio Nusa rued his team's missed chances after their 28 shots in Tuesday's 1-1 Champions League draw against Manchester United.",
-      "published": "2026-12-09T10:44:51Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50730554/man-united-leipzig-antonio-nusa-28-shots",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/dm_261208_Pochettino_Man_United_draw_vs_RB_Leipzig_very_positive_given_the_circumstances/dm_261208_Pochettino_Man_United_draw_vs_RB_Leipzig_very_positive_given_the_circumstances.jpg",
-      "byline": "Adriana Garcia",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Antonio Nusa",
-        "Lionel Messi"
-      ],
-      "score": 127
-    },
-    {
-      "id": "50730510",
-      "headline": "Raphinha praises Erling Haaland, hopes to play alongside 'global icon'",
-      "description": "Barcelona winger Raphinha thanked 'global icon' and 'role model' Erling Haaland for showering him with praise and revealed that he hopes to play alongside him.",
-      "published": "2026-12-09T10:23:36Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50730510/raphinha-erling-haaland-barcelona-manchester-city",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757622_1296x729_16-9.jpg",
-      "byline": "Adriana Garcia",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Erling Haaland",
-        "Raphinha",
+        "Kostas Tsimikas",
         "Lionel Messi"
       ],
       "score": 126
+    },
+    {
+      "id": "50734994",
+      "headline": "Kylian Mbappé, Real Madrid on another level Arsenal's winless run continues",
+      "description": "Arsenal's lack of attacking stardust was ruthlessly exposed on Wednesday, with Kylian Mbappé silencing the home crowd in devastating, world-class fashion.",
+      "published": "2026-12-09T23:48:19Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757934_1296x729_16-9.jpg",
+      "byline": "James Olley and Alex Kirkland",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 124
+    },
+    {
+      "id": "50735971",
+      "headline": "Mike Arteta rues Arsenal's 'impossible to imagine' start in loss to Real Madrid",
+      "description": "Arsenal manager Mikel Arteta criticized the players' lack of discipline in their historically poor start against Real Madrid.",
+      "published": "2026-12-09T23:46:43Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50735971/arsenal-real-madrid-start-mikel-arteta-champions-league",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757936_1296x729_16-9.jpg",
+      "byline": "James Olley",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 124
     },
     {
       "id": "50675901",
