@@ -1,12 +1,27 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-16T03:55:34.947Z",
+  "updated": "2026-12-16T15:09:19.637Z",
   "counts": {
-    "news": 38,
+    "news": 37,
     "offfield": 8,
+    "injury": 1,
     "preview": 2
   },
   "items": [
+    {
+      "id": "50797948",
+      "headline": "FIFA Council OKs three direct qualifying spots for CONMEBOL in 2030",
+      "description": "The FIFA Council cleared three direct qualification spots for South America in 2030, with the chance for two more through intercontinental playoffs.",
+      "published": "2026-12-16T15:05:22Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50797948/fifa-council-three-direct-qualifying-spots-conmebol-2030",
+      "image": "https://a.espncdn.com/photo/2026/0831/r1709624_3_1296x729_16-9.jpg",
+      "byline": "ESPN news services",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [],
+      "players": [],
+      "score": 206
+    },
     {
       "id": "50789092",
       "headline": "European football chiefs to ask FIFA to introduce minimum rest periods for players",
@@ -19,46 +34,156 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 185
+      "score": 159
     },
     {
-      "id": "50792237",
-      "headline": "Man City reach Carabao Cup semifinals, which might mean more than any Premier League result",
-      "description": "Lifting the Carabao Cup might mean more for Man City than winning the Premier League in a sign of these bizarre times.",
-      "published": "2026-12-16T00:13:58Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760482_1296x729_16-9.jpg",
-      "byline": "Rob Dawson",
+      "id": "50796709",
+      "headline": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
+      "description": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
+      "published": "2026-12-16T14:42:17Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+      "image": "https://a.espncdn.com/photo/2026/0915/r1717218_1296x729_16-9.jpg",
+      "byline": "ESPN",
       "kind": "offfield",
       "kindLabel": "Off the field",
       "teams": [
         "Argentina"
       ],
       "players": [
-        "Rico Lewis",
+        "Alejandro Balde",
         "Lionel Messi"
       ],
-      "score": 139
+      "score": 144
     },
     {
-      "id": "50792852",
-      "headline": "Barcelona's Cancelo apologizes after red card for mocking ref with glasses gesture",
-      "description": "Barcelona's João Cancelo apologized to coach Hansi Flick after being sent off for making a glasses gesture to mock a decision made by the referee.",
-      "published": "2026-12-15T23:10:19Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50792852/barcelona-joao-calncelo-red-card-real-zaragoza-referee",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760502_1296x729_16-9.jpg",
+      "id": "50798059",
+      "headline": "Newcastle plan to build new stadium and knock down St James' Park",
+      "description": "Newcastle have announced plans to build a new stadium to replace St James' Park.",
+      "published": "2026-12-16T13:09:53Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium",
+      "image": "https://a.espncdn.com/photo/2026/1216/r1760636_1296x729_16-9.jpg",
+      "byline": "Mark Ogden",
+      "kind": "injury",
+      "kindLabel": "Injury",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 144
+    },
+    {
+      "id": "50798237",
+      "headline": "Barcelona's Balde on links to a Premier League move: 'Whatever happens, happens'",
+      "description": "Barcelona defender Alejandro Balde has said \"whatever happens, happens\" amid links with a January move to the Premier League.",
+      "published": "2026-12-16T13:47:32Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50798237/barcelona-alejandro-balde-transfer-rumours-news",
+      "image": "https://a.espncdn.com/photo/2026/1216/r1760669_1296x729_16-9.jpg",
       "byline": "Sam Marsden",
       "kind": "offfield",
       "kindLabel": "Off the field",
       "teams": [
-        "Argentina",
-        "Portugal"
+        "Argentina"
       ],
       "players": [
-        "João Cancelo",
+        "Alejandro Balde",
         "Lionel Messi"
       ],
-      "score": 138
+      "score": 143
+    },
+    {
+      "id": "50798893",
+      "headline": "Buriram United unconvincing but finally off the mark in ASEAN Club Championship",
+      "description": "Buriram have their first win of the ASEAN Club Championship title defence -- but it was far from convincing.",
+      "published": "2026-12-16T14:47:31Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50798893/buriram-united-unconvincing-asean-club-championship",
+      "image": "https://a.espncdn.com/photo/2026/1216/r1760682_1296x729_16-9.jpg",
+      "byline": "Gabriel Tan",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 132
+    },
+    {
+      "id": "50798997",
+      "headline": "Ten-man Ratchaburi floor Borneo in thriller",
+      "description": "Despite finding themselves down to ten men, Ratchaburi found a way to claim a thrilling 2-1 win over Borneo in the ASEAN Club Championship.",
+      "published": "2026-12-16T14:43:28Z",
+      "url": "https://www.espn.com/video/clip/_/id/50798997/ten-man-ratchaburi-floor-borneo-thriller",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/dm_261216_BORvRATHLs/dm_261216_BORvRATHLs.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 132
+    },
+    {
+      "id": "50798916",
+      "headline": "Champions Buriram edge Manila Digger for first win",
+      "description": "Buriram United have breathed life in their ASEAN Club Championship title defence with a 1-0 victory over Manila Digger.",
+      "published": "2026-12-16T14:33:46Z",
+      "url": "https://www.espn.com/video/clip/_/id/50798916/champions-buriram-edge-manila-digger-first-win",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/dm_261216_MDGvsBURHLs/dm_261216_MDGvsBURHLs.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 132
+    },
+    {
+      "id": "50797849",
+      "headline": "Gabriel Jesus' biggest problem is Raphinha - Barcelona boss Flick",
+      "description": "Hansi Flick said Gabriel Jesus' biggest problem is Raphinha after the former Arsenal striker took his goal tally for the season to nine with a brace in Barcelona's 3-0 Copa del Rey win over third tier Real Zaragoza on Tuesday.",
+      "published": "2026-12-16T12:28:17Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick",
+      "image": "https://a.espncdn.com/photo/2026/1216/r1760630_1296x729_16-9.jpg",
+      "byline": "Sam Marsden",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina",
+        "Brazil"
+      ],
+      "players": [
+        "Gabriel Jesus",
+        "Raphinha",
+        "Lionel Messi"
+      ],
+      "score": 129
+    },
+    {
+      "id": "50797836",
+      "headline": "Newcastle should have been awarded penalty vs. Sunderland - panel",
+      "description": "Newcastle should have been awarded a penalty in the Tyne-Wear derby earlier this month, an expert panel has concluded.",
+      "published": "2026-12-16T12:02:58Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50797836/newcastle-penalty-sunderland-tyne-wear-derby-review-panel",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756279_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 128
     },
     {
       "id": "50778264",
@@ -74,119 +199,7 @@
         "South Africa"
       ],
       "players": [],
-      "score": 138
-    },
-    {
-      "id": "50791863",
-      "headline": "Whitecaps players locked in for MLS Cup amid relocation 'rumors,' 'noise'",
-      "description": "Vancouver Whitecaps manager Jesper Sorenson said it has \"not been that difficult\" to shield his players from the \"noise\" around reports of the club's possible sale and relocation.",
-      "published": "2026-12-16T02:04:59Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50791863/whitecaps-players-locked-mls-cup-amid-relocation-rumors-noise",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760460_1296x729_16-9.jpg",
-      "byline": "Jeff Carlisle",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 130
-    },
-    {
-      "id": "50793269",
-      "headline": "Enzo Maresca sends message to Rayan Cherki after starring role in Man City rout",
-      "description": "Manchester City manager Enzo Maresca said he wants to see more of the Rayan Cherki who inspired his side to a 5-0 rout of Bradford in the Carabao Cup.",
-      "published": "2026-12-15T23:55:14Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50793269/man-city-enzo-maresca-rayan-cherki-bradford-carabao-cup",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760520_1296x729_16-9.jpg",
-      "byline": "ESPN News Services",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina",
-        "France"
-      ],
-      "players": [
-        "Rayan Cherki",
-        "Lionel Messi"
-      ],
-      "score": 127
-    },
-    {
-      "id": "50792711",
-      "headline": "Players 'OK' as Barcelona bus vandalized before Copa del Rey win",
-      "description": "The windows of Barcelona's team bus were smashed by Real Zaragoza fans as the LaLiga leaders arrived for Tuesday's 3-0 Copa del Rey win at the Ibercaja Estadio.",
-      "published": "2026-12-15T23:33:49Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50792711/players-ok-barcelona-bus-vandalized-copa-del-rey",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760493_1296x729_16-9.jpg",
-      "byline": "Sam Marsden",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 126
-    },
-    {
-      "id": "50790432",
-      "headline": "Refs' chief: Officials who denied City penalty at Arsenal 'know they were wrong'",
-      "description": "The Premier League's referees' chief Howard Webb said the officials who failed to award Manchester City a penalty against Arsenal \"know they were wrong.\"",
-      "published": "2026-12-15T23:20:54Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760369_1296x729_16-9.jpg",
-      "byline": "ESPN News Services",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 126
-    },
-    {
-      "id": "50792899",
-      "headline": "FC Cartagena vs. Sevilla - Game Highlights",
-      "description": "Watch the Game Highlights from FC Cartagena vs. Sevilla, 12/15/2026",
-      "published": "2026-12-15T23:04:17Z",
-      "url": "https://www.espn.com/video/clip/_/id/50792899/fc-cartagena-vs-sevilla-game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/6bb42cfd-efb1-41a6-b0a8-80f898d81c90/6bb42cfd-efb1-41a6-b0a8-80f898d81c90.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Manu Bueno",
-        "Lucas Stassin",
-        "Lionel Messi"
-      ],
-      "score": 126
-    },
-    {
-      "id": "50792758",
-      "headline": "How Manchester City cruised into the Carabao Cup semifinals",
-      "description": "Craig Burley and Shaka Hislop react to Manchester City's 5-0 win over Bradford in the Carabao Cup.",
-      "published": "2026-12-15T22:39:10Z",
-      "url": "https://www.espn.com/video/clip/_/id/50792758/how-manchester-city-cruised-carabao-cup-semifinals",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1215/dm_261215_COM_SOC_Analysis_How_Manchester_City_cruised_into_the_Carabao_Cup_semifinals_20261215_GLOBAL/dm_261215_COM_SOC_Analysis_How_Manchester_City_cruised_into_the_Carabao_Cup_semifinals_20261215_GLOBAL.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 125
+      "score": 111
     },
     {
       "id": "50752979",
@@ -202,7 +215,7 @@
         "USA"
       ],
       "players": [],
-      "score": 70
+      "score": 60
     },
     {
       "id": "50752626",
@@ -216,7 +229,7 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 56
+      "score": 46
     },
     {
       "id": "50721263",
@@ -232,7 +245,7 @@
         "Korea Republic"
       ],
       "players": [],
-      "score": 50
+      "score": 40
     },
     {
       "id": "50675901",
@@ -246,41 +259,7 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 36
-    },
-    {
-      "id": "50586803",
-      "headline": "Dylan Tombides' legacy lives on at FIFA Under-17 World Cup",
-      "description": "As part of this year's U17 World Cup, nearly every player has been offered the chance to learn who Dylan Tombides is and the legacy his family has forged in his honour since his death.",
-      "published": "2026-12-02T08:13:24Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50586803/fifa-u17-world-cup-dylan-tombides-legacy-australia",
-      "image": "https://a.espncdn.com/photo/2026/1125/r1750879_1296x729_16-9.jpg",
-      "byline": "Joey Lynch",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Australia"
-      ],
-      "players": [],
-      "score": 30
-    },
-    {
-      "id": "47978642",
-      "headline": "Messi tracker: Goals, assists, key moments in 2026",
-      "description": "ESPN provides game-by-game analysis of Lionel Messi's performances for Inter Miami and Argentina.",
-      "published": "2026-11-28T04:17:12Z",
-      "url": "https://www.espn.com/soccer/story/_/id/47978642/lionel-messi-2026-tracker-inter-miami-argentina-games-goals-assists-stats",
-      "image": "https://a.espncdn.com/photo/2026/1011/r1729118_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 23
+      "score": 26
     },
     {
       "id": "50470402",
@@ -370,6 +349,22 @@
       "score": 22
     },
     {
+      "id": "50586803",
+      "headline": "Dylan Tombides' legacy lives on at FIFA Under-17 World Cup",
+      "description": "As part of this year's U17 World Cup, nearly every player has been offered the chance to learn who Dylan Tombides is and the legacy his family has forged in his honour since his death.",
+      "published": "2026-12-02T08:13:24Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50586803/fifa-u17-world-cup-dylan-tombides-legacy-australia",
+      "image": "https://a.espncdn.com/photo/2026/1125/r1750879_1296x729_16-9.jpg",
+      "byline": "Joey Lynch",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Australia"
+      ],
+      "players": [],
+      "score": 20
+    },
+    {
       "id": "50498344",
       "headline": "Why FIFA reelection will be a formality for Teflon-like Gianni Infantino",
       "description": "Despite scandals, controversy and legal challenges, Gianni Infantino looks all but certain to secure a landslide reelection as FIFA president and another four years in charge.",
@@ -410,6 +405,24 @@
       "teams": [],
       "players": [],
       "score": 15
+    },
+    {
+      "id": "47978642",
+      "headline": "Messi tracker: Goals, assists, key moments in 2026",
+      "description": "ESPN provides game-by-game analysis of Lionel Messi's performances for Inter Miami and Argentina.",
+      "published": "2026-11-28T04:17:12Z",
+      "url": "https://www.espn.com/soccer/story/_/id/47978642/lionel-messi-2026-tracker-inter-miami-argentina-games-goals-assists-stats",
+      "image": "https://a.espncdn.com/photo/2026/1011/r1729118_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 13
     },
     {
       "id": "50610076",
@@ -818,22 +831,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50387286/fifa-council-japan-tashima-challenge-infantino-reports",
       "image": "https://a.espncdn.com/photo/2020/0317/r680435_1296x729_16-9.jpg",
       "byline": "Associated Press",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Japan"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50237763",
-      "headline": "Premier League best place to develop Japanese talent - Japan FA chief",
-      "description": "The best place to develop Japanese talent is in the English Premier League, the president of the Japan Football Association has said.",
-      "published": "2026-10-21T14:33:46Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50237763/premier-league-best-place-develop-japanese-talent",
-      "image": "https://a.espncdn.com/photo/2026/0515/r1658476_1296x729_16-9.jpg",
-      "byline": null,
       "kind": "news",
       "kindLabel": "News",
       "teams": [
