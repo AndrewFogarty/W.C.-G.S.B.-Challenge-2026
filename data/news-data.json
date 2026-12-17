@@ -1,13 +1,31 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-17T20:01:28.327Z",
+  "updated": "2026-12-17T23:32:56.357Z",
   "counts": {
-    "offfield": 9,
-    "news": 34,
-    "injury": 1,
-    "preview": 4
+    "news": 29,
+    "offfield": 12,
+    "preview": 6,
+    "injury": 1
   },
   "items": [
+    {
+      "id": "50808810",
+      "headline": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
+      "description": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case.",
+      "published": "2026-12-17T20:29:07Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
+      "image": "https://a.espncdn.com/photo/2026/0718/r1691026_1296x729_16-9.jpg",
+      "byline": "ESPN News Services",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Belgium"
+      ],
+      "players": [
+        "Folarin Balogun"
+      ],
+      "score": 208
+    },
     {
       "id": "50799464",
       "headline": "FIFA to refocus Peace Prize after backlash to awarding it to President Trump",
@@ -22,7 +40,7 @@
         "USA"
       ],
       "players": [],
-      "score": 173
+      "score": 157
     },
     {
       "id": "50800034",
@@ -36,40 +54,102 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 165
+      "score": 150
     },
     {
-      "id": "50797948",
-      "headline": "FIFA Council OKs three direct qualifying spots for CONMEBOL in 2030",
-      "description": "The FIFA Council cleared three direct qualification spots for South America in 2030, with the chance for two more through intercontinental playoffs.",
-      "published": "2026-12-16T15:19:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50797948/fifa-council-three-direct-qualifying-spots-conmebol-2030",
-      "image": "https://a.espncdn.com/photo/2026/0831/r1709624_3_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [],
-      "players": [],
-      "score": 143
-    },
-    {
-      "id": "50810568",
-      "headline": "Two men charged after Spurs' Udogie was allegedly threatened with gun",
-      "description": "Two men have been charged in relation to an incident last year where Tottenham Hotspur defender Destiny Udogie was allegedly threatened with a gun.",
-      "published": "2026-12-17T17:52:18Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50810568/tottenham-destiny-udogie-gun-threatened-police-charge",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761252_1296x729_16-9.jpg",
-      "byline": "PA",
+      "id": "50813013",
+      "headline": "RB Leipzig rule out January transfer for Arsenal-linked Antonio Nusa",
+      "description": "Arsenal have been dealt a blow ahead of any potential pursuit of Antonio Nusa in January after RB Leipzig made it clear they want to keep the winger for the rest of the season",
+      "published": "2026-12-17T23:22:12Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50813013/rb-leipzig-arsenal-antonio-nusa-transfer",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761390_1296x729_16-9.jpg",
+      "byline": "ESPN News Services",
       "kind": "offfield",
       "kindLabel": "Off the field",
       "teams": [
-        "Argentina"
+        "Belgium",
+        "Norway"
       ],
       "players": [
-        "Destiny Udogie",
-        "Lionel Messi"
+        "Antonio Nusa",
+        "Folarin Balogun"
+      ],
+      "score": 145
+    },
+    {
+      "id": "50813090",
+      "headline": "Are Man United right to target Simakan in January?",
+      "description": "The FC TV crew react to reports linking Mohamed Simakan with a January move to Manchester United.",
+      "published": "2026-12-17T23:20:58Z",
+      "url": "https://www.espn.com/video/clip/_/id/50813090/are-man-united-right-target-simakan-january",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dm_261217_COM_SOC_Analysis_Are_Man_United_right_to_target_Simakan_in_January3F__GLOBAL_2026-12-17/dm_261217_COM_SOC_Analysis_Are_Man_United_right_to_target_Simakan_in_January3F__GLOBAL_2026-12-17.jpg",
+      "byline": null,
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Belgium"
+      ],
+      "players": [
+        "Folarin Balogun"
+      ],
+      "score": 145
+    },
+    {
+      "id": "50812794",
+      "headline": "Endrick asks for January exit from Madrid: 'I want to leave, to get minutes'",
+      "description": "Endrick has confirmed that he wants to leave Real Madrid this January, with the young forward saying he wants \"to get minutes\" and has \"faith\" that his situation will be resolved in the upcoming transfer window.",
+      "published": "2026-12-17T23:11:45Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50812794/endrick-real-madrid-january-transfer",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761374_1296x729_16-9.jpg",
+      "byline": "Alex Kirkland",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Belgium",
+        "Brazil"
+      ],
+      "players": [
+        "Endrick",
+        "Folarin Balogun"
+      ],
+      "score": 144
+    },
+    {
+      "id": "50812977",
+      "headline": "Mitrovic downplays Revs' past finals heartbreak ahead of MLS Cup",
+      "description": "New England Revolution coach Marko Mitrovic said every club exists to win MLS Cup as his team looks to claim the trophy for the first time Friday against the Vancouver Whitecaps after falling short in its five previous finals appearances.",
+      "published": "2026-12-17T23:15:25Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50812977/mitrovic-downplays-new-england-revolution-finals-heartbreak-mls-cup",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761363_1296x729_16-9.jpg",
+      "byline": "Lizzy Becherano",
+      "kind": "preview",
+      "kindLabel": "Match preview",
+      "teams": [
+        "Belgium",
+        "England"
+      ],
+      "players": [
+        "Folarin Balogun"
       ],
       "score": 142
+    },
+    {
+      "id": "50812205",
+      "headline": "Carabao Cup semifinal draw: Liverpool to face Palace, holders Man City get Everton",
+      "description": "Record 10-time winners Liverpool will take on Crystal Palace in the semifinals of the Carabao Cup, while holders Man City will face Everton.",
+      "published": "2026-12-17T22:59:25Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50812205/carabao-cup-semifinal-draw-2026-2027-liverpool-man-city-everton",
+      "image": "https://a.espncdn.com/photo/2026/0810/r1700000_1296x729_16-9.jpg",
+      "byline": "ESPN News Services",
+      "kind": "preview",
+      "kindLabel": "Match preview",
+      "teams": [
+        "Belgium"
+      ],
+      "players": [
+        "Folarin Balogun"
+      ],
+      "score": 141
     },
     {
       "id": "50810204",
@@ -88,7 +168,26 @@
         "Robert Lewandowski",
         "Lionel Messi"
       ],
-      "score": 142
+      "score": 137
+    },
+    {
+      "id": "50810568",
+      "headline": "Two men charged after Spurs' Udogie was allegedly threatened with gun",
+      "description": "Two men have been charged in relation to an incident last year where Tottenham Hotspur defender Destiny Udogie was allegedly threatened with a gun.",
+      "published": "2026-12-17T17:52:18Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50810568/tottenham-destiny-udogie-gun-threatened-police-charge",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761252_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Destiny Udogie",
+        "Lionel Messi"
+      ],
+      "score": 136
     },
     {
       "id": "50810334",
@@ -106,7 +205,7 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 141
+      "score": 135
     },
     {
       "id": "50810749",
@@ -126,7 +225,7 @@
         "João Pedro",
         "Lionel Messi"
       ],
-      "score": 140
+      "score": 134
     },
     {
       "id": "50802285",
@@ -147,7 +246,75 @@
         "Catarina Macario",
         "Lionel Messi"
       ],
-      "score": 139
+      "score": 134
+    },
+    {
+      "id": "50813097",
+      "headline": "Is Maresca wrong to criticise Cherki's work ethic?",
+      "description": "The FC TV crew react to Manchester City manager Enzo Maresca's public criticism of Rayan Cherki.",
+      "published": "2026-12-17T23:21:49Z",
+      "url": "https://www.espn.com/video/clip/_/id/50813097/is-maresca-wrong-criticise-cherki-work-ethic",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dm_261217_COM_SOC_Analysis_Is_Maresca_wrong_to_criticise_CherkiE28099s_work_ethic3F__GLOBAL_2026-12-17/dm_261217_COM_SOC_Analysis_Is_Maresca_wrong_to_criticise_CherkiE28099s_work_ethic3F__GLOBAL_2026-12-17.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Belgium"
+      ],
+      "players": [
+        "Folarin Balogun"
+      ],
+      "score": 133
+    },
+    {
+      "id": "50812017",
+      "headline": "Sorensen defends Whitecaps' turf field, predicts 'electric' final with Revs",
+      "description": "Vancouver Whitecaps manager Jesper Sorensen defended his home venue's use of an artificial surface, saying, \"things are different for a reason,\" before predicting an electric atmosphere for the final on Friday.",
+      "published": "2026-12-17T22:39:32Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50812017/sorensen-defends-whitecaps-turf-field-predicts-electric-final-revs",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761366_1296x729_16-9.jpg",
+      "byline": "Jeff Carlisle",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Belgium"
+      ],
+      "players": [
+        "Folarin Balogun"
+      ],
+      "score": 132
+    },
+    {
+      "id": "50745983",
+      "headline": "Vinícius starts, scores as Madrid beat 4th-tier Avila in Copa del Rey",
+      "description": "Vinícius Júnior made it four goals in six matches as Real Madrid eased through to the Copa del Rey last-16 with a 3-1 victory at minnows Avila on Thursday.",
+      "published": "2026-12-17T22:21:27Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401938083",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761354_1024x576_16-9.jpg",
+      "byline": "PA",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Belgium"
+      ],
+      "players": [
+        "Folarin Balogun"
+      ],
+      "score": 131
+    },
+    {
+      "id": "50797948",
+      "headline": "FIFA Council OKs three direct qualifying spots for CONMEBOL in 2030",
+      "description": "The FIFA Council cleared three direct qualification spots for South America in 2030, with the chance for two more through intercontinental playoffs.",
+      "published": "2026-12-16T15:19:22Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50797948/fifa-council-three-direct-qualifying-spots-conmebol-2030",
+      "image": "https://a.espncdn.com/photo/2026/0831/r1709624_3_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [],
+      "players": [],
+      "score": 128
     },
     {
       "id": "50810299",
@@ -165,7 +332,7 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 130
+      "score": 125
     },
     {
       "id": "50809822",
@@ -186,7 +353,7 @@
         "Djed Spence",
         "Lionel Messi"
       ],
-      "score": 129
+      "score": 124
     },
     {
       "id": "50810418",
@@ -205,7 +372,7 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 129
+      "score": 124
     },
     {
       "id": "50789092",
@@ -219,7 +386,7 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 95
+      "score": 80
     },
     {
       "id": "50778264",
@@ -235,7 +402,7 @@
         "South Africa"
       ],
       "players": [],
-      "score": 50
+      "score": 40
     },
     {
       "id": "50752979",
@@ -251,21 +418,7 @@
         "USA"
       ],
       "players": [],
-      "score": 40
-    },
-    {
-      "id": "50752626",
-      "headline": "FIFA cancels in-person The Best gala with online relaunch planned for 2027",
-      "description": "FIFA said there will be no in-person gala for the 2026 The Best awards ceremony with an online relaunch set for 2027.",
-      "published": "2026-12-11T17:21:21Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50752626/fifa-cancels-best-gala-online-relaunch-dubai-2027",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758415_1296x729_16-9.jpg",
-      "byline": "Associated Press",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [],
-      "players": [],
-      "score": 26
+      "score": 30
     },
     {
       "id": "50470402",
@@ -355,22 +508,6 @@
       "score": 22
     },
     {
-      "id": "50721263",
-      "headline": "China, South Korea lead 8 Asian countries backing Infantino FIFA reelection",
-      "description": "China and South Korea as well as six other Asian countries have publicly backed FIFA president Gianni Infantino for reelection.",
-      "published": "2026-12-08T11:54:44Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50721263/china-south-korea-8-asian-countries-fifa-infantino",
-      "image": "https://a.espncdn.com/photo/2026/1015/r1731163_1296x729_16-9.jpg",
-      "byline": "Associated Press",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Korea Republic"
-      ],
-      "players": [],
-      "score": 20
-    },
-    {
       "id": "50498344",
       "headline": "Why FIFA reelection will be a formality for Teflon-like Gianni Infantino",
       "description": "Despite scandals, controversy and legal challenges, Gianni Infantino looks all but certain to secure a landslide reelection as FIFA president and another four years in charge.",
@@ -397,6 +534,20 @@
       "teams": [],
       "players": [],
       "score": 18
+    },
+    {
+      "id": "50752626",
+      "headline": "FIFA cancels in-person The Best gala with online relaunch planned for 2027",
+      "description": "FIFA said there will be no in-person gala for the 2026 The Best awards ceremony with an online relaunch set for 2027.",
+      "published": "2026-12-11T17:21:21Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50752626/fifa-cancels-best-gala-online-relaunch-dubai-2027",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758415_1296x729_16-9.jpg",
+      "byline": "Associated Press",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [],
+      "players": [],
+      "score": 16
     },
     {
       "id": "50402359",
@@ -650,6 +801,22 @@
       "score": 13
     },
     {
+      "id": "50721263",
+      "headline": "China, South Korea lead 8 Asian countries backing Infantino FIFA reelection",
+      "description": "China and South Korea as well as six other Asian countries have publicly backed FIFA president Gianni Infantino for reelection.",
+      "published": "2026-12-08T11:54:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50721263/china-south-korea-8-asian-countries-fifa-infantino",
+      "image": "https://a.espncdn.com/photo/2026/1015/r1731163_1296x729_16-9.jpg",
+      "byline": "Associated Press",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Korea Republic"
+      ],
+      "players": [],
+      "score": 10
+    },
+    {
       "id": "50586803",
       "headline": "Dylan Tombides' legacy lives on at FIFA Under-17 World Cup",
       "description": "As part of this year's U17 World Cup, nearly every player has been offered the chance to learn who Dylan Tombides is and the legacy his family has forged in his honour since his death.",
@@ -672,165 +839,6 @@
       "published": "2026-11-25T13:59:05Z",
       "url": "https://www.espn.com/soccer/story/_/id/50592349/infantino-challenger-tashima-term-limits-fifa-president",
       "image": "https://a.espncdn.com/photo/2026/1015/r1731163_1296x729_16-9.jpg",
-      "byline": "Associated Press",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Japan"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50587357",
-      "headline": "Guardiola 'embarrassed' to say no to Italy, national team my 'next step'",
-      "description": "Pep Guardiola said he felt \"embarrassed\" to turn down the head coaching position with Italy, but added he could return to coaching in the future and, if he did, would like to do it with a national team.",
-      "published": "2026-11-25T02:11:10Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50587357/guardiola-embarrassed-italy-national-team-next",
-      "image": "https://a.espncdn.com/photo/2026/0729/r1695077_1296x729_16-9.jpg",
-      "byline": "ESPN News Services",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "USA"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50542739",
-      "headline": "CONMEBOL backs Infantino's reelection as FIFA president",
-      "description": "Support for the reelection of FIFA president Gianni Infantino was reaffirmed by the 10 members of CONMEBOL on Friday.",
-      "published": "2026-11-20T19:51:36Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50542739/conmebol-backs-infantino-reelection-fifa-president",
-      "image": "https://a.espncdn.com/photo/2025/0410/r1476780_1296x729_16-9.jpg",
-      "byline": "Associated Press",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina",
-        "Uruguay",
-        "Paraguay"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50506499",
-      "headline": "2030 World Cup Power Rankings: Who are the top 15 nations in the men's game?",
-      "description": "England's statement win over Spain has shaken up ESPN's World Cup Power Rankings, but our experts still back La Roja as the team to beat.",
-      "published": "2026-11-18T14:02:00Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50506499/soccer-world-cup-power-rankings-usmnt-spain",
-      "image": "https://a.espncdn.com/photo/2026/1118/r1747490_1296x729_16-9.jpg",
-      "byline": "James Tyler",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Spain",
-        "France",
-        "England",
-        "Portugal",
-        "Brazil",
-        "Morocco",
-        "Argentina",
-        "Germany",
-        "Norway",
-        "Netherlands",
-        "Belgium",
-        "Colombia",
-        "Japan"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50509967",
-      "headline": "France FA boss Diallo confirms bid to challenge Infantino for FIFA presidency",
-      "description": "French Football Federation leader Philippe Diallo confirmed his intention on Tuesday to challenge Gianni Infantino for the FIFA presidency.",
-      "published": "2026-11-17T13:44:49Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50509967/france-fa-diallo-confirms-challenge-infantino-fifa",
-      "image": "https://a.espncdn.com/photo/2026/0728/r1694552_1296x729_16-9.jpg",
-      "byline": "Associated Press",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "France"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50502389",
-      "headline": "The USMNT doesn't need a hero like Pep Guardiola as its next manager",
-      "description": "The U.S. men's national team is saying goodbye to Mauricio Pochettino while hoping to attract Pep Guardiola as its next manager. But is a superstar coach what this team really needs?",
-      "published": "2026-11-17T10:47:56Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50502389/usmnt-pep-guardiola-mauricio-pochettino-manchester-city",
-      "image": "https://a.espncdn.com/photo/2026/1117/r1747006_1296x729_16-9.jpg",
-      "byline": "Ryan O'Hanlon",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "USA"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50507180",
-      "headline": "Stoic until the end, Japan's Hajime Moriyasu can finally let emotions flow",
-      "description": "Even up until the eve of his final game in charge of Japan, Hajime Moriyasu remained solely focused on the task ahead.",
-      "published": "2026-11-17T07:02:56Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50507180/hajime-moriyasu-japan-reign-ends-tuesday",
-      "image": "https://a.espncdn.com/photo/2026/1117/r1746964_1296x729_16-9.jpg",
-      "byline": "Gabriel Tan",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Japan"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50500125",
-      "headline": "Klopp: FIFA worse under Infantino than Blatter",
-      "description": "Klopp: FIFA worse under Infantino than Blatter",
-      "published": "2026-11-16T10:01:50Z",
-      "url": "https://www.espn.com/video/clip/_/id/50500125/fifa-worse-infantino-blatter",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1116/dm_261116_COM_SOC_Presser_Klopp_FIFA_worse_under_Infantino_than_Blatter_161126_GLOBAL/dm_261116_COM_SOC_Presser_Klopp_FIFA_worse_under_Infantino_than_Blatter_161126_GLOBAL.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Germany"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50479233",
-      "headline": "Stars set Singapore alight as Japan exact revenge on Brazil with dramatic late win",
-      "description": "Japan have exacted revenge over Brazil for their World Cup elimination with a dramatic 3-2 win in Singapore on Saturday.",
-      "published": "2026-11-14T15:24:28Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50479233/japan-revenge-brazil-dramatic-late-win",
-      "image": "https://a.espncdn.com/photo/2026/1114/r1745640_1296x729_16-9.jpg",
-      "byline": "Gabriel Tan",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Japan",
-        "Brazil"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50387286",
-      "headline": "FIFA Council's Tashima to challenge Infantino in March elections - reports",
-      "description": "FIFA Council member Kohzo Tashima intends to run for president of the global football body against incumbent Gianni Infantino, Japanese media reported.",
-      "published": "2026-11-05T12:51:52Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50387286/fifa-council-japan-tashima-challenge-infantino-reports",
-      "image": "https://a.espncdn.com/photo/2020/0317/r680435_1296x729_16-9.jpg",
       "byline": "Associated Press",
       "kind": "news",
       "kindLabel": "News",
