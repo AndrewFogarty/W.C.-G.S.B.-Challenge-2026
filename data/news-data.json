@@ -1,10 +1,11 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-17T08:58:35.064Z",
+  "updated": "2026-12-17T15:44:19.553Z",
   "counts": {
-    "offfield": 7,
+    "offfield": 8,
     "news": 37,
-    "preview": 4
+    "injury": 1,
+    "preview": 2
   },
   "items": [
     {
@@ -21,7 +22,7 @@
         "USA"
       ],
       "players": [],
-      "score": 189
+      "score": 179
     },
     {
       "id": "50800034",
@@ -35,7 +36,7 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 182
+      "score": 172
     },
     {
       "id": "50797948",
@@ -49,151 +50,148 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 160
+      "score": 149
     },
     {
-      "id": "50797142",
-      "headline": "Carabao Cup semifinal draw: When is it, how to watch?",
-      "description": "The 2026-27 Carabao Cup semifinal draw is right around the corner.",
-      "published": "2026-12-17T07:51:49Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760614_1296x729_16-9.jpg",
-      "byline": "Grace Allen",
-      "kind": "preview",
-      "kindLabel": "Match preview",
+      "id": "50796781",
+      "headline": "ESPN ScoutCenter: Who could Bayern Munich sign to replace the injured Harry Kane?",
+      "description": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
+      "published": "2026-12-17T11:04:35Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
+      "image": "https://a.espncdn.com/photo/2026/1216/r1760654_1296x729_16-9.jpg",
+      "byline": "Tor-Kristian Karlsen",
+      "kind": "injury",
+      "kindLabel": "Injury",
       "teams": [
         "Argentina"
       ],
       "players": [
+        "Harry Kane",
         "Lionel Messi"
       ],
       "score": 140
     },
     {
-      "id": "50807134",
-      "headline": "Neil Etheridge sees Philippine football's progress but believes more is needed",
-      "description": "Neil Etheridge believes more can be done for Philippine football despite its undeniable recent progress.",
-      "published": "2026-12-17T06:51:59Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50807134/neil-etheridge-philippine-football-more-progress",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761073_2_1296x729_16-9.jpg",
-      "byline": "Mikhail De Guzman",
+      "id": "50807551",
+      "headline": "Transfer rumors, news: Man United eye Dortmund defender Nico Schlotterbeck",
+      "description": "Borussia Dortmund center back Nico Schlotterbeck is on the radar of Manchester United. Transfer Talk has the latest.",
+      "published": "2026-12-17T11:06:18Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+      "image": "https://a.espncdn.com/photo/2026/0613/r1672541_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Nico Schlotterbeck",
+        "Lionel Messi"
+      ],
+      "score": 138
+    },
+    {
+      "id": "50809088",
+      "headline": "Thy at the double once more as Sailors rescue point at Svay Rieng",
+      "description": "For the second consecutive game, Lennart Thy was the two-goal hero for Lion City Sailors in Thursday's 2-2 draw at PKR Svay Rieng in the ASEAN Club Championship. (Credit: SPORTFIVE)",
+      "published": "2026-12-17T14:18:44Z",
+      "url": "https://www.espn.com/video/clip/_/id/50809088/thy-double-once-more-sailors-rescue-point-svay-rieng",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dm_261217_ACC-SRvLCS/dm_261217_ACC-SRvLCS.jpg",
+      "byline": null,
       "kind": "news",
       "kindLabel": "News",
       "teams": [
         "Argentina"
       ],
       "players": [
-        "Neil Etheridge",
+        "Lionel Messi"
+      ],
+      "score": 131
+    },
+    {
+      "id": "50808810",
+      "headline": "Belgium consider legal action over FIFA decision to clear USMNT's Balogun",
+      "description": "Belgium's football association is seeking \"external legal expertise\" as it continues to push for answers from FIFA over the Folarin Balogun case.",
+      "published": "2026-12-17T13:59:40Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
+      "image": "https://a.espncdn.com/photo/2026/0718/r1691026_1296x729_16-9.jpg",
+      "byline": "ESPN News Services",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina",
+        "Belgium",
+        "USA"
+      ],
+      "players": [
         "Lionel Messi"
       ],
       "score": 130
     },
     {
-      "id": "50803589",
-      "headline": "Sources: Gil travels to Spain on Kraft's jet for child's birth ahead of MLS Cup",
-      "description": "New England Revolution captain Carles Gil is having an eventful week in preparation for Friday's MLS Cup final.",
-      "published": "2026-12-17T00:12:42Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50803589/mls-cup-final-carles-gil-new-england-revolution-spain-child",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760961_1296x729_16-9.jpg",
-      "byline": "Lizzy Becherano",
-      "kind": "preview",
-      "kindLabel": "Match preview",
+      "id": "50789828",
+      "headline": "MLS Cup predictions: Will Vancouver's revenge tour extend Revs' winless run?",
+      "description": "Vancouver is on a mission after losing last year's MLS Cup, but New England has lost five straight finals. Who will win? We make our predictions.",
+      "published": "2026-12-17T13:16:43Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50789828/mls-cup-predictions-vancouver-new-england",
+      "image": "https://a.espncdn.com/photo/2026/1215/r1760358_1296x729_16-9.jpg",
+      "byline": "Joseph Lowery",
+      "kind": "news",
+      "kindLabel": "News",
       "teams": [
         "Argentina",
-        "Spain",
         "England"
       ],
       "players": [
-        "Carles Gil",
         "Lionel Messi"
       ],
       "score": 129
     },
     {
-      "id": "50806088",
-      "headline": "Auckland FC sacks Pedro Moreira, John Hutchinson exits Central Coast Mariners",
-      "description": "Auckland FC and the Central Coast Mariners are looking for new A-League Men's coaches after the departures of Pedro Moreira and John Hutchinson.",
-      "published": "2026-12-17T04:36:07Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50806088/aleague-coach-exits-men-auckland-central-coast-mariners",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761058_1295x729_16-9.png",
-      "byline": "AAP",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 126
-    },
-    {
-      "id": "50804427",
-      "headline": "USMNT snubs left Revs keeper Turner '100%' with chip on shoulder",
-      "description": "New England Revolution goalkeeper Matt Turner said he's going into MLS Cup against the Vancouver Whitecaps on Dec. 18 with a chip on his shoulder following the disappointment of not playing for the United States at the World Cup.",
-      "published": "2026-12-17T02:16:19Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50804427/usmnt-snubs-revolution-matt-turner",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1760990_1296x729_16-9.jpg",
-      "byline": "Lizzy Becherano",
+      "id": "50808567",
+      "headline": "Jermain Defoe reflects on failed Man United move: 'I wanted it to happen'",
+      "description": "Former Tottenham and West Ham striker Jermain Defoe has revealed that joining Manchester United was one of the few things he wanted to achieve in his playing career that never materialised.",
+      "published": "2026-12-17T13:01:22Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50808567/jermain-defoe-man-united-west-ham-tottenham-england",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761097_4_1296x729_16-9.jpg",
+      "byline": "ESPN",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
         "Argentina",
-        "USA",
         "England"
       ],
       "players": [
-        "Matt Turner",
         "Lionel Messi"
       ],
-      "score": 123
+      "score": 129
     },
     {
-      "id": "50803899",
-      "headline": "Müller: Criticism of MLS not about pro-rel, just want every game to 'matter'",
-      "description": "Vancouver Whitecaps attacker Thomas Müller said Wednesday his criticism of MLS had nothing to do with a lack of promotion and relegation, but that he wished that every game mattered throughout the season.",
-      "published": "2026-12-17T01:33:39Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50803899/thomas-muller-mls-promotion-relegation",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1760967_1024x576_16-9.jpg",
-      "byline": "Lizzy Becherano",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Thomas Müller",
-        "Lionel Messi"
-      ],
-      "score": 122
-    },
-    {
-      "id": "50804139",
-      "headline": "Nestory Irankunda scores screamer in Sporting CP's 7-1 win",
-      "description": "Socceroos star Nestory Irankunda's thumping strike helps Sporting CP to 7-1 win over Atletico CP.",
-      "published": "2026-12-17T00:52:06Z",
-      "url": "https://www.espn.com/video/clip/_/id/50804139/nestory-irankunda-scores-screamer-sporting-cp-7-1-win",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/Int_261216_Soccer_HIGHLIGHT_Nestory_Irankunda_scores_screamer_in_Sporting_CPs_7-1_win_20261217_AUS/Int_261216_Soccer_HIGHLIGHT_Nestory_Irankunda_scores_screamer_in_Sporting_CPs_7-1_win_20261217_AUS.jpg",
-      "byline": null,
+      "id": "50808512",
+      "headline": "Samuel Umtiti reveals battle with depression after 2018 World Cup triumph",
+      "description": "France's 2018 World Cup winner Samuel Umtiti has opened up about his battle with depression, describing his country's triumph in Russia as the \"best and worst moment\" of his life.",
+      "published": "2026-12-17T12:37:21Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50808512/samuel-umtiti-world-cup-depression",
+      "image": "https://a.espncdn.com/photo/2025/0915/r1546109_1296x729_16-9.jpg",
+      "byline": "Adriana Garcia",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
         "Argentina",
-        "Australia"
+        "France"
       ],
       "players": [
-        "Nestory Irankunda",
         "Lionel Messi"
       ],
-      "score": 121
+      "score": 128
     },
     {
-      "id": "50802895",
-      "headline": "Liverpool flex the strength in depth they'll need for holiday fixtures",
-      "description": "Liverpool will need their fringe players to step up over the festive period, and Wednesday's Carabao Cup quarterfinal win showed what they're capable of.",
-      "published": "2026-12-17T00:09:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50802895/liverpool-depth-carabao-cup-bournemouth",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760928_1296x729_16-9.jpg",
+      "id": "50808308",
+      "headline": "James McConnell admits he may leave Liverpool in search of more playing time",
+      "description": "Liverpool midfielder James McConnell has said he will \"savour\" his impressive display in Wednesday's 4-2 victory over Bournemouth but admitted he may need to leave the club in search of more game time.",
+      "published": "2026-12-17T12:00:10Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50808308/james-mcconnell-liverpool-future-bournemouth",
+      "image": "https://a.espncdn.com/photo/2026/1216/r1760874_1296x729_16-9.jpg",
       "byline": "Beth Lindop",
       "kind": "news",
       "kindLabel": "News",
@@ -201,9 +199,10 @@
         "Argentina"
       ],
       "players": [
+        "James McConnell",
         "Lionel Messi"
       ],
-      "score": 120
+      "score": 127
     },
     {
       "id": "50789092",
@@ -217,7 +216,7 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 112
+      "score": 102
     },
     {
       "id": "50778264",
@@ -233,7 +232,7 @@
         "South Africa"
       ],
       "players": [],
-      "score": 64
+      "score": 54
     },
     {
       "id": "50752979",
