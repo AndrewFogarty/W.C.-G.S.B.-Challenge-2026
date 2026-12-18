@@ -1,11 +1,11 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-18T15:30:15.837Z",
+  "updated": "2026-12-18T23:34:07.793Z",
   "counts": {
-    "news": 34,
-    "offfield": 8,
+    "news": 35,
     "injury": 1,
-    "preview": 5
+    "offfield": 10,
+    "preview": 2
   },
   "items": [
     {
@@ -25,7 +25,7 @@
         "Carlos Tevez",
         "Lionel Messi"
       ],
-      "score": 207
+      "score": 195
     },
     {
       "id": "50813725",
@@ -41,7 +41,7 @@
         "USA"
       ],
       "players": [],
-      "score": 179
+      "score": 166
     },
     {
       "id": "50808810",
@@ -59,15 +59,52 @@
       "players": [
         "Folarin Balogun"
       ],
-      "score": 164
+      "score": 152
+    },
+    {
+      "id": "50821031",
+      "headline": "Xabi Alonso happy to bank on Danny Welbeck as injuries hit Chelsea forward line",
+      "description": "Xabi Alonso is confident he will get what he needs from Danny Welbeck after the striker's underwhelming start to life at Chelsea.",
+      "published": "2026-12-18T22:13:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50821031/chelsea-xabi-alonso-danny-welbeck-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761747_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "injury",
+      "kindLabel": "Injury",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Danny Welbeck",
+        "Carlos Tevez"
+      ],
+      "score": 145
+    },
+    {
+      "id": "50821440",
+      "headline": "Will Nusa end up at Arsenal or PSG?",
+      "description": "The FC TV crew react to Antonio Nusa being linked to Arsenal and Paris Saint Germain in the January transfer window.",
+      "published": "2026-12-18T23:03:32Z",
+      "url": "https://www.espn.com/video/clip/_/id/50821440/will-nusa-end-arsenal-psg",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Analysis_Will_Nusa_end_up_at_Arsenal_or_PSG3F_GLOBAL_2026-12-18/dm_261218_COM_SOC_Analysis_Will_Nusa_end_up_at_Arsenal_or_PSG3F_GLOBAL_2026-12-18.jpg",
+      "byline": null,
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Carlos Tevez"
+      ],
+      "score": 144
     },
     {
       "id": "50816453",
-      "headline": "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
-      "description": "Arsenal have turned to other targets as RB Leipzig aren't willing to let winger Antonio Nusa leave in January. Transfer Talk has the latest.",
-      "published": "2026-12-18T15:10:42Z",
+      "headline": "Transfer rumors, news: Spurs could move for former Juventus striker Vlahovic",
+      "description": "Tottenham Hotspur are considering a deal for Dusan Vlahovic, who now plies his trade in Turkiye. Transfer Talk has the latest.",
+      "published": "2026-12-18T22:28:17Z",
       "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758087_1296x729_16-9.jpg",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761753_1296x729_16-9.jpg",
       "byline": "ESPN",
       "kind": "offfield",
       "kindLabel": "Off the field",
@@ -75,159 +112,103 @@
         "Argentina"
       ],
       "players": [
-        "Antonio Nusa",
-        "Abde Ezzalzouli",
+        "Dusan Vlahovic",
         "Carlos Tevez"
       ],
-      "score": 145
+      "score": 143
     },
     {
-      "id": "50817947",
-      "headline": "Flick: Barcelona hopeful Lamine Yamal can make January return from injury",
-      "description": "Lamine Yamal should return for the Barcelona derby against Espanyol at the start of January but will have to work hard over the Christmas break.",
-      "published": "2026-12-18T14:06:51Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50817947/barcelona-hopeful-lamine-yamal-january-return-hansi-flick",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755461_1296x729_16-9.jpg",
-      "byline": "Sam Marsden",
-      "kind": "injury",
-      "kindLabel": "Injury",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lamine Yamal",
-        "Carlos Tevez"
-      ],
-      "score": 145
-    },
-    {
-      "id": "50817837",
-      "headline": "Real Madrid drawn against giant killers Europa in Copa del Rey round of 16",
-      "description": "Real Madrid will face giant killers Europa in the Copa del Rey round of 16, while Barcelona travel to Sporting Gijón.",
-      "published": "2026-12-18T13:37:51Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50817837/real-madrid-europa-barcelona",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761545_1296x729_16-9.jpg",
-      "byline": "Sam Marsden",
-      "kind": "preview",
-      "kindLabel": "Match preview",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Carlos Tevez"
-      ],
-      "score": 139
-    },
-    {
-      "id": "50817649",
-      "headline": "Hislop and Gomez predict the 2026 MLS Cup winner",
-      "description": "Shaka Hislop and Herc Gomez give their predictions ahead of the 2026 MLS Cup final between the Vancouver Whitecaps and the New England Revolution.",
-      "published": "2026-12-18T12:40:50Z",
-      "url": "https://www.espn.com/video/clip/_/id/50817649/hislop-gomez-predict-2026-mls-cup-winner",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_ANALYSIS_Hislop_and_Gomez_predict_the_2026_MLS_Cup_winner_2026_12_18/dm_261218_COM_SOC_ANALYSIS_Hislop_and_Gomez_predict_the_2026_MLS_Cup_winner_2026_12_18.jpg",
-      "byline": null,
-      "kind": "preview",
-      "kindLabel": "Match preview",
+      "id": "50820796",
+      "headline": "Kansas City Current announce arrival of teen star Kaylane in $1 million deal",
+      "description": "The Kansas City Current have signed 18-year-old Brazilian midfielder Kaylane following a $1 million transfer from Flamengo in a record piece of business for both clubs.",
+      "published": "2026-12-18T22:03:41Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50820796/kansas-city-current-kaylane-flamengo-brazil-nwsl",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761733_1296x729_16-9.jpg",
+      "byline": "Jeff Kassouf",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
       "teams": [
         "Argentina",
-        "England"
+        "Brazil"
       ],
       "players": [
         "Carlos Tevez"
       ],
-      "score": 138
+      "score": 143
     },
     {
-      "id": "50817613",
-      "headline": "Arsenal draw PSG in UWCL knockout phase playoffs",
-      "description": "Arsenal find out their opponents for the UEFA Women's Champions League knockout phase playoff.",
-      "published": "2026-12-18T12:33:17Z",
-      "url": "https://www.espn.com/video/clip/_/id/50817613/arsenal-draw-psg-uwcl-knockout-phase-playoffs",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_News_Arsenal_draw_PSG_in_UWCL_knockout_phase_playoffs_20261218_GLOBAL/dm_261218_COM_SOC_News_Arsenal_draw_PSG_in_UWCL_knockout_phase_playoffs_20261218_GLOBAL.jpg",
+      "id": "50819933",
+      "headline": "How should U.S. fans feel about Martinez as next coach? Will he succeed?",
+      "description": "ESPN's experts share their immediate reactions to the expected hiring of Roberto Martinez as the USMNT's next coach.",
+      "published": "2026-12-18T22:47:57Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50819933/roberto-martinez-coach-united-states-soccer",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761731_1296x729_16-9.jpg",
+      "byline": "Lizzy Becherano, Jeff Carlisle, Bill Connelly and Cesar Hernandez",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina",
+        "USA"
+      ],
+      "players": [
+        "Carlos Tevez"
+      ],
+      "score": 132
+    },
+    {
+      "id": "50820433",
+      "headline": "Juan Carlos Amorós on shortlist for new Denver Summit FC head coach - sources",
+      "description": "Two-time NWSL Championship-winning coach Juan Carlos Amorós is one of the names on Denver Summit FC's shortlist for their next head coaching hire, multiple sources told ESPN.",
+      "published": "2026-12-18T22:42:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50820433/denver-summit-nwsl-nick-cushing-juan-carlos-amoros",
+      "image": "https://a.espncdn.com/photo/2026/0425/r1649251_1296x729_16-9.jpg",
+      "byline": "Jeff Kassouf",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Carlos Tevez"
+      ],
+      "score": 132
+    },
+    {
+      "id": "50813101",
+      "headline": "Díaz helps Bayern get back on track with win over Bremen",
+      "description": "Bayern Munich returned to winning ways and moved to within a point of the Bundesliga summit thanks to a 2-0 win at home to Werder Bremen.",
+      "published": "2026-12-18T22:23:14Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401884700",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761743_1296x729_16-9.jpg",
+      "byline": "ESPN News Services",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Carlos Tevez"
+      ],
+      "score": 131
+    },
+    {
+      "id": "50820431",
+      "headline": "Gomez: Fans will be underwhelmed by Martinez USMNT appointment",
+      "description": "Futbol Americas' Mauricio Pedroza and Herculez Gomez react to reports stating that Roberto Martinez is close to joining USMNT as head coach.",
+      "published": "2026-12-18T20:35:37Z",
+      "url": "https://www.espn.com/video/clip/_/id/50820431/fans-underwhelmed-martinez-usmnt-appointment",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Analysis_Gomez3A_Fans_will_be_underwhelmed_by_Martinez_USMNT_appointment_GLOBAL_2026-12-18/dm_261218_COM_SOC_Analysis_Gomez3A_Fans_will_be_underwhelmed_by_Martinez_USMNT_appointment_GLOBAL_2026-12-18.jpg",
       "byline": null,
-      "kind": "preview",
-      "kindLabel": "Match preview",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 138
-    },
-    {
-      "id": "50818148",
-      "headline": "Timothée Chalamet tells Levi Colwill: Football heartbreak led to acting career",
-      "description": "Actor Timothee Chalamet has shed light on his youth football career in an interview with Levi Colwill, telling the Chelsea defender that the experience gave him a \"hunger\" for performing.",
-      "published": "2026-12-18T14:28:06Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50818148/timothee-chalamet-levi-colwill-chelsea",
-      "image": "https://a.espncdn.com/photo/2025/0830/r1538691_1296x729_16-9.jpg",
-      "byline": "Jamie Barton",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Levi Colwill",
-        "Joe Gomez",
-        "Carlos Tevez"
-      ],
-      "score": 131
-    },
-    {
-      "id": "50818097",
-      "headline": "FA chief executive Mark Bullingham's annual pay rises 8% to £958,000",
-      "description": "Football Association chief executive Mark Bullingham's total pay for the year ending July 31 was up by 8% to £958,000 ($1.23m) the governing body's annual report states.",
-      "published": "2026-12-18T14:24:07Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50818097/mark-bullingham-fa-salary-increase",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761556_1296x729_16-9.jpg",
-      "byline": "PA",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
+        "Argentina",
+        "USA"
       ],
       "players": [
         "Carlos Tevez"
       ],
-      "score": 131
-    },
-    {
-      "id": "50818018",
-      "headline": "Tiger attack victim to be honoured by the football club he supported",
-      "description": "The victim of a tiger attack will receive a tribute from Wycombe Wanderers, the football club he supported and was employed by.",
-      "published": "2026-12-18T13:57:45Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50818018/william-chapman-wycombe-wanderers-tiger-attack",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761553_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Carlos Tevez"
-      ],
-      "score": 131
-    },
-    {
-      "id": "50817775",
-      "headline": "Marseille docked one point in financial watchdog ruling",
-      "description": "- French soccer club Marseille has been docked one point by the French league's financial watchdog.",
-      "published": "2026-12-18T13:34:07Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50817775/marseille-docked-one-point-financial-watchdog-ruling",
-      "image": "https://a.espncdn.com/photo/2026/0920/r1719690_1296x729_16-9.jpg",
-      "byline": "Associated Press",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Carlos Tevez"
-      ],
-      "score": 130
+      "score": 129
     },
     {
       "id": "50799464",
@@ -243,7 +224,7 @@
         "USA"
       ],
       "players": [],
-      "score": 113
+      "score": 101
     },
     {
       "id": "50800034",
@@ -257,7 +238,7 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 106
+      "score": 94
     },
     {
       "id": "50797948",
@@ -271,7 +252,7 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 84
+      "score": 72
     },
     {
       "id": "50789092",
@@ -285,7 +266,7 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 36
+      "score": 26
     },
     {
       "id": "50470402",
@@ -839,6 +820,22 @@
       "kindLabel": "News",
       "teams": [
         "Japan"
+      ],
+      "players": [],
+      "score": 10
+    },
+    {
+      "id": "50500125",
+      "headline": "Klopp: FIFA worse under Infantino than Blatter",
+      "description": "Klopp: FIFA worse under Infantino than Blatter",
+      "published": "2026-11-16T10:01:50Z",
+      "url": "https://www.espn.com/video/clip/_/id/50500125/fifa-worse-infantino-blatter",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1116/dm_261116_COM_SOC_Presser_Klopp_FIFA_worse_under_Infantino_than_Blatter_161126_GLOBAL/dm_261116_COM_SOC_Presser_Klopp_FIFA_worse_under_Infantino_than_Blatter_161126_GLOBAL.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Germany"
       ],
       "players": [],
       "score": 10
