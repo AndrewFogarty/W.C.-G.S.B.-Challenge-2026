@@ -1,12 +1,32 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-18T08:51:17.668Z",
+  "updated": "2026-12-18T15:30:15.837Z",
   "counts": {
     "news": 34,
-    "offfield": 10,
-    "preview": 4
+    "offfield": 8,
+    "injury": 1,
+    "preview": 5
   },
   "items": [
+    {
+      "id": "50817354",
+      "headline": "Tevez reveals how 'special' Messi told him he would play at farewell match",
+      "description": "Carlos Tevez thanks Lionel Messi for agreeing to play in his final match in front of fans in Buenos Aires.",
+      "published": "2026-12-18T11:42:49Z",
+      "url": "https://www.espn.com/video/clip/_/id/50817354/tevez-reveals-how-special-messi-told-play-farewell-match",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Carlos Tevez",
+        "Lionel Messi"
+      ],
+      "score": 207
+    },
     {
       "id": "50813725",
       "headline": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
@@ -21,7 +41,7 @@
         "USA"
       ],
       "players": [],
-      "score": 199
+      "score": 179
     },
     {
       "id": "50808810",
@@ -39,7 +59,175 @@
       "players": [
         "Folarin Balogun"
       ],
-      "score": 184
+      "score": 164
+    },
+    {
+      "id": "50816453",
+      "headline": "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
+      "description": "Arsenal have turned to other targets as RB Leipzig aren't willing to let winger Antonio Nusa leave in January. Transfer Talk has the latest.",
+      "published": "2026-12-18T15:10:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758087_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Antonio Nusa",
+        "Abde Ezzalzouli",
+        "Carlos Tevez"
+      ],
+      "score": 145
+    },
+    {
+      "id": "50817947",
+      "headline": "Flick: Barcelona hopeful Lamine Yamal can make January return from injury",
+      "description": "Lamine Yamal should return for the Barcelona derby against Espanyol at the start of January but will have to work hard over the Christmas break.",
+      "published": "2026-12-18T14:06:51Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50817947/barcelona-hopeful-lamine-yamal-january-return-hansi-flick",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755461_1296x729_16-9.jpg",
+      "byline": "Sam Marsden",
+      "kind": "injury",
+      "kindLabel": "Injury",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lamine Yamal",
+        "Carlos Tevez"
+      ],
+      "score": 145
+    },
+    {
+      "id": "50817837",
+      "headline": "Real Madrid drawn against giant killers Europa in Copa del Rey round of 16",
+      "description": "Real Madrid will face giant killers Europa in the Copa del Rey round of 16, while Barcelona travel to Sporting Gijón.",
+      "published": "2026-12-18T13:37:51Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50817837/real-madrid-europa-barcelona",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761545_1296x729_16-9.jpg",
+      "byline": "Sam Marsden",
+      "kind": "preview",
+      "kindLabel": "Match preview",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Carlos Tevez"
+      ],
+      "score": 139
+    },
+    {
+      "id": "50817649",
+      "headline": "Hislop and Gomez predict the 2026 MLS Cup winner",
+      "description": "Shaka Hislop and Herc Gomez give their predictions ahead of the 2026 MLS Cup final between the Vancouver Whitecaps and the New England Revolution.",
+      "published": "2026-12-18T12:40:50Z",
+      "url": "https://www.espn.com/video/clip/_/id/50817649/hislop-gomez-predict-2026-mls-cup-winner",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_ANALYSIS_Hislop_and_Gomez_predict_the_2026_MLS_Cup_winner_2026_12_18/dm_261218_COM_SOC_ANALYSIS_Hislop_and_Gomez_predict_the_2026_MLS_Cup_winner_2026_12_18.jpg",
+      "byline": null,
+      "kind": "preview",
+      "kindLabel": "Match preview",
+      "teams": [
+        "Argentina",
+        "England"
+      ],
+      "players": [
+        "Carlos Tevez"
+      ],
+      "score": 138
+    },
+    {
+      "id": "50817613",
+      "headline": "Arsenal draw PSG in UWCL knockout phase playoffs",
+      "description": "Arsenal find out their opponents for the UEFA Women's Champions League knockout phase playoff.",
+      "published": "2026-12-18T12:33:17Z",
+      "url": "https://www.espn.com/video/clip/_/id/50817613/arsenal-draw-psg-uwcl-knockout-phase-playoffs",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_News_Arsenal_draw_PSG_in_UWCL_knockout_phase_playoffs_20261218_GLOBAL/dm_261218_COM_SOC_News_Arsenal_draw_PSG_in_UWCL_knockout_phase_playoffs_20261218_GLOBAL.jpg",
+      "byline": null,
+      "kind": "preview",
+      "kindLabel": "Match preview",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 138
+    },
+    {
+      "id": "50818148",
+      "headline": "Timothée Chalamet tells Levi Colwill: Football heartbreak led to acting career",
+      "description": "Actor Timothee Chalamet has shed light on his youth football career in an interview with Levi Colwill, telling the Chelsea defender that the experience gave him a \"hunger\" for performing.",
+      "published": "2026-12-18T14:28:06Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50818148/timothee-chalamet-levi-colwill-chelsea",
+      "image": "https://a.espncdn.com/photo/2025/0830/r1538691_1296x729_16-9.jpg",
+      "byline": "Jamie Barton",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Levi Colwill",
+        "Joe Gomez",
+        "Carlos Tevez"
+      ],
+      "score": 131
+    },
+    {
+      "id": "50818097",
+      "headline": "FA chief executive Mark Bullingham's annual pay rises 8% to £958,000",
+      "description": "Football Association chief executive Mark Bullingham's total pay for the year ending July 31 was up by 8% to £958,000 ($1.23m) the governing body's annual report states.",
+      "published": "2026-12-18T14:24:07Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50818097/mark-bullingham-fa-salary-increase",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761556_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Carlos Tevez"
+      ],
+      "score": 131
+    },
+    {
+      "id": "50818018",
+      "headline": "Tiger attack victim to be honoured by the football club he supported",
+      "description": "The victim of a tiger attack will receive a tribute from Wycombe Wanderers, the football club he supported and was employed by.",
+      "published": "2026-12-18T13:57:45Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50818018/william-chapman-wycombe-wanderers-tiger-attack",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761553_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Carlos Tevez"
+      ],
+      "score": 131
+    },
+    {
+      "id": "50817775",
+      "headline": "Marseille docked one point in financial watchdog ruling",
+      "description": "- French soccer club Marseille has been docked one point by the French league's financial watchdog.",
+      "published": "2026-12-18T13:34:07Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50817775/marseille-docked-one-point-financial-watchdog-ruling",
+      "image": "https://a.espncdn.com/photo/2026/0920/r1719690_1296x729_16-9.jpg",
+      "byline": "Associated Press",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Carlos Tevez"
+      ],
+      "score": 130
     },
     {
       "id": "50799464",
@@ -55,102 +243,7 @@
         "USA"
       ],
       "players": [],
-      "score": 133
-    },
-    {
-      "id": "50813013",
-      "headline": "RB Leipzig rule out January transfer for Arsenal-linked Antonio Nusa",
-      "description": "Arsenal have been dealt a blow ahead of any potential pursuit of Antonio Nusa in January after RB Leipzig made it clear they want to keep the winger for the rest of the season",
-      "published": "2026-12-17T23:22:12Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50813013/rb-leipzig-arsenal-antonio-nusa-transfer",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761390_1296x729_16-9.jpg",
-      "byline": "ESPN News Services",
-      "kind": "offfield",
-      "kindLabel": "Off the field",
-      "teams": [
-        "Belgium",
-        "Norway"
-      ],
-      "players": [
-        "Antonio Nusa",
-        "Folarin Balogun"
-      ],
-      "score": 131
-    },
-    {
-      "id": "50813090",
-      "headline": "Are Man United right to target Simakan in January?",
-      "description": "The FC TV crew react to reports linking Mohamed Simakan with a January move to Manchester United.",
-      "published": "2026-12-17T23:20:58Z",
-      "url": "https://www.espn.com/video/clip/_/id/50813090/are-man-united-right-target-simakan-january",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dm_261217_COM_SOC_Analysis_Are_Man_United_right_to_target_Simakan_in_January3F__GLOBAL_2026-12-17/dm_261217_COM_SOC_Analysis_Are_Man_United_right_to_target_Simakan_in_January3F__GLOBAL_2026-12-17.jpg",
-      "byline": null,
-      "kind": "offfield",
-      "kindLabel": "Off the field",
-      "teams": [
-        "Belgium"
-      ],
-      "players": [
-        "Folarin Balogun"
-      ],
-      "score": 131
-    },
-    {
-      "id": "50812794",
-      "headline": "Endrick asks for January exit from Madrid: 'I want to leave, to get minutes'",
-      "description": "Endrick has confirmed that he wants to leave Real Madrid this January, with the young forward saying he wants \"to get minutes\" and has \"faith\" that his situation will be resolved in the upcoming transfer window.",
-      "published": "2026-12-17T23:11:45Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50812794/endrick-real-madrid-january-transfer",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761374_1296x729_16-9.jpg",
-      "byline": "Alex Kirkland",
-      "kind": "offfield",
-      "kindLabel": "Off the field",
-      "teams": [
-        "Belgium",
-        "Brazil"
-      ],
-      "players": [
-        "Endrick",
-        "Folarin Balogun"
-      ],
-      "score": 131
-    },
-    {
-      "id": "50812977",
-      "headline": "Mitrovic downplays Revs' past finals heartbreak ahead of MLS Cup",
-      "description": "New England Revolution coach Marko Mitrovic said every club exists to win MLS Cup as his team looks to claim the trophy for the first time Friday against the Vancouver Whitecaps after falling short in its five previous finals appearances.",
-      "published": "2026-12-17T23:15:25Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50812977/mitrovic-downplays-new-england-revolution-finals-heartbreak-mls-cup",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761363_1296x729_16-9.jpg",
-      "byline": "Lizzy Becherano",
-      "kind": "preview",
-      "kindLabel": "Match preview",
-      "teams": [
-        "Belgium",
-        "England"
-      ],
-      "players": [
-        "Folarin Balogun"
-      ],
-      "score": 128
-    },
-    {
-      "id": "50812205",
-      "headline": "Carabao Cup semifinal draw: Liverpool to face Palace, holders Man City get Everton",
-      "description": "Record 10-time winners Liverpool will take on Crystal Palace in the semifinals of the Carabao Cup, while holders Man City will face Everton.",
-      "published": "2026-12-17T22:59:25Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50812205/carabao-cup-semifinal-draw-2026-2027-liverpool-man-city-everton",
-      "image": "https://a.espncdn.com/photo/2026/0810/r1700000_1296x729_16-9.jpg",
-      "byline": "ESPN News Services",
-      "kind": "preview",
-      "kindLabel": "Match preview",
-      "teams": [
-        "Belgium"
-      ],
-      "players": [
-        "Folarin Balogun"
-      ],
-      "score": 127
+      "score": 113
     },
     {
       "id": "50800034",
@@ -164,43 +257,7 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 126
-    },
-    {
-      "id": "50813097",
-      "headline": "Is Maresca wrong to criticise Cherki's work ethic?",
-      "description": "The FC TV crew react to Manchester City manager Enzo Maresca's public criticism of Rayan Cherki.",
-      "published": "2026-12-17T23:21:49Z",
-      "url": "https://www.espn.com/video/clip/_/id/50813097/is-maresca-wrong-criticise-cherki-work-ethic",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dm_261217_COM_SOC_Analysis_Is_Maresca_wrong_to_criticise_CherkiE28099s_work_ethic3F__GLOBAL_2026-12-17/dm_261217_COM_SOC_Analysis_Is_Maresca_wrong_to_criticise_CherkiE28099s_work_ethic3F__GLOBAL_2026-12-17.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Belgium"
-      ],
-      "players": [
-        "Folarin Balogun"
-      ],
-      "score": 119
-    },
-    {
-      "id": "50812017",
-      "headline": "Sorensen defends Whitecaps' turf field, predicts 'electric' final with Revs",
-      "description": "Vancouver Whitecaps manager Jesper Sorensen defended his home venue's use of an artificial surface, saying, \"things are different for a reason,\" before predicting an electric atmosphere for the final on Friday.",
-      "published": "2026-12-17T22:39:32Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50812017/sorensen-defends-whitecaps-turf-field-predicts-electric-final-revs",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761366_1296x729_16-9.jpg",
-      "byline": "Jeff Carlisle",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Belgium"
-      ],
-      "players": [
-        "Folarin Balogun"
-      ],
-      "score": 118
+      "score": 106
     },
     {
       "id": "50797948",
@@ -214,7 +271,7 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 104
+      "score": 84
     },
     {
       "id": "50789092",
@@ -228,23 +285,7 @@
       "kindLabel": "News",
       "teams": [],
       "players": [],
-      "score": 56
-    },
-    {
-      "id": "50778264",
-      "headline": "Former FIFA, NBA execs, Real Madrid external advisor unite to fight stadium decay in Africa",
-      "description": "A new 29-member African Collaborations Group (ACG) advisory board is engaging African governments to ensure sporting facilities do not go to waste.",
-      "published": "2026-12-14T10:27:58Z",
-      "url": "https://www.espn.com/espn/story/_/id/50778264/former-fifa-nba-execs-real-madrid-external-advisor-unite-fight-stadium-decay-africa",
-      "image": "https://a.espncdn.com/photo/2017/0729/r237513_1296x729_16-9.jpg",
-      "byline": "Leonard Solms",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "South Africa"
-      ],
-      "players": [],
-      "score": 30
+      "score": 36
     },
     {
       "id": "50470402",
@@ -334,17 +375,17 @@
       "score": 22
     },
     {
-      "id": "50752979",
-      "headline": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
-      "description": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday.",
-      "published": "2026-12-11T18:28:06Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
-      "image": "https://a.espncdn.com/photo/2026/0729/r1695066_1296x729_16-9.jpg",
-      "byline": "Associated Press",
+      "id": "50778264",
+      "headline": "Former FIFA, NBA execs, Real Madrid external advisor unite to fight stadium decay in Africa",
+      "description": "A new 29-member African Collaborations Group (ACG) advisory board is engaging African governments to ensure sporting facilities do not go to waste.",
+      "published": "2026-12-14T10:27:58Z",
+      "url": "https://www.espn.com/espn/story/_/id/50778264/former-fifa-nba-execs-real-madrid-external-advisor-unite-fight-stadium-decay-africa",
+      "image": "https://a.espncdn.com/photo/2017/0729/r237513_1296x729_16-9.jpg",
+      "byline": "Leonard Solms",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
-        "USA"
+        "South Africa"
       ],
       "players": [],
       "score": 20
@@ -629,6 +670,22 @@
       "score": 13
     },
     {
+      "id": "50752979",
+      "headline": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
+      "description": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday.",
+      "published": "2026-12-11T18:28:06Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
+      "image": "https://a.espncdn.com/photo/2026/0729/r1695066_1296x729_16-9.jpg",
+      "byline": "Associated Press",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "USA"
+      ],
+      "players": [],
+      "score": 10
+    },
+    {
       "id": "50721263",
       "headline": "China, South Korea lead 8 Asian countries backing Infantino FIFA reelection",
       "description": "China and South Korea as well as six other Asian countries have publicly backed FIFA president Gianni Infantino for reelection.",
@@ -778,55 +835,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50507180/hajime-moriyasu-japan-reign-ends-tuesday",
       "image": "https://a.espncdn.com/photo/2026/1117/r1746964_1296x729_16-9.jpg",
       "byline": "Gabriel Tan",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Japan"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50500125",
-      "headline": "Klopp: FIFA worse under Infantino than Blatter",
-      "description": "Klopp: FIFA worse under Infantino than Blatter",
-      "published": "2026-11-16T10:01:50Z",
-      "url": "https://www.espn.com/video/clip/_/id/50500125/fifa-worse-infantino-blatter",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1116/dm_261116_COM_SOC_Presser_Klopp_FIFA_worse_under_Infantino_than_Blatter_161126_GLOBAL/dm_261116_COM_SOC_Presser_Klopp_FIFA_worse_under_Infantino_than_Blatter_161126_GLOBAL.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Germany"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50479233",
-      "headline": "Stars set Singapore alight as Japan exact revenge on Brazil with dramatic late win",
-      "description": "Japan have exacted revenge over Brazil for their World Cup elimination with a dramatic 3-2 win in Singapore on Saturday.",
-      "published": "2026-11-14T15:24:28Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50479233/japan-revenge-brazil-dramatic-late-win",
-      "image": "https://a.espncdn.com/photo/2026/1114/r1745640_1296x729_16-9.jpg",
-      "byline": "Gabriel Tan",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Japan",
-        "Brazil"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50387286",
-      "headline": "FIFA Council's Tashima to challenge Infantino in March elections - reports",
-      "description": "FIFA Council member Kohzo Tashima intends to run for president of the global football body against incumbent Gianni Infantino, Japanese media reported.",
-      "published": "2026-11-05T12:51:52Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50387286/fifa-council-japan-tashima-challenge-infantino-reports",
-      "image": "https://a.espncdn.com/photo/2020/0317/r680435_1296x729_16-9.jpg",
-      "byline": "Associated Press",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
