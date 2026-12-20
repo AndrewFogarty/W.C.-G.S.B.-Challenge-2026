@@ -1,10 +1,11 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-20T10:44:53.592Z",
+  "updated": "2026-12-20T15:53:04.430Z",
   "counts": {
-    "news": 38,
+    "news": 34,
+    "injury": 1,
     "offfield": 8,
-    "preview": 2
+    "preview": 5
   },
   "items": [
     {
@@ -21,15 +22,36 @@
         "USA"
       ],
       "players": [],
-      "score": 157
+      "score": 150
     },
     {
-      "id": "50836323",
-      "headline": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
-      "description": "Liverpool midfielder Dominik Szoboszlai is a target for Bayern Munich and Real Madrid. Transfer Talk has the latest.",
-      "published": "2026-12-20T10:06:35Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
-      "image": "https://a.espncdn.com/photo/2026/1011/r1729179_1296x729_16-9.jpg",
+      "id": "50837365",
+      "headline": "Mamelodi Sundowns' Arthur Sales undergoes emergency surgery after head injury in training",
+      "description": "Mamelodi Sundowns have confirmed striker Arthur Sales was hospitalised with a serious head injury following a collision in Saturday training, leading to the postponement of Sunday's South African Premiership clash with Stellenbosch FC.",
+      "published": "2026-12-20T14:27:56Z",
+      "url": "https://www.espn.com/espn/story/_/id/50837365/mamelodi-sundowns-arthur-sales-undergoes-emergency-surgery-head-injury-training",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761508_1296x729_16-9.jpg",
+      "byline": "Leonard Solms",
+      "kind": "injury",
+      "kindLabel": "Injury",
+      "teams": [
+        "Argentina",
+        "South Africa",
+        "Brazil"
+      ],
+      "players": [
+        "Arthur",
+        "Carlos Tevez"
+      ],
+      "score": 145
+    },
+    {
+      "id": "50801001",
+      "headline": "Premier League live updates: Can Arsenal send Man United to foot of the table?",
+      "description": "It's a big Sunday in the Premier League as defending champions Arsenal welcome struggling Manchester United to the Emirates. Join ESPN for live updates.",
+      "published": "2026-12-20T15:32:36Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762334_1296x729_16-9.jpg",
       "byline": "ESPN",
       "kind": "offfield",
       "kindLabel": "Off the field",
@@ -37,28 +59,127 @@
         "Argentina"
       ],
       "players": [
-        "Dominik Szoboszlai",
         "Carlos Tevez"
       ],
       "score": 144
     },
     {
-      "id": "50827556",
-      "headline": "Mikel Arteta: Premier League standard 'best, by far' in last 20 years",
-      "description": "Mikel Arteta has rubbished accusations that the quality of the Premier League is in decline by claiming it is currently the \"best standard\" he has known for more than two decades.",
-      "published": "2026-12-20T10:14:54Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50827556/mikel-arteta-arsenal-premier-league-man-united",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761603_1296x729_16-9.jpg",
-      "byline": "PA",
+      "id": "50837657",
+      "headline": "Arsenal vs. Man United team news, lineups: Marcus Rashford starts",
+      "description": "Marcus Rashford will start for Manchester United in Sunday afternoon's Premier League clash away to Arsenal.",
+      "published": "2026-12-20T15:31:31Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50837657/marcus-rashford-starts-arsenal-vs-manchester-united-team-news",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762327_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "preview",
+      "kindLabel": "Match preview",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Marcus Rashford",
+        "Carlos Tevez"
+      ],
+      "score": 141
+    },
+    {
+      "id": "50816623",
+      "headline": "Colombe vs. Orlando Pirates - Kick-off time, how to watch CAF Champions League",
+      "description": "Orlando Pirates face Colombe in Yaoundé, Cameroon, in their third group stage game of the CAF Champions League season on Sunday, following back-to-back draws against Simba SC and RS Berkane in their first two.",
+      "published": "2026-12-20T14:07:16Z",
+      "url": "https://www.espn.com/espn/story/_/id/50816623/colombe-vs-orlando-pirates-kick-how-watch-caf-champions-league",
+      "image": "https://a.espncdn.com/photo/2026/1126/r1751549_1034x689_3-2.png",
+      "byline": "Leonard Solms",
+      "kind": "preview",
+      "kindLabel": "Match preview",
+      "teams": [
+        "Argentina",
+        "South Africa"
+      ],
+      "players": [
+        "Carlos Tevez"
+      ],
+      "score": 139
+    },
+    {
+      "id": "50780601",
+      "headline": "Carlos Tevez farewell match: Who's playing with Messi, how to watch, kickoff time",
+      "description": "Lionel Messi and a host of Manchester United legends will be in action as Carlos Tevez bids farewell to football. Here's who's playing and how to watch.",
+      "published": "2026-12-20T13:52:21Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50780601/carlos-tevez-farewell-match-lionel-messi-disney",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761643_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "preview",
+      "kindLabel": "Match preview",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi",
+        "Carlos Tevez"
+      ],
+      "score": 139
+    },
+    {
+      "id": "50837802",
+      "headline": "Chloe Kelly: Nick Cushing a 'great appointment' for Arsenal",
+      "description": "Chloe Kelly described incoming Arsenal manager Nick Cushing as a \"great appointment\" following Renee Slegers' exit.",
+      "published": "2026-12-20T15:37:39Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50837802/chloe-kelly-nick-cushing-great-appointment-arsenal",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762336_1296x729_16-9.jpg",
+      "byline": "Emily Keogh",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
         "Argentina"
       ],
       "players": [
+        "Chloe Kelly",
+        "Carlos Tevez"
+      ],
+      "score": 133
+    },
+    {
+      "id": "50837641",
+      "headline": "Rayo Vallecano vs. Málaga - Game Highlights",
+      "description": "Watch the Game Highlights from Rayo Vallecano vs. Málaga, 12/20/2026",
+      "published": "2026-12-20T15:06:03Z",
+      "url": "https://www.espn.com/video/clip/_/id/50837641/rayo-vallecano-vs-malaga-game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/7b25bca5-8dbb-4afd-8b49-dab170c9d11a/7b25bca5-8dbb-4afd-8b49-dab170c9d11a.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Sergio Camello",
+        "Adrián Niño",
+        "Alfonso Herrero",
+        "Adrià Pedrosa",
+        "Jorge de Frutos",
         "Carlos Tevez"
       ],
       "score": 132
+    },
+    {
+      "id": "50837543",
+      "headline": "Erling Haaland service is Man City 'duty' - Enzo Maresca",
+      "description": "Enzo Maresca said it is Manchester City's \"duty\" to supply Erling Haaland, in response to whether they are too reliant on their star striker.",
+      "published": "2026-12-20T14:45:59Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50837543/erling-haaland-man-city-enzo-maresca",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1761963_1296x729_16-9.jpg",
+      "byline": "ESPN News Services",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Erling Haaland",
+        "Carlos Tevez"
+      ],
+      "score": 131
     },
     {
       "id": "50817354",
@@ -77,117 +198,7 @@
         "Carlos Tevez",
         "Lionel Messi"
       ],
-      "score": 132
-    },
-    {
-      "id": "50827274",
-      "headline": "Matheus Cunha: Relegation 'a worry' - we 'forgot what Man United is'",
-      "description": "Matheus Cunha has told ESPN Brasil that Manchester United's torrid run of form is partly down to a \"lack of humility\" with Mauricio Pochettino's side sitting in 19th in the Premier League table, two points from safety.",
-      "published": "2026-12-20T08:00:11Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50827274/man-united-matheus-cunha-premier-league-relegation",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757331_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Matheus Cunha",
-        "Carlos Tevez"
-      ],
-      "score": 129
-    },
-    {
-      "id": "50825216",
-      "headline": "Players' union blasts Perth Glory over late payments as A-Leagues CBA nears",
-      "description": "The PFA has blasted Perth Glory over what the players' union says is an unacceptable \"pattern of non-payment\" by the A-League side, as talks over a collective bargaining agreement (CBA) nears completion.",
-      "published": "2026-12-19T23:40:46Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50825216/aleague-perth-glory-payments-pfa-cba",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761882_1296x518_5-2.jpg",
-      "byline": "Joey Lynch",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Carlos Tevez"
-      ],
-      "score": 116
-    },
-    {
-      "id": "50831566",
-      "headline": "Barcelona keeper Joan García suffers broken nose after collision with Cubarsí",
-      "description": "Barcelona coach Hansi Flick confirmed goalkeeper Joan García broke his nose in Saturday's 3-0 LaLiga win over Real Sociedad at Spotify Camp Nou.",
-      "published": "2026-12-19T23:28:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50831566/barcelona-goalkeeper-joan-garcia-broken-nose-cubarsi",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1762142_1296x729_16-9.jpg",
-      "byline": "Sam Marsden",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Joan García",
-        "Carlos Tevez"
-      ],
-      "score": 116
-    },
-    {
-      "id": "50831679",
-      "headline": "How Barca cruised at home vs. Real Sociedad",
-      "description": "Sam Marsden breaks down Barcelona's 3-0 win over Real Sociedad.",
-      "published": "2026-12-19T23:21:50Z",
-      "url": "https://www.espn.com/video/clip/_/id/50831679/how-barca-cruised-home-vs-real-sociedad",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/dm_261219_Barca_beats_Sociedad_IA/dm_261219_Barca_beats_Sociedad_IA.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Carlos Tevez"
-      ],
-      "score": 116
-    },
-    {
-      "id": "50831421",
-      "headline": "Leboeuf: Maresca is to blame for Donnarumma's mistakes",
-      "description": "ESPN FC crew react to Manchester City's 2-1 victory over Hull City in the Premier League.",
-      "published": "2026-12-19T23:01:55Z",
-      "url": "https://www.espn.com/video/clip/_/id/50831421/maresca-blame-donnarumma-mistakes",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/dm_261219_COM_SOC_Analysis_Leboeuf3A_Maresca_is_to_blame_for_DonnarummaE28099s_mistakes_GLOBAL_2026-12-19/dm_261219_COM_SOC_Analysis_Leboeuf3A_Maresca_is_to_blame_for_DonnarummaE28099s_mistakes_GLOBAL_2026-12-19.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Carlos Tevez"
-      ],
-      "score": 115
-    },
-    {
-      "id": "50831316",
-      "headline": "Raphinha scores quick-fire double as 10-man Barcelona win",
-      "description": "Raphinha's double and a stunner from Joao Cancelo power 10-man Barcelona to the win over Real Sociedad.",
-      "published": "2026-12-19T22:52:16Z",
-      "url": "https://www.espn.com/video/clip/_/id/50831316/raphinha-scores-quick-fire-double-10-man-barcelona-win",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/dm_261219_Raphinha_scores_quick-fire_double_as_10-man_Barcelona_beat_Real_Sociedad/dm_261219_Raphinha_scores_quick-fire_double_as_10-man_Barcelona_beat_Real_Sociedad.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Carlos Tevez"
-      ],
-      "score": 115
+      "score": 125
     },
     {
       "id": "50813725",
@@ -203,7 +214,7 @@
         "USA"
       ],
       "players": [],
-      "score": 104
+      "score": 96
     },
     {
       "id": "50808810",
@@ -221,7 +232,7 @@
       "players": [
         "Folarin Balogun"
       ],
-      "score": 90
+      "score": 82
     },
     {
       "id": "50799464",
