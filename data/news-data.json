@@ -1,9 +1,10 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-21T01:49:27.064Z",
+  "updated": "2026-12-21T07:58:10.071Z",
   "counts": {
     "news": 38,
-    "offfield": 8,
+    "celebration": 1,
+    "offfield": 7,
     "preview": 2
   },
   "items": [
@@ -23,129 +24,34 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 211
+      "score": 202
     },
     {
-      "id": "50816620",
-      "headline": "Ipswich sack Gary O'Neil as Premier League relegation fears increase",
-      "description": "Gary O'Neil has been sacked by Ipswich Town after a 4-0 defeat to Brighton & Hove Albion.",
-      "published": "2026-12-20T20:16:51Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761507_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "offfield",
-      "kindLabel": "Off the field",
+      "id": "50844414",
+      "headline": "Carlos Tevez scores four, Lionel Messi three in emotional farewell match",
+      "description": "Carlos Tevez scored four times and Lionel Messi bagged a hattrick as Tevez' 'Apache XI' defeated a Boca Juniors All Stars team 7-5 at La Bombonera.",
+      "published": "2026-12-21T03:20:05Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50844414/carlos-tevez-lionel-messi-exhibition-match-adios-apache",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762668_1296x729_16-9.jpg",
+      "byline": "Tom Masters",
+      "kind": "celebration",
+      "kindLabel": "Celebration",
       "teams": [
         "Argentina"
       ],
       "players": [
+        "Carlos Tevez",
         "Lionel Messi"
       ],
-      "score": 137
+      "score": 133
     },
     {
-      "id": "50841693",
-      "headline": "Mbappé's birthday double powers Real Madrid past Deportivo",
-      "description": "Kylian Mbappé scores two on his birthday to help Real Madrid to a comfortable win over Deportivo in LaLiga.",
-      "published": "2026-12-20T22:27:24Z",
-      "url": "https://www.espn.com/video/clip/_/id/50841693/mbappe-birthday-double-powers-real-madrid-deportivo",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo/dm_261220_Mbappes_birthday_double_powers_Real_Madrid_past_Deportivo.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Kylian Mbappé",
-        "Lionel Messi"
-      ],
-      "score": 128
-    },
-    {
-      "id": "50841428",
-      "headline": "Arsenal keep Man United bottom of the table at Christmas",
-      "description": "Manchester United fall short in a 3-2 loss at Arsenal to leave Mauricio Pochettino's side rooted to the bottom of the Premier League table.",
-      "published": "2026-12-20T22:08:46Z",
-      "url": "https://www.espn.com/video/clip/_/id/50841428/arsenal-keep-man-united-bottom-table-christmas",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_EPL_Highlight_Arsenal_keep_Man_United_bottom_of_the_table_at_Christmas_20261221_AUS_ONLY/dm_261220_EPL_Highlight_Arsenal_keep_Man_United_bottom_of_the_table_at_Christmas_20261221_AUS_ONLY.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 127
-    },
-    {
-      "id": "50841349",
-      "headline": "Real Madrid cruises 3-0 on the road",
-      "description": "Real Madrid cruises 3-0 on the road",
-      "published": "2026-12-20T22:05:24Z",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/a800b66d4aad4484a07ee1f45e877c2b1024/a800b66d4aad4484a07ee1f45e877c2b1024.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Marc Casadó",
-        "Eduardo Camavinga",
-        "Kylian Mbappé",
-        "Jude Bellingham",
-        "Yan Diomande",
-        "Lionel Messi"
-      ],
-      "score": 127
-    },
-    {
-      "id": "50839496",
-      "headline": "Mauricio Pochettino: Bottom three a 'disaster' but Man United will survive",
-      "description": "Mauricio Pochettino said it is a \"disaster\" for Manchester United to be in the Premier League relegation zone.",
-      "published": "2026-12-20T22:02:48Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762442_1296x729_16-9.jpg",
-      "byline": "Mark Ogden",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 127
-    },
-    {
-      "id": "50840730",
-      "headline": "Pochettino: Bottom at Christmas a 'disaster' for Man United",
-      "description": "Mauricio Pochettino insists Manchester United will escape the relegation zone after defeat to Arsenal confirmed his side will be bottom of the Premier League table at Christmas.",
-      "published": "2026-12-20T21:22:24Z",
-      "url": "https://www.espn.com/video/clip/_/id/50840730/bottom-christmas-disaster-man-united",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Presser_Pochettino_Bottom_at_Christmas_a_disaster_for_Man_United_20261220_GLOBAL/dm_261220_COM_SOC_Presser_Pochettino_Bottom_at_Christmas_a_disaster_for_Man_United_20261220_GLOBAL.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
-      ],
-      "score": 126
-    },
-    {
-      "id": "50839529",
-      "headline": "Cristiano Ronaldo fails to edge closer to 1,000 goals, but notches crucial assist",
-      "description": "Cristiano Ronaldo failed to add to his goal tally as he approaches number 1,000 for his career, but he still notched an assist in Al Nassr's 2-0 victory over Al Kholood.",
-      "published": "2026-12-20T20:16:39Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50839529/cristiano-ronaldo-goals-assist-al-nassr-1000",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762441_1296x729_16-9.jpg",
+      "id": "50841051",
+      "headline": "Man United bottom at Christmas: Here are the 12% escapees who didn't go down",
+      "description": "Manchester United will spend Christmas bottom of the table -- something that has resulted in relegation in 30 of the 34 Premier League seasons to date.",
+      "published": "2026-12-21T07:23:22Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50841051/man-united-premier-league-relegation-survival-mauricio-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762507_1296x729_16-9.jpg",
       "byline": "ESPN",
       "kind": "news",
       "kindLabel": "News",
@@ -153,18 +59,37 @@
         "Argentina"
       ],
       "players": [
-        "Cristiano Ronaldo",
-        "Lionel Messi"
+        "Bruno Fernandes",
+        "Carlos Tevez"
       ],
-      "score": 125
+      "score": 132
     },
     {
-      "id": "50839608",
-      "headline": "Mikel Arteta: 'Never a penalty' on Harry Maguire in Arsenal win",
-      "description": "Mikel Arteta has said the foul on Harry Maguire was \"never a penalty\" in Arsenal's 3-2 win against Manchester United at the Emirates on Sunday.",
-      "published": "2026-12-20T20:10:55Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50839608/arteta-gabriel-foul-maguire-never-penalty",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762431_2_594x334_16-9.jpg",
+      "id": "50846102",
+      "headline": "Africa's next generation - 12 future stars from the U-17 FIFA World Cup",
+      "description": "The U-17 tournament gave us an early opportunity to catch a glimpse of Africa's stars of tomorrow, and here, ESPN runs the rule over the continent's stand-outs who should be on the radar of Europe's biggest clubs.",
+      "published": "2026-12-21T07:18:30Z",
+      "url": "https://www.espn.com/espn/story/_/id/50846102/africa-next-generation-12-future-stars-u-17-fifa-world-cup",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762730_1296x729_16-9.jpg",
+      "byline": "Ed Dove",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina",
+        "Senegal"
+      ],
+      "players": [
+        "Carlos Tevez"
+      ],
+      "score": 132
+    },
+    {
+      "id": "50841971",
+      "headline": "Roy Keane: Marcus Rashford has 'lost hunger, desire to be a top footballer'",
+      "description": "Roy Keane said that Marcus Rashford has \"lost hunger and desire to be a top footballer\" after a 3-2 defeat at Arsenal left Manchester United rooted at the bottom of the Premier League table.",
+      "published": "2026-12-21T07:13:35Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50841971/keane-rashford-lost-hunger-top-footballer",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762510_594x334_16-9.jpg",
       "byline": "Nina Hristova",
       "kind": "news",
       "kindLabel": "News",
@@ -172,9 +97,103 @@
         "Argentina"
       ],
       "players": [
+        "Marcus Rashford",
         "Lionel Messi"
       ],
-      "score": 125
+      "score": 132
+    },
+    {
+      "id": "50845094",
+      "headline": "Stats: Kylian Mbappé hits 50 for the fifth time, Raphinha's fastest goal, Man United worst since 1936",
+      "description": "ESPN brings you the best stats from this weekend's football action.",
+      "published": "2026-12-21T04:20:23Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50845094/stats-kylian-mbappe-hits-50-fifth-raphinhas-fastest-goal-man-united-worst-1936",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762712_608x342_16-9.jpg",
+      "byline": "Anish Anand",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 128
+    },
+    {
+      "id": "50841229",
+      "headline": "A-League Women Stocks: Melbourne Victory's 1,344-day wait for derby delight",
+      "description": "Melbourne Victory earned bragging rights for the first time in three years while the A-Leagues are in the headlines for all the wrong reasons.",
+      "published": "2026-12-21T01:53:13Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50841229/aleague-women-stocks-matchday-8-melbourne-victory-derby-delight",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762650_1296x729_16-9.jpg",
+      "byline": "Marissa Lordanic",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Maja Markovski",
+        "Lionel Messi"
+      ],
+      "score": 124
+    },
+    {
+      "id": "50844118",
+      "headline": "Carlos Tevez & Lionel Messi score hat tricks in farewell match",
+      "description": "Carlos Tevez & Lionel Messi shine at La Bombonera as Tevez bids farewell to football.",
+      "published": "2026-12-21T01:45:21Z",
+      "url": "https://www.espn.com/video/clip/_/id/50844118/carlos-tevez-lionel-messi-score-hat-tricks-farewell-match",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Carlos Tevez",
+        "Lionel Messi"
+      ],
+      "score": 124
+    },
+    {
+      "id": "50843047",
+      "headline": "Carlos Tevez scores long-distance stunner in farewell match",
+      "description": "Carlos Tevez scores from range in his final match at La Bombonera in Argentina.",
+      "published": "2026-12-21T00:14:26Z",
+      "url": "https://www.espn.com/video/clip/_/id/50843047/carlos-tevez-scores-long-distance-stunner-farewell-match",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Carlos_Tevez_scores_long_distance_stunner_in_farewell_match_20261220_GLOBAL/dm_261220_COM_SOC_Highlight_Carlos_Tevez_scores_long_distance_stunner_in_farewell_match_20261220_GLOBAL.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Carlos Tevez",
+        "Lionel Messi"
+      ],
+      "score": 121
+    },
+    {
+      "id": "50842722",
+      "headline": "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
+      "description": "Birthday brace from Kylian Mbappé lifts Real Madrid to 2026 finale win as Vinícius Júnior starts on the bench again.",
+      "published": "2026-12-20T23:51:10Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762577_1296x729_16-9.jpg",
+      "byline": "Alex Kirkland",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 121
     },
     {
       "id": "50821573",
@@ -190,7 +209,7 @@
         "USA"
       ],
       "players": [],
-      "score": 125
+      "score": 115
     },
     {
       "id": "50817354",
@@ -209,7 +228,7 @@
         "Carlos Tevez",
         "Lionel Messi"
       ],
-      "score": 100
+      "score": 91
     },
     {
       "id": "50813725",
@@ -225,7 +244,7 @@
         "USA"
       ],
       "players": [],
-      "score": 71
+      "score": 62
     },
     {
       "id": "50808810",
@@ -243,7 +262,7 @@
       "players": [
         "Folarin Balogun"
       ],
-      "score": 57
+      "score": 53
     },
     {
       "id": "50799464",
@@ -820,23 +839,6 @@
       "kindLabel": "News",
       "teams": [
         "Germany"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50479233",
-      "headline": "Stars set Singapore alight as Japan exact revenge on Brazil with dramatic late win",
-      "description": "Japan have exacted revenge over Brazil for their World Cup elimination with a dramatic 3-2 win in Singapore on Saturday.",
-      "published": "2026-11-14T15:24:28Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50479233/japan-revenge-brazil-dramatic-late-win",
-      "image": "https://a.espncdn.com/photo/2026/1114/r1745640_1296x729_16-9.jpg",
-      "byline": "Gabriel Tan",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Japan",
-        "Brazil"
       ],
       "players": [],
       "score": 10
