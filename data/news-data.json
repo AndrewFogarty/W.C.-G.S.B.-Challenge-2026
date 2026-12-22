@@ -1,12 +1,29 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-22T04:48:45.760Z",
+  "updated": "2026-12-22T12:11:48.710Z",
   "counts": {
-    "news": 38,
-    "preview": 3,
-    "offfield": 7
+    "news": 39,
+    "offfield": 7,
+    "preview": 2
   },
   "items": [
+    {
+      "id": "50856255",
+      "headline": "Martínez hopes to continue the USMNT's 'great momentum'",
+      "description": "Roberto Martínez speaks about facing Mexico in his first match in charge of the USMNT.",
+      "published": "2026-12-22T09:36:38Z",
+      "url": "https://www.espn.com/video/clip/_/id/50856255/martinez-hopes-continue-usmnt-great-momentum",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Interview_Martinez_hopes_to_continue_the_USMNTs_great_momentum__20261222_GLOBAL/dm_261222_COM_SOC_Interview_Martinez_hopes_to_continue_the_USMNTs_great_momentum__20261222_GLOBAL.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "USA",
+        "Mexico"
+      ],
+      "players": [],
+      "score": 206
+    },
     {
       "id": "50852667",
       "headline": "Is Roberto Martínez the right man for the USMNT?",
@@ -21,7 +38,7 @@
         "USA"
       ],
       "players": [],
-      "score": 203
+      "score": 182
     },
     {
       "id": "50846666",
@@ -37,7 +54,7 @@
         "USA"
       ],
       "players": [],
-      "score": 179
+      "score": 158
     },
     {
       "id": "50847152",
@@ -56,7 +73,63 @@
         "Relebohile Mofokeng",
         "Thapelo Maseko"
       ],
-      "score": 165
+      "score": 144
+    },
+    {
+      "id": "50108021",
+      "headline": "Man City charges: Appeal hearing ends, club awaits verdict",
+      "description": "Manchester City's appeal against a ruling finding them guilty of serious financial misconduct has ended.",
+      "published": "2026-12-22T09:01:16Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1001/r1724393_1296x729_16-9.jpg",
+      "byline": "ESPN News Services",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "South Africa"
+      ],
+      "players": [
+        "Relebohile Mofokeng"
+      ],
+      "score": 140
+    },
+    {
+      "id": "50855946",
+      "headline": "Transfer rumors, news: Arsenal want FC Porto midfielder Victor Froholdt",
+      "description": "Arsenal are weighing up a move for FC Porto midfielder Victor Froholdt. Transfer Talk has the latest.",
+      "published": "2026-12-22T08:53:17Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763150_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "South Africa"
+      ],
+      "players": [
+        "Victor Froholdt",
+        "Relebohile Mofokeng"
+      ],
+      "score": 140
+    },
+    {
+      "id": "50856595",
+      "headline": "Man United-linked Roberto Fernández won't leave - Espanyol chief",
+      "description": "Espanyol have no plans to let reported Manchester United target Roberto Fernández leave the club in January.",
+      "published": "2026-12-22T11:18:11Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50856595/roberto-fernandez-transfer-espanyol-manchester-united",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763158_1296x729_16-9.jpg",
+      "byline": "Adriana Garcia",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "South Africa"
+      ],
+      "players": [
+        "Roberto Fernández",
+        "Relebohile Mofokeng"
+      ],
+      "score": 132
     },
     {
       "id": "50843217",
@@ -74,89 +147,53 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 153
+      "score": 132
     },
     {
-      "id": "50853586",
-      "headline": "Inter Miami to face Costa Rica's Cartaginés in 2027 CCC debut",
-      "description": "Inter Miami will debut against Costa Rican side CS Cartaginés in the 2027 Concacaf Champions Cup, with a potential Round of 16 meeting against Liga MX champion Cruz Azul.",
-      "published": "2026-12-22T02:37:10Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50853586/inter-miami-face-cartagines-2027-concacaf-champions-cup",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763083_2_1296x729_16-9.jpg",
-      "byline": "Lizzy Becherano",
-      "kind": "preview",
-      "kindLabel": "Match preview",
-      "teams": [
-        "South Africa"
-      ],
-      "players": [
-        "Relebohile Mofokeng"
-      ],
-      "score": 139
-    },
-    {
-      "id": "49703019",
-      "headline": "VAR review: Why João Gomes shouldn't have been sent off vs. Chelsea",
-      "description": "Aston Villa walked away with a 2-0 win at Chelsea, but it was a difficult night for referee John Brooks and VAR Paul Howard.",
-      "published": "2026-12-22T00:52:46Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1763043_1296x729_16-9.jpg",
-      "byline": "Andy Davies",
-      "kind": "offfield",
-      "kindLabel": "Off the field",
-      "teams": [
-        "South Africa"
-      ],
-      "players": [
-        "João Gomes",
-        "Relebohile Mofokeng"
-      ],
-      "score": 139
-    },
-    {
-      "id": "50853558",
-      "headline": "A-League boss: Canberra, Auckland, Macarthur expansion talks ongoing",
-      "description": "A-League chief Steve Rosich has told ESPN that confirmation of a Canberra United expansion into the A-League Men should arrive in the first half of 2027, with plans for Auckland FC to field an A-League Women side in 2027-28 season still in place.",
-      "published": "2026-12-22T02:12:00Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50853558/aleague-canberra-auckland-macarthur-expansion-talks",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763085_1296x729_16-9.jpg",
-      "byline": "Joey Lynch",
+      "id": "50368109",
+      "headline": "The world's smallest soccer league: Isles of Scilly's two teams play every week",
+      "description": "The Isles of Scilly, 30 miles off England's southwest coast, is proudly home to a league comprising two teams that play each other 24 times a season.",
+      "published": "2026-12-22T10:41:26Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50368109/the-worlds-smallest-soccer-league-isles-scilly-two-teams-garrison-gunners-woolpack-wanderers",
+      "image": "https://a.espncdn.com/photo/2026/1109/r1743724_1296x729_16-9.jpg",
+      "byline": "Paul Watson",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
-        "South Africa"
+        "South Africa",
+        "England"
       ],
       "players": [
         "Relebohile Mofokeng"
       ],
-      "score": 129
+      "score": 131
     },
     {
-      "id": "50853091",
-      "headline": "A-League Men Stocks: Son-of-a-gun Gabriel Popović has Sydney FC purring",
-      "description": "This week, ESPN's A-League Stocks delivers its Christmas verdict: who's getting presents, who's getting coal, and who's giving fans reason to worry?",
-      "published": "2026-12-22T02:01:43Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50853091/aleague-men-stocks-matchday-8-gabriel-popovic-sydney-fc",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763067_1296x729_16-9.jpg",
-      "byline": "Joey Lynch",
+      "id": "50856434",
+      "headline": "Gianluigi Buffon defends Brazil boss Carlo Ancelotti: 'You need to trust him'",
+      "description": "Italy great Gianluigi Buffon has defended the work done by Carlo Ancelotti as the coach of Brazil.",
+      "published": "2026-12-22T10:40:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50856434/gianluigi-buffon-carlo-ancelotti-brazil-team",
+      "image": "https://a.espncdn.com/photo/2026/0924/r1721207_1296x729_16-9.jpg",
+      "byline": "Adriana Garcia",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
-        "South Africa"
+        "South Africa",
+        "Brazil"
       ],
       "players": [
-        "Gabriel Popovic",
         "Relebohile Mofokeng"
       ],
-      "score": 129
+      "score": 131
     },
     {
-      "id": "50852699",
-      "headline": "Will Man United comfortably avoid relegation?",
-      "description": "Nedum Onuoha believes Manchester United will comfortably avoid relegation despite sitting bottom of the table at Christmas.",
-      "published": "2026-12-22T00:19:01Z",
-      "url": "https://www.espn.com/video/clip/_/id/50852699/will-man-united-comfortably-avoid-relegation",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_COM_SOC_ANALYSIS_Will_Man_United_comfortably_avoid_relegation_2026_12_22/dm_261221_COM_SOC_ANALYSIS_Will_Man_United_comfortably_avoid_relegation_2026_12_22.jpg",
+      "id": "50856436",
+      "headline": "Alonso: Chelsea are conceding too many goals from small chances",
+      "description": "Xabi Alonso insists Chelsea are committed to defending after their 2-0 loss to Aston Villa.",
+      "published": "2026-12-22T10:29:17Z",
+      "url": "https://www.espn.com/video/clip/_/id/50856436/chelsea-conceding-too-many-goals-small-chances",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Presser_Alonso_Chelsea_are_conceding_too_many_goals_from_small_chances__20261222_GLOBAL/dm_261222_COM_SOC_Presser_Alonso_Chelsea_are_conceding_too_many_goals_from_small_chances__20261222_GLOBAL.jpg",
       "byline": null,
       "kind": "news",
       "kindLabel": "News",
@@ -166,43 +203,26 @@
       "players": [
         "Relebohile Mofokeng"
       ],
-      "score": 126
+      "score": 130
     },
     {
-      "id": "50852684",
-      "headline": "Could Endrick leave Real Madrid in January?",
-      "description": "Nedum Onuoha discusses the 'tricky' situation facing Endrick at Real Madrid as José Mourinho continues to limit his playing time.",
-      "published": "2026-12-22T00:18:19Z",
-      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_COM_SOC_ANALYSIS_Could_Endrick_leave_Real_Madrid_in_January_2026_12_22/dm_261221_COM_SOC_ANALYSIS_Could_Endrick_leave_Real_Madrid_in_January_2026_12_22.jpg",
-      "byline": null,
+      "id": "50856318",
+      "headline": "Man United to show door to Bruno Fernandes? 'Ridiculous' - Jamie Carragher",
+      "description": "Jamie Carragher has blasted the suggestion that Manchester United should move on from Bruno Fernandes.",
+      "published": "2026-12-22T09:59:23Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50856318/man-united-bruno-fernandes-jamie-carragher",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755504_1296x729_16-9.jpg",
+      "byline": "ESPN",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
         "South Africa"
       ],
       "players": [
+        "Bruno Fernandes",
         "Relebohile Mofokeng"
       ],
-      "score": 126
-    },
-    {
-      "id": "50852659",
-      "headline": "Robson: Chelsea still lack a clear identity under Alonso",
-      "description": "Stewart Robson questions Chelsea's identity under Xabi Alonso after their 2-0 defeat to Aston Villa, arguing that the team's direction remains unclear.",
-      "published": "2026-12-22T00:15:53Z",
-      "url": "https://www.espn.com/video/clip/_/id/50852659/chelsea-lack-clear-identity-alonso",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/dm_261221_COM_SOC_ANLAYSIS_Robson__Chelsea_still_lack_a_clear_identity_under_Alonso_2026_12_22/dm_261221_COM_SOC_ANLAYSIS_Robson__Chelsea_still_lack_a_clear_identity_under_Alonso_2026_12_22.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "South Africa"
-      ],
-      "players": [
-        "Relebohile Mofokeng"
-      ],
-      "score": 126
+      "score": 130
     },
     {
       "id": "50821573",
@@ -218,7 +238,7 @@
         "USA"
       ],
       "players": [],
-      "score": 54
+      "score": 40
     },
     {
       "id": "50817354",
@@ -237,41 +257,7 @@
         "Carlos Tevez",
         "Lionel Messi"
       ],
-      "score": 43
-    },
-    {
-      "id": "50813725",
-      "headline": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
-      "description": "FIFA officially announced Thursday that Netflix won the U.S. rights to stream the 2030 and 2034 men's World Cups.",
-      "published": "2026-12-18T01:13:12Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
-      "image": "https://a.espncdn.com/photo/2026/0827/r1707823_1296x729_16-9.jpg",
-      "byline": "ESPN News Services",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "USA"
-      ],
-      "players": [],
-      "score": 30
-    },
-    {
-      "id": "50808810",
-      "headline": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
-      "description": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case.",
-      "published": "2026-12-17T20:29:07Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
-      "image": "https://a.espncdn.com/photo/2026/0718/r1691026_1296x729_16-9.jpg",
-      "byline": "ESPN News Services",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Belgium"
-      ],
-      "players": [
-        "Folarin Balogun"
-      ],
-      "score": 23
+      "score": 33
     },
     {
       "id": "50799464",
@@ -361,6 +347,22 @@
       "score": 22
     },
     {
+      "id": "50813725",
+      "headline": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
+      "description": "FIFA officially announced Thursday that Netflix won the U.S. rights to stream the 2030 and 2034 men's World Cups.",
+      "published": "2026-12-18T01:13:12Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
+      "image": "https://a.espncdn.com/photo/2026/0827/r1707823_1296x729_16-9.jpg",
+      "byline": "ESPN News Services",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "USA"
+      ],
+      "players": [],
+      "score": 20
+    },
+    {
       "id": "50498344",
       "headline": "Why FIFA reelection will be a formality for Teflon-like Gianni Infantino",
       "description": "Despite scandals, controversy and legal challenges, Gianni Infantino looks all but certain to secure a landslide reelection as FIFA president and another four years in charge.",
@@ -368,20 +370,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50498344/gianni-infantino-fifa-presidency-reelection-chances",
       "image": "https://a.espncdn.com/photo/2026/1116/r1746503_2_1296x729_16-9.jpg",
       "byline": "Mark Ogden",
-      "kind": "offfield",
-      "kindLabel": "Off the field",
-      "teams": [],
-      "players": [],
-      "score": 18
-    },
-    {
-      "id": "50358121",
-      "headline": "Source: FIFA to open World Cup private equity plan files following UEFA demands",
-      "description": "FIFA will open access to confidential documents detailing president Gianni Infantino's controversial proposal to bring private investors into the World Cup, a source confirmed to ESPN.",
-      "published": "2026-11-03T19:24:35Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50358121/fifa-open-world-cup-private-equity-files-uefa-demands",
-      "image": "https://a.espncdn.com/photo/2026/0908/r1713266_1296x729_16-9.jpg",
-      "byline": "ESPN News Services",
       "kind": "offfield",
       "kindLabel": "Off the field",
       "teams": [],
@@ -401,6 +389,24 @@
       "teams": [],
       "players": [],
       "score": 15
+    },
+    {
+      "id": "50808810",
+      "headline": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
+      "description": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case.",
+      "published": "2026-12-17T20:29:07Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
+      "image": "https://a.espncdn.com/photo/2026/0718/r1691026_1296x729_16-9.jpg",
+      "byline": "ESPN News Services",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Belgium"
+      ],
+      "players": [
+        "Folarin Balogun"
+      ],
+      "score": 13
     },
     {
       "id": "47978642",
