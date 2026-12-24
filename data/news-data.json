@@ -1,11 +1,11 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-24T10:58:39.665Z",
+  "updated": "2026-12-24T17:38:39.894Z",
   "counts": {
-    "news": 36,
-    "offfield": 8,
-    "injury": 1,
-    "preview": 3
+    "news": 34,
+    "injury": 2,
+    "offfield": 10,
+    "preview": 2
   },
   "items": [
     {
@@ -24,7 +24,7 @@
         "Ademola Lookman",
         "Asisat Oshoala"
       ],
-      "score": 206
+      "score": 196
     },
     {
       "id": "50865245",
@@ -40,68 +40,87 @@
         "Morocco"
       ],
       "players": [],
-      "score": 159
+      "score": 149
     },
     {
-      "id": "50872274",
-      "headline": "Has Hansi Flick created the perfect winning culture at Barcelona?",
-      "description": "ESPN's Steve Nicol and Shaka Hislop join Dan Thomas to discuss Hansi Flick's time as Barcelona head coach.",
-      "published": "2026-12-24T10:45:08Z",
-      "url": "https://www.espn.com/video/clip/_/id/50872274/has-hansi-flick-created-perfect-winning-culture-barcelona",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/dm_261224_COM_SOC_Analysis_Has_Hansi_Flick_created_the_perfect_winning_culture_at_Barcelona3F__GLOBAL_2026-12/dm_261224_COM_SOC_Analysis_Has_Hansi_Flick_created_the_perfect_winning_culture_at_Barcelona3F__GLOBAL_2026-12.jpg",
-      "byline": null,
-      "kind": "offfield",
-      "kindLabel": "Off the field",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Julián Álvarez"
-      ],
-      "score": 145
-    },
-    {
-      "id": "50665673",
-      "headline": "The Premier League's transfer bubble is about to pop, and the fallout could be ugly",
-      "description": "Soccer's transfer window has been fueled by player trading and fee inflation for years as teams use it to offset their spending. But now that bubble looks set to pop, and it won't be pretty when it does.",
-      "published": "2026-12-24T10:05:05Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763887_2_1296x729_16-9.jpg",
-      "byline": "Gab Marcotti",
-      "kind": "offfield",
-      "kindLabel": "Off the field",
-      "teams": [
-        "South Africa"
-      ],
-      "players": [
-        "Relebohile Mofokeng"
-      ],
-      "score": 144
-    },
-    {
-      "id": "50871890",
-      "headline": "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank",
-      "description": "Crystal Palace manager Thomas Frank confirmed that Jean-Philippe Mateta will be sidelined for \"some weeks\" with a hamstring injury he picked up in the draw against Sunderland.",
-      "published": "2026-12-24T08:47:01Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50871890/crystal-palace-jean-philippe-mateta-thomas-frank",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763876_1296x729_16-9.jpg",
-      "byline": "ESPN",
+      "id": "50873499",
+      "headline": "Lightning strike kills 6, injures 11 at South Africa football tournament",
+      "description": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a soccer tournament in northern South Africa.",
+      "published": "2026-12-24T15:23:53Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763944_1296x729_16-9.jpg",
+      "byline": "Associated Press",
       "kind": "injury",
       "kindLabel": "Injury",
       "teams": [
         "South Africa"
       ],
       "players": [
-        "Jean-Philippe Mateta",
         "Relebohile Mofokeng"
       ],
       "score": 144
     },
     {
+      "id": "50872476",
+      "headline": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
+      "description": "Richarlison has completed his transfer to Trabzonspor from Tottenham, the Premier League club have announced.",
+      "published": "2026-12-24T16:24:06Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763895_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "South Africa"
+      ],
+      "players": [
+        "Richarlison",
+        "Relebohile Mofokeng"
+      ],
+      "score": 143
+    },
+    {
+      "id": "50872612",
+      "headline": "England assistant coach Anthony Barry out of running for Ipswich job - reports",
+      "description": "England assistant Anthony Barry will not take up Ipswich Town's vacant managerial role, the Press Association has been told.",
+      "published": "2026-12-24T12:51:54Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50872612/england-anthony-barry-ipswich",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763902_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "injury",
+      "kindLabel": "Injury",
+      "teams": [
+        "South Africa",
+        "England"
+      ],
+      "players": [
+        "Relebohile Mofokeng"
+      ],
+      "score": 140
+    },
+    {
+      "id": "50872801",
+      "headline": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
+      "description": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
+      "published": "2026-12-24T13:24:13Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "South Africa"
+      ],
+      "players": [
+        "Relebohile Mofokeng"
+      ],
+      "score": 139
+    },
+    {
       "id": "50871858",
       "headline": "Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez",
       "description": "Former Liverpool forward Darwin Núñez is an option for Manchester United in the January transfer window. Transfer Talk has the latest.",
-      "published": "2026-12-24T08:59:11Z",
+      "published": "2026-12-24T12:34:19Z",
       "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
       "image": "https://a.espncdn.com/photo/2026/1224/r1763879_1296x729_16-9.jpg",
       "byline": "ESPN",
@@ -114,120 +133,62 @@
         "Darwin Núñez",
         "Relebohile Mofokeng"
       ],
-      "score": 142
+      "score": 137
     },
     {
-      "id": "50866379",
-      "headline": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
-      "description": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
-      "published": "2026-12-24T09:12:47Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1011/r1729104_1296x729_16-9.jpg",
+      "id": "50872433",
+      "headline": "Chelsea goalkeeper Mike Penders re-signs until 2033",
+      "description": "Chelsea goalkeeper Mike Penders has extended his contract until 2033.",
+      "published": "2026-12-24T12:05:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763892_1296x729_16-9.jpg",
       "byline": "PA",
-      "kind": "preview",
-      "kindLabel": "Match preview",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
       "teams": [
         "South Africa"
       ],
       "players": [
-        "Senne Lammens",
+        "Mike Penders",
         "Relebohile Mofokeng"
       ],
-      "score": 139
+      "score": 137
     },
     {
-      "id": "50863824",
-      "headline": "Brazil's clubs rule South America. Why is national team so far behind Argentina?",
-      "description": "Why can't Brazil translate its club-team success to international competitions like the World Cup?",
-      "published": "2026-12-24T10:32:46Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50863824/brazil-argentina-club-vs-country-world-cup-success",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763765_1296x729_16-9.jpg",
-      "byline": "Tim Vickery",
+      "id": "50872472",
+      "headline": "Ogden: No credible player will join Man City",
+      "description": "Mark Ogden believes Manchester City will struggle to attract top players in January with the Premier League charges hanging over the club.",
+      "published": "2026-12-24T11:52:59Z",
+      "url": "https://www.espn.com/video/clip/_/id/50872472/no-credible-player-join-man-city",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/dm_261224_COM_SOC_ANALYSIS_Ogden_No_credible_player_will_join_Man_City_2026_12_24/dm_261224_COM_SOC_ANALYSIS_Ogden_No_credible_player_will_join_Man_City_2026_12_24.jpg",
+      "byline": null,
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "South Africa"
+      ],
+      "players": [
+        "Relebohile Mofokeng"
+      ],
+      "score": 136
+    },
+    {
+      "id": "50872830",
+      "headline": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+      "description": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+      "published": "2026-12-24T16:38:59Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
+      "byline": "Bill Connelly",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
-        "Argentina",
-        "Brazil"
+        "South Africa"
       ],
       "players": [
-        "Lionel Messi",
-        "Julián Álvarez"
+        "Relebohile Mofokeng"
       ],
       "score": 132
-    },
-    {
-      "id": "50872165",
-      "headline": "Not only football - Nigerian sport in general had a terrible 2026, with few highlights",
-      "description": "When Nigeria's football descends into the doldrums, it tends to take the rest of the country's sport along for the unwanted ride.",
-      "published": "2026-12-24T10:23:24Z",
-      "url": "https://www.espn.com/espn/story/_/id/50872165/not-only-football-nigerian-sport-general-had-terrible-2026-highlights",
-      "image": "https://a.espncdn.com/photo/2026/0910/r1714227_1296x729_16-9.jpg",
-      "byline": "Colin Udoh",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Julián Álvarez"
-      ],
-      "score": 132
-    },
-    {
-      "id": "50622089",
-      "headline": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "description": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
-      "published": "2026-12-24T08:57:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "image": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
-      "byline": "Chris Wright",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "South Africa"
-      ],
-      "players": [
-        "Relebohile Mofokeng"
-      ],
-      "score": 130
-    },
-    {
-      "id": "50871891",
-      "headline": "Former West Brom and Derby goalkeeper Russell Hoult dies aged 54",
-      "description": "Former West Brom and Derby goalkeeper Russell Hoult has died aged 54.",
-      "published": "2026-12-24T08:48:39Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50871891/west-brom-derby-goalkeeper-russell-hoult",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763878_1296x729_16-9.jpg",
-      "byline": "PA",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "South Africa"
-      ],
-      "players": [
-        "Relebohile Mofokeng"
-      ],
-      "score": 130
-    },
-    {
-      "id": "50871830",
-      "headline": "Roberto De Zerbi explains Luca Williams-Barnett role as Tottenham prepare to rotate",
-      "description": "Tottenham boss Roberto De Zerbi will rotate during a busy festive period, but will not use highly-rated attacker Luca Williams-Barnett as an alternative to James Maddison.",
-      "published": "2026-12-24T08:28:06Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763874_1296x729_16-9.jpg",
-      "byline": "PA",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "South Africa"
-      ],
-      "players": [
-        "Luca Williams-Barnett",
-        "James Maddison",
-        "Relebohile Mofokeng"
-      ],
-      "score": 129
     },
     {
       "id": "50856255",
@@ -244,7 +205,7 @@
         "Mexico"
       ],
       "players": [],
-      "score": 116
+      "score": 106
     },
     {
       "id": "50852667",
@@ -260,7 +221,7 @@
         "USA"
       ],
       "players": [],
-      "score": 92
+      "score": 82
     },
     {
       "id": "50846666",
@@ -276,7 +237,7 @@
         "USA"
       ],
       "players": [],
-      "score": 68
+      "score": 58
     },
     {
       "id": "50847152",
@@ -295,7 +256,7 @@
         "Relebohile Mofokeng",
         "Thapelo Maseko"
       ],
-      "score": 54
+      "score": 44
     },
     {
       "id": "50843217",
@@ -313,7 +274,7 @@
       "players": [
         "Lionel Messi"
       ],
-      "score": 42
+      "score": 33
     },
     {
       "id": "50799464",
@@ -850,6 +811,37 @@
       ],
       "players": [],
       "score": 10
+    },
+    {
+      "id": "50479233",
+      "headline": "Stars set Singapore alight as Japan exact revenge on Brazil with dramatic late win",
+      "description": "Japan have exacted revenge over Brazil for their World Cup elimination with a dramatic 3-2 win in Singapore on Saturday.",
+      "published": "2026-11-14T15:24:28Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50479233/japan-revenge-brazil-dramatic-late-win",
+      "image": "https://a.espncdn.com/photo/2026/1114/r1745640_1296x729_16-9.jpg",
+      "byline": "Gabriel Tan",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Japan",
+        "Brazil"
+      ],
+      "players": [],
+      "score": 10
+    },
+    {
+      "id": "50800034",
+      "headline": "FIFA shuts down plan for 64-team World Cup in 2030, entry quotas agreed for 48",
+      "description": "FIFA shut down a proposal for a 64-team men's World Cup in 2030 by confirming entry quotas Thursday for another edition of 48 teams.",
+      "published": "2026-12-16T17:01:18Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
+      "image": "https://a.espncdn.com/photo/2026/0810/r1700041_1296x729_16-9.jpg",
+      "byline": "Associated Press",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [],
+      "players": [],
+      "score": 6
     }
   ]
 }
