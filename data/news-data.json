@@ -1,12 +1,30 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-26T01:49:28.900Z",
+  "updated": "2026-12-26T14:37:11.882Z",
   "counts": {
-    "news": 40,
-    "offfield": 6,
-    "preview": 2
+    "offfield": 9,
+    "news": 35,
+    "preview": 4
   },
   "items": [
+    {
+      "id": "50818287",
+      "headline": "How USMNT's Jack McGlynn bounced back after 'worst day of my life' World Cup snub",
+      "description": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
+      "published": "2026-12-26T11:57:09Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761573_1296x729_16-9.jpg",
+      "byline": "Tom Rostance",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "USA"
+      ],
+      "players": [
+        "Jack McGlynn"
+      ],
+      "score": 221
+    },
     {
       "id": "50871895",
       "headline": "Nigerian football needs saving, so here are five ways the NFF can do that",
@@ -23,7 +41,7 @@
         "Ademola Lookman",
         "Asisat Oshoala"
       ],
-      "score": 184
+      "score": 155
     },
     {
       "id": "50869812",
@@ -41,209 +59,137 @@
         "Belgium"
       ],
       "players": [],
-      "score": 174
+      "score": 145
     },
     {
-      "id": "50877559",
-      "headline": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-      "description": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
-      "published": "2026-12-25T20:20:52Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758110_1296x729_16-9.jpg",
+      "id": "50851055",
+      "headline": "Premier League live updates: Spurs host Bournemouth for Boxing Day clash",
+      "description": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
+      "published": "2026-12-26T13:58:44Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+      "image": "https://a.espncdn.com/photo/2026/1019/r1733102_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "preview",
+      "kindLabel": "Match preview",
+      "teams": [
+        "USA"
+      ],
+      "players": [
+        "Jack McGlynn"
+      ],
+      "score": 141
+    },
+    {
+      "id": "50847007",
+      "headline": "Which Premier League players are banned for Boxing Day?",
+      "description": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+      "published": "2026-12-26T12:12:29Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "image": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
       "byline": "ESPN",
       "kind": "offfield",
       "kindLabel": "Off the field",
       "teams": [
-        "South Africa"
+        "USA"
       ],
       "players": [
-        "Vinícius Júnior",
-        "Relebohile Mofokeng"
+        "Jack McGlynn"
       ],
-      "score": 137
+      "score": 141
     },
     {
-      "id": "50880233",
-      "headline": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
-      "description": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
-      "published": "2026-12-25T22:44:37Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
-      "image": "https://a.espncdn.com/photo/2026/1031/r1738998_1296x729_16-9.jpg",
+      "id": "50882927",
+      "headline": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+      "description": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
+      "published": "2026-12-26T11:57:43Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+      "image": "https://a.espncdn.com/photo/2026/0826/r1707044_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "USA"
+      ],
+      "players": [
+        "Alejandro Balde",
+        "Jack McGlynn"
+      ],
+      "score": 141
+    },
+    {
+      "id": "50856406",
+      "headline": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
+      "description": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
+      "published": "2026-12-26T11:57:27Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763208_1296x729_16-9.jpg",
+      "byline": "Iain Macintosh",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "USA"
+      ],
+      "players": [
+        "Mohamed Salah",
+        "Christian Pulisic",
+        "Jack McGlynn"
+      ],
+      "score": 141
+    },
+    {
+      "id": "50883936",
+      "headline": "Alysson misses Aston Villa's clash against Leeds due to 'personal issue'",
+      "description": "Rising star Alysson wasn't available for Aston Villa's game against Leeds on Saturday because of a \"personal issue,\" head coach Unai Emery said.",
+      "published": "2026-12-26T13:22:39Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50883936/alysson-aston-villa-vs-leeds-absence-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764291_1296x729_16-9.jpg",
+      "byline": "Associated Press",
+      "kind": "preview",
+      "kindLabel": "Match preview",
+      "teams": [
+        "USA"
+      ],
+      "players": [
+        "Jack McGlynn"
+      ],
+      "score": 140
+    },
+    {
+      "id": "50883751",
+      "headline": "Premier League to end sponsorship deals with unlicensed betting firms",
+      "description": "Premier League clubs will need to axe their sponsorship deals with unlicensed betting firms when the next season starts, Culture Secretary Lisa Nandy has said.",
+      "published": "2026-12-26T12:54:52Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50883751/premier-league-unlicensed-betting-firms-sponsors",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764285_1296x729_16-9.jpg",
       "byline": "PA",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
-        "South Africa"
+        "USA"
       ],
       "players": [
-        "Dominic Solanke",
-        "Relebohile Mofokeng"
+        "Jack McGlynn"
       ],
-      "score": 128
+      "score": 130
     },
     {
-      "id": "50865171",
-      "headline": "Chawinga to Vozinha - The 12 players who defined African football in 2026",
-      "description": "These aren't the continent's finest players of 2026, or the most successful, but their individual stories, considered alongside one another, tell the story of the African football year.",
-      "published": "2026-12-25T09:24:28Z",
-      "url": "https://www.espn.com/espn/story/_/id/50865171/chawinga-vozinha-12-players-defined-african-football-2026",
-      "image": "https://a.espncdn.com/photo/2026/0615/r1673689_1296x729_16-9.jpg",
-      "byline": "Ed Dove",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "South Africa",
-        "Senegal",
-        "Egypt",
-        "Morocco"
-      ],
-      "players": [
-        "Sadio Mané",
-        "Mohamed Salah",
-        "Vozinha",
-        "Temwa Chawinga",
-        "Michaely Kyria Bihina",
-        "Monique Ngock",
-        "Teboho Mokoena",
-        "Yan Diomande",
-        "Ayyoub Bouaddi",
-        "Achraf Hakimi",
-        "Relebohile Mofokeng"
-      ],
-      "score": 108
-    },
-    {
-      "id": "50871577",
-      "headline": "Beyond Diomande - ESPN predicts Africa's 12 breakout stars in 2027",
-      "description": "With AFCON and the FIFA Women's World Cup ahead, ESPN's Ed Dove looks ahead and picks 12 players across African football who could enjoy transformative years in 2027.",
-      "published": "2026-12-25T09:23:42Z",
-      "url": "https://www.espn.com/espn/story/_/id/50871577/beyond-diomande-espn-predicts-africa-12-breakout-stars-2027",
-      "image": "https://a.espncdn.com/photo/2026/0623/r1678132_1296x729_16-9.jpg",
-      "byline": "Ed Dove",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "South Africa"
-      ],
-      "players": [
-        "Yan Diomande",
-        "Ibrahim Mbaye",
-        "Christ Inao Oulaï",
-        "Caleb Yirenkyi",
-        "Arthur Avom",
-        "Rose Kadzere",
-        "Christian Kofane",
-        "Relebohile Mofokeng",
-        "Kautar Azraf",
-        "Grace Sery",
-        "Abdellah Ouazane"
-      ],
-      "score": 108
-    },
-    {
-      "id": "50855596",
-      "headline": "With Mofokeng and Mbokazi gone, who will take South Africa's PSL by storm in 2027?",
-      "description": "ESPN has selected five youngsters who we believe, by the end of 2027, will have gone from emerging talents to established stars in South Africa's PSL.",
-      "published": "2026-12-25T09:23:14Z",
-      "url": "https://www.espn.com/espn/story/_/id/50855596/relebohile-mofokeng-mbekezeli-mbokazi-psl-south-africa-2027",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763140_1156x650_16-9.png",
-      "byline": "Leonard Solms",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "South Africa"
-      ],
-      "players": [
-        "Quwan Plaatjies",
-        "Relebohile Mofokeng",
-        "Mbekezeli Mbokazi"
-      ],
-      "score": 108
-    },
-    {
-      "id": "50872165",
-      "headline": "Not only football - Nigerian sport in general had a terrible 2026, with few highlights",
-      "description": "When Nigeria's football descends into the doldrums, it tends to take the rest of the country's sport along for the unwanted ride.",
-      "published": "2026-12-25T09:05:31Z",
-      "url": "https://www.espn.com/espn/story/_/id/50872165/not-only-football-nigerian-sport-general-had-terrible-2026-highlights",
-      "image": "https://a.espncdn.com/photo/2026/0910/r1714227_1296x729_16-9.jpg",
-      "byline": "Colin Udoh",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "South Africa"
-      ],
-      "players": [
-        "Relebohile Mofokeng"
-      ],
-      "score": 108
-    },
-    {
-      "id": "50650340",
-      "headline": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
-      "description": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
-      "published": "2026-12-25T08:37:17Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-      "image": "https://a.espncdn.com/photo/2026/1210/261216_soc_women-top-50_16x9.jpg",
+      "id": "50841051",
+      "headline": "Man United bottom at Christmas: Here are the 12% escapees who didn't go down",
+      "description": "Manchester United will spend Christmas bottom of the table -- something that has resulted in relegation in 30 of the 34 Premier League seasons to date.",
+      "published": "2026-12-26T12:13:01Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50841051/man-united-premier-league-relegation-survival-mauricio-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762507_1296x729_16-9.jpg",
       "byline": "ESPN",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
-        "South Africa",
-        "USA",
-        "Spain",
-        "Germany",
-        "France",
-        "Sweden",
-        "Netherlands",
-        "Australia",
-        "Japan",
-        "England",
-        "Brazil",
-        "Norway",
-        "Haiti",
-        "Colombia"
+        "USA"
       ],
       "players": [
-        "Aitana Bonmatí",
-        "Rose Lavelle",
-        "Alexia Putellas",
-        "Trinity Rodman",
-        "Irene Paredes",
-        "Yui Hasegawa",
-        "Steph Catley",
-        "Alessia Russo",
-        "Melchie Dumornay",
-        "Khadija Shaw",
-        "Mariona Caldentey",
-        "Ona Batlle",
-        "Lucy Bronze",
-        "Lauren Hemp",
-        "Keira Walsh",
-        "Patri Guijarro",
-        "Caroline Graham Hansen",
-        "Sophia Wilson",
-        "Lauren James",
-        "Linda Caicedo",
-        "Barbra Banda",
-        "Tabitha Chawinga",
-        "Temwa Chawinga",
-        "Ann-Katrin Berger",
-        "Ewa Pajor",
-        "Emily Fox",
-        "Pernille Harder",
-        "Hannah Hampton",
-        "Clàudia Pina",
-        "Sandy Baltimore",
-        "Jule Brand",
-        "Klara Bühl",
-        "Vicky López",
-        "Alyssa Thompson",
-        "Chloe Kelly",
-        "Caroline Weir",
-        "Relebohile Mofokeng"
+        "Bruno Fernandes",
+        "Jack McGlynn"
       ],
-      "score": 107
+      "score": 129
     },
     {
       "id": "50865245",
@@ -259,7 +205,7 @@
         "Morocco"
       ],
       "players": [],
-      "score": 91
+      "score": 61
     },
     {
       "id": "50856255",
@@ -276,7 +222,7 @@
         "Mexico"
       ],
       "players": [],
-      "score": 60
+      "score": 50
     },
     {
       "id": "50852667",
@@ -292,7 +238,7 @@
         "USA"
       ],
       "players": [],
-      "score": 50
+      "score": 40
     },
     {
       "id": "50846666",
@@ -308,7 +254,7 @@
         "USA"
       ],
       "players": [],
-      "score": 40
+      "score": 30
     },
     {
       "id": "50847152",
@@ -326,24 +272,6 @@
       "players": [
         "Relebohile Mofokeng",
         "Thapelo Maseko"
-      ],
-      "score": 33
-    },
-    {
-      "id": "50843217",
-      "headline": "Lionel Messi assists his Inter Miami manager in Tevez farewell",
-      "description": "Lionel Messi gets an assist for Kily González in Carlos Tevez's farewell match at La Bombonera in Argentina.",
-      "published": "2026-12-21T08:48:35Z",
-      "url": "https://www.espn.com/video/clip/_/id/50843217/messi-assists-inter-miami-manager-tevez-farewell",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Lionel Messi"
       ],
       "score": 23
     },
@@ -461,6 +389,24 @@
       "teams": [],
       "players": [],
       "score": 15
+    },
+    {
+      "id": "50843217",
+      "headline": "Lionel Messi assists his Inter Miami manager in Tevez farewell",
+      "description": "Lionel Messi gets an assist for Kily González in Carlos Tevez's farewell match at La Bombonera in Argentina.",
+      "published": "2026-12-21T08:48:35Z",
+      "url": "https://www.espn.com/video/clip/_/id/50843217/messi-assists-inter-miami-manager-tevez-farewell",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lionel Messi"
+      ],
+      "score": 13
     },
     {
       "id": "50817354",
@@ -599,24 +545,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50387949/cristiano-ronaldo-portugal-retirement-reaction-analysis-euro-2016-fifa-world-cup",
       "image": "https://a.espncdn.com/photo/2026/1105/r1741457_1296x729_16-9.jpg",
       "byline": "Mark Ogden",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Portugal"
-      ],
-      "players": [
-        "Cristiano Ronaldo"
-      ],
-      "score": 13
-    },
-    {
-      "id": "50388146",
-      "headline": "Marcotti: Ronaldo was one of the greatest of all time",
-      "description": "Marcotti: Ronaldo was one of the greatest of all time",
-      "published": "2026-11-05T13:21:08Z",
-      "url": "https://www.espn.com/video/clip/_/id/50388146/ronaldo-was-one-greatest-all",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1105/dm_261105_Marcotti_Ronaldo_was_one_of_the_greatest_of_all_time/dm_261105_Marcotti_Ronaldo_was_one_of_the_greatest_of_all_time.jpg",
-      "byline": null,
       "kind": "news",
       "kindLabel": "News",
       "teams": [
