@@ -1,9 +1,10 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-27T15:40:41.995Z",
+  "updated": "2026-12-27T20:05:04.243Z",
   "counts": {
-    "offfield": 9,
-    "news": 37,
+    "offfield": 8,
+    "injury": 3,
+    "news": 35,
     "preview": 2
   },
   "items": [
@@ -23,7 +24,7 @@
       "players": [
         "Vinícius Júnior"
       ],
-      "score": 201
+      "score": 195
     },
     {
       "id": "50818287",
@@ -41,16 +42,71 @@
       "players": [
         "Jack McGlynn"
       ],
-      "score": 173
+      "score": 167
+    },
+    {
+      "id": "50892415",
+      "headline": "Marcus Rashford scores for Man United for the first time in more than 2 years",
+      "description": "Marcus Rashford scored a goal for Manchester United for the first time in more than two years and helped the team move up to 14 points and out of the drop zone.",
+      "published": "2026-12-27T19:38:45Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764629_1296x729_16-9.jpg",
+      "byline": "ESPN News Services",
+      "kind": "injury",
+      "kindLabel": "Injury",
+      "teams": [
+        "Brazil"
+      ],
+      "players": [
+        "Marcus Rashford",
+        "Vinícius Júnior"
+      ],
+      "score": 146
+    },
+    {
+      "id": "50813188",
+      "headline": "Man United move out of relegation zone with 2-0 win over Nottingham Forest",
+      "description": "Marcus Rashford's first Manchester United goal in more than two years helped Mauricio Pochettino's side beat Nottingham Forest to move off the bottom and out of the Premier League relegation zone.",
+      "published": "2026-12-27T19:35:37Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879195",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764667_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "injury",
+      "kindLabel": "Injury",
+      "teams": [
+        "Brazil"
+      ],
+      "players": [
+        "Vinícius Júnior"
+      ],
+      "score": 146
     },
     {
       "id": "50851408",
-      "headline": "Premier League live updates: Chelsea visit Lampard's Coventry",
-      "description": "Chelsea visit a former legend as they look to beat Frank Lampard's Coventry City. Join ESPN for live updates from all Sunday's Premier League action.",
-      "published": "2026-12-27T12:58:06Z",
+      "headline": "Premier League live updates: Arsenal visit Palace, United defeat Forest",
+      "description": "Arsenal look to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates.",
+      "published": "2026-12-27T19:11:13Z",
       "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762996_1296x729_16-9.jpg",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764659_1296x729_16-9.jpg",
       "byline": "ESPN",
+      "kind": "injury",
+      "kindLabel": "Injury",
+      "teams": [
+        "Brazil"
+      ],
+      "players": [
+        "Vinícius Júnior"
+      ],
+      "score": 146
+    },
+    {
+      "id": "50892088",
+      "headline": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
+      "description": "Thousands of Manchester United fans turned the inside of Old Trafford green and gold on Sunday in their latest protest against the club's ownership.",
+      "published": "2026-12-27T18:38:12Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764604_1296x729_16-9.jpg",
+      "byline": "PA",
       "kind": "offfield",
       "kindLabel": "Off the field",
       "teams": [
@@ -59,55 +115,70 @@
       "players": [
         "Vinícius Júnior"
       ],
-      "score": 141
+      "score": 143
     },
     {
-      "id": "50890201",
-      "headline": "Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves",
-      "description": "Real Madrid could turn to Manchester City striker Erling Haaland or Bayern Munich winger Michael Olise if Vinícius Júnior leaves the Bernabeu. Transfer Talk has the latest.",
-      "published": "2026-12-27T11:26:44Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764541_1296x729_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "offfield",
-      "kindLabel": "Off the field",
+      "id": "50892651",
+      "headline": "Alonso: Fofana should apologise to Chelsea fans for his mistakes",
+      "description": "Chelsea manager Xabi Alonso believes Wesley Fofana needs to apologise to the Chelsea fans after getting booed in Chelsea's 3-1 victory over Coventry City in the Premier League.",
+      "published": "2026-12-27T18:32:35Z",
+      "url": "https://www.espn.com/video/clip/_/id/50892651/fofana-apologise-chelsea-fans-mistakes",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Alonso3A_Fofana_should_apologise_to_Chelsea_fans_for_his_mistakes__GLOBAL_2026-12-/dm_261227_COM_SOC_Analysis_Alonso3A_Fofana_should_apologise_to_Chelsea_fans_for_his_mistakes__GLOBAL_2026-12-.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
       "teams": [
         "Brazil"
       ],
       "players": [
-        "Michael Olise",
-        "Erling Haaland",
         "Vinícius Júnior"
       ],
-      "score": 139
+      "score": 131
     },
     {
-      "id": "50890557",
-      "headline": "Brighton boss Fabian Hurzeler backs Jack Hinshelwood for England call-up",
-      "description": "Brighton boss Fabian Hurzeler backed Jack Hinshelwood to \"definitely\" earn a senior England call-up following the 21-year-old's two-goal outing against Fulham.",
-      "published": "2026-12-27T12:09:58Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50890557/brighton-fabian-hurzeler-jack-hinshelwood",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764337_1296x729_16-9.jpg",
+      "id": "50892199",
+      "headline": "Xabi Alonso: Wesley Fofana 'needs to apologise' for Coventry error",
+      "description": "Xabi Alonso said that Wesley Fofana needs to \"explain himself and apologise\" after the defender made an error that led to Chelsea conceding in a 3-1 win over Coventry City on Sunday.",
+      "published": "2026-12-27T18:10:18Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764617_594x334_16-9.jpg",
+      "byline": "Nina Hristova",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Brazil"
+      ],
+      "players": [
+        "Wesley Fofana",
+        "Vinícius Júnior"
+      ],
+      "score": 130
+    },
+    {
+      "id": "50813183",
+      "headline": "Chelsea's João Pedro nets sublime hat-trick on return to sink Coventry",
+      "description": "João Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
+      "published": "2026-12-27T17:21:38Z",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401878736",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764585_1296x729_16-9.jpg",
       "byline": "PA",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
-        "Brazil",
-        "England"
+        "Brazil"
       ],
       "players": [
-        "Jack Hinshelwood",
         "Vinícius Júnior"
       ],
-      "score": 128
+      "score": 129
     },
     {
-      "id": "50887782",
-      "headline": "Doku saves Donnarumma with an excellent goal",
-      "description": "Another Gianluigi Donnarumma mistake draws Newcastle level before Jérémy Doku give Manchester City the win with a spectacular strike.",
-      "published": "2026-12-27T00:55:32Z",
-      "url": "https://www.espn.com/video/clip/_/id/50887782/doku-saves-donnarumma-excellent-goal",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Soccer_HIGHLIGHT_Doku_saves_Donnarumma_with_an_excellent_goal_20261227_AUS/dm_261226_Soccer_HIGHLIGHT_Doku_saves_Donnarumma_with_an_excellent_goal_20261227_AUS.jpg",
+      "id": "50891753",
+      "headline": "Maresca: Donnarumma may need resting after his mistakes",
+      "description": "Manchester City manager Enzo Maresca believes Gianluigi Donnarumma may need 'resting' after his mistake against Newcastle in the Premier League.",
+      "published": "2026-12-27T15:56:24Z",
+      "url": "https://www.espn.com/video/clip/_/id/50891753/donnarumma-need-resting-mistakes",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Maresca3A_Donnarumma_may_need_resting_after_his_mistakes_GLOBAL_2026-12-27/dm_261227_COM_SOC_Analysis_Maresca3A_Donnarumma_may_need_resting_after_his_mistakes_GLOBAL_2026-12-27.jpg",
       "byline": null,
       "kind": "news",
       "kindLabel": "News",
@@ -117,61 +188,7 @@
       "players": [
         "Vinícius Júnior"
       ],
-      "score": 111
-    },
-    {
-      "id": "50887438",
-      "headline": "Fjørtoft: Donnarumma is making unbelievable mistakes for Man City",
-      "description": "Jan Åge Fjørtoft expresses his concerns over Gianluigi Donnarumma's major error against Newcastle in the Premier League.",
-      "published": "2026-12-26T23:59:46Z",
-      "url": "https://www.espn.com/video/clip/_/id/50887438/donnarumma-making-unbelievable-mistakes-man-city",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Brazil"
-      ],
-      "players": [
-        "Vinícius Júnior"
-      ],
-      "score": 109
-    },
-    {
-      "id": "50887445",
-      "headline": "Hislop: The referee's whistle was blown too quickly in Liverpool fixture",
-      "description": "Shaka Hislop voices his concern over the refereeing in Hull's recent fixture vs. Liverpool, calling it 'poor officiating'.",
-      "published": "2026-12-26T23:59:42Z",
-      "url": "https://www.espn.com/video/clip/_/id/50887445/referee-whistle-was-blown-too-quickly-liverpool-fixture",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Hislop_The_referees_whistle_was_blown_too_quickly_in_Liverpool_fixture/dm_261226_Hislop_The_referees_whistle_was_blown_too_quickly_in_Liverpool_fixture.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Brazil"
-      ],
-      "players": [
-        "Vinícius Júnior"
-      ],
-      "score": 109
-    },
-    {
-      "id": "50884687",
-      "headline": "Ellery Balcombe keeps clean sheet on Premier League debut, 19 years after joining Brentford",
-      "description": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut 19 years after joining the club and kept an impressive clean sheet in a goalless draw with Ipswich on Saturday.",
-      "published": "2026-12-26T23:53:07Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764450_594x334_16-9.jpg",
-      "byline": "ESPN",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Brazil"
-      ],
-      "players": [
-        "Vinícius Júnior"
-      ],
-      "score": 109
+      "score": 127
     },
     {
       "id": "50871895",
@@ -189,7 +206,7 @@
         "Ademola Lookman",
         "Asisat Oshoala"
       ],
-      "score": 108
+      "score": 101
     },
     {
       "id": "50869812",
@@ -207,7 +224,7 @@
         "Belgium"
       ],
       "players": [],
-      "score": 97
+      "score": 91
     },
     {
       "id": "50865245",
@@ -818,20 +835,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
       "image": "https://a.espncdn.com/photo/2026/0810/r1700041_1296x729_16-9.jpg",
       "byline": "Associated Press",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [],
-      "players": [],
-      "score": 6
-    },
-    {
-      "id": "50797948",
-      "headline": "FIFA Council OKs three direct qualifying spots for CONMEBOL in 2030",
-      "description": "The FIFA Council cleared three direct qualification spots for South America in 2030, with the chance for two more through intercontinental playoffs.",
-      "published": "2026-12-16T15:19:22Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50797948/fifa-council-three-direct-qualifying-spots-conmebol-2030",
-      "image": "https://a.espncdn.com/photo/2026/0831/r1709624_3_1296x729_16-9.jpg",
-      "byline": "ESPN",
       "kind": "news",
       "kindLabel": "News",
       "teams": [],
