@@ -1,12 +1,31 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-26T22:46:04.685Z",
+  "updated": "2026-12-27T02:00:08.867Z",
   "counts": {
-    "offfield": 8,
-    "news": 38,
+    "offfield": 9,
+    "injury": 2,
+    "news": 35,
     "preview": 2
   },
   "items": [
+    {
+      "id": "50887469",
+      "headline": "Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
+      "description": "Jan Åge Fjørtoft expresses his worries regarding Vinícius Júnior to Arsenal transfer rumours.",
+      "published": "2026-12-26T23:59:37Z",
+      "url": "https://www.espn.com/video/clip/_/id/50887469/a-risk-vinicius-junior-go-arsenal",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_It_would_be_a_risk_for_Vinicius_Junior_to_go_to_Arsenal/dm_261226_Fjortoft_It_would_be_a_risk_for_Vinicius_Junior_to_go_to_Arsenal.jpg",
+      "byline": null,
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Brazil"
+      ],
+      "players": [
+        "Vinícius Júnior"
+      ],
+      "score": 222
+    },
     {
       "id": "50818287",
       "headline": "How USMNT's Jack McGlynn bounced back after 'worst day of my life' World Cup snub",
@@ -23,7 +42,43 @@
       "players": [
         "Jack McGlynn"
       ],
-      "score": 209
+      "score": 194
+    },
+    {
+      "id": "50887234",
+      "headline": "Al Hilal boss Simone Inzaghi undergoes emergency surgery ahead of Al Nassr clash",
+      "description": "Al Hilal head coach Simone Inzaghi has undergone emergency surgery amid reports he was suffering from appendicitis.",
+      "published": "2026-12-26T23:35:10Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50887234/simone-inzaghi-al-hilal",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764460_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "injury",
+      "kindLabel": "Injury",
+      "teams": [
+        "Brazil"
+      ],
+      "players": [
+        "Vinícius Júnior"
+      ],
+      "score": 143
+    },
+    {
+      "id": "50886875",
+      "headline": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
+      "description": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle.",
+      "published": "2026-12-26T22:58:22Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764447_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "injury",
+      "kindLabel": "Injury",
+      "teams": [
+        "Brazil"
+      ],
+      "players": [
+        "Vinícius Júnior"
+      ],
+      "score": 142
     },
     {
       "id": "50886428",
@@ -42,25 +97,7 @@
         "Joe Gomez",
         "Jack McGlynn"
       ],
-      "score": 143
-    },
-    {
-      "id": "50871895",
-      "headline": "Nigerian football needs saving, so here are five ways the NFF can do that",
-      "description": "The appointment of a Normalization Committee by FIFA presents Nigerian football with perhaps the biggest opportunity ever to address a lot of the structural problems that have plagued the country's the game.",
-      "published": "2026-12-25T09:22:41Z",
-      "url": "https://www.espn.com/espn/story/_/id/50871895/nigerian-football-needs-saving-here-five-ways-nff-do-that",
-      "image": "https://a.espncdn.com/photo/2025/1117/r1576686_1296x729_16-9.jpg",
-      "byline": "Colin Udoh",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [],
-      "players": [
-        "Victor Osimhen",
-        "Ademola Lookman",
-        "Asisat Oshoala"
-      ],
-      "score": 143
+      "score": 138
     },
     {
       "id": "50882927",
@@ -82,25 +119,116 @@
         "Alejandro Balde",
         "Jack McGlynn"
       ],
-      "score": 142
+      "score": 137
     },
     {
-      "id": "50869812",
-      "headline": "Roberto Martínez is a risky USMNT coach hire for these three reasons",
-      "description": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
-      "published": "2026-12-25T08:35:13Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763808_1296x729_16-9.jpg",
-      "byline": "Ryan O'Hanlon",
+      "id": "50887782",
+      "headline": "Doku saves Donnarumma with an excellent goal",
+      "description": "Another Gianluigi Donnarumma mistake draws Newcastle level before Jérémy Doku give Manchester City the win with a spectacular strike.",
+      "published": "2026-12-27T00:55:32Z",
+      "url": "https://www.espn.com/video/clip/_/id/50887782/doku-saves-donnarumma-excellent-goal",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Soccer_HIGHLIGHT_Doku_saves_Donnarumma_with_an_excellent_goal_20261227_AUS/dm_261226_Soccer_HIGHLIGHT_Doku_saves_Donnarumma_with_an_excellent_goal_20261227_AUS.jpg",
+      "byline": null,
       "kind": "news",
       "kindLabel": "News",
       "teams": [
-        "USA",
-        "Portugal",
-        "Belgium"
+        "Brazil"
       ],
-      "players": [],
-      "score": 133
+      "players": [
+        "Vinícius Júnior"
+      ],
+      "score": 131
+    },
+    {
+      "id": "50887438",
+      "headline": "Fjørtoft: Donnarumma is making unbelievable mistakes for Man City",
+      "description": "Jan Åge Fjørtoft expresses his concerns over Gianluigi Donnarumma's major error against Newcastle in the Premier League.",
+      "published": "2026-12-26T23:59:46Z",
+      "url": "https://www.espn.com/video/clip/_/id/50887438/donnarumma-making-unbelievable-mistakes-man-city",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Brazil"
+      ],
+      "players": [
+        "Vinícius Júnior"
+      ],
+      "score": 130
+    },
+    {
+      "id": "50887445",
+      "headline": "Hislop: The referee's whistle was blown too quickly in Liverpool fixture",
+      "description": "Shaka Hislop voices his concern over the refereeing in Hull's recent fixture vs. Liverpool, calling it 'poor officiating'.",
+      "published": "2026-12-26T23:59:42Z",
+      "url": "https://www.espn.com/video/clip/_/id/50887445/referee-whistle-was-blown-too-quickly-liverpool-fixture",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Hislop_The_referees_whistle_was_blown_too_quickly_in_Liverpool_fixture/dm_261226_Hislop_The_referees_whistle_was_blown_too_quickly_in_Liverpool_fixture.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Brazil"
+      ],
+      "players": [
+        "Vinícius Júnior"
+      ],
+      "score": 130
+    },
+    {
+      "id": "50884687",
+      "headline": "Ellery Balcombe keeps clean sheet on Premier League debut, 19 years after joining Brentford",
+      "description": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut 19 years after joining the club and kept an impressive clean sheet in a goalless draw with Ipswich on Saturday.",
+      "published": "2026-12-26T23:53:07Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764450_594x334_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Brazil"
+      ],
+      "players": [
+        "Vinícius Júnior"
+      ],
+      "score": 130
+    },
+    {
+      "id": "50886794",
+      "headline": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
+      "description": "Enzo Maresca has said he will consider dropping Gianluigi Donnarumma after the Manchester City goalkeeper made another error to gift Newcastle United an equaliser during City's 2-1 win on Tyneside.",
+      "published": "2026-12-26T23:40:42Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764443_1296x729_16-9.jpg",
+      "byline": "Jamie Barton",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Brazil"
+      ],
+      "players": [
+        "Gianluigi Donnarumma",
+        "Vinícius Júnior"
+      ],
+      "score": 130
+    },
+    {
+      "id": "50871895",
+      "headline": "Nigerian football needs saving, so here are five ways the NFF can do that",
+      "description": "The appointment of a Normalization Committee by FIFA presents Nigerian football with perhaps the biggest opportunity ever to address a lot of the structural problems that have plagued the country's the game.",
+      "published": "2026-12-25T09:22:41Z",
+      "url": "https://www.espn.com/espn/story/_/id/50871895/nigerian-football-needs-saving-here-five-ways-nff-do-that",
+      "image": "https://a.espncdn.com/photo/2025/1117/r1576686_1296x729_16-9.jpg",
+      "byline": "Colin Udoh",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [],
+      "players": [
+        "Victor Osimhen",
+        "Ademola Lookman",
+        "Asisat Oshoala"
+      ],
+      "score": 128
     },
     {
       "id": "50813172",
@@ -118,7 +246,7 @@
       "players": [
         "Jack McGlynn"
       ],
-      "score": 132
+      "score": 127
     },
     {
       "id": "50886704",
@@ -136,7 +264,7 @@
       "players": [
         "Jack McGlynn"
       ],
-      "score": 132
+      "score": 127
     },
     {
       "id": "50886374",
@@ -154,7 +282,7 @@
       "players": [
         "Jack McGlynn"
       ],
-      "score": 132
+      "score": 127
     },
     {
       "id": "50886178",
@@ -172,7 +300,7 @@
       "players": [
         "Jack McGlynn"
       ],
-      "score": 130
+      "score": 125
     },
     {
       "id": "50813168",
@@ -190,7 +318,7 @@
       "players": [
         "Jack McGlynn"
       ],
-      "score": 130
+      "score": 125
     },
     {
       "id": "50885899",
@@ -208,7 +336,25 @@
       "players": [
         "Jack McGlynn"
       ],
-      "score": 129
+      "score": 124
+    },
+    {
+      "id": "50869812",
+      "headline": "Roberto Martínez is a risky USMNT coach hire for these three reasons",
+      "description": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+      "published": "2026-12-25T08:35:13Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763808_1296x729_16-9.jpg",
+      "byline": "Ryan O'Hanlon",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "USA",
+        "Portugal",
+        "Belgium"
+      ],
+      "players": [],
+      "score": 118
     },
     {
       "id": "50865245",
@@ -224,7 +370,7 @@
         "Morocco"
       ],
       "players": [],
-      "score": 60
+      "score": 50
     },
     {
       "id": "50856255",
@@ -241,7 +387,7 @@
         "Mexico"
       ],
       "players": [],
-      "score": 50
+      "score": 40
     },
     {
       "id": "50852667",
@@ -257,42 +403,7 @@
         "USA"
       ],
       "players": [],
-      "score": 40
-    },
-    {
-      "id": "50846666",
-      "headline": "How new USMNT boss Roberto Martínez will be different from Mauricio Pochettino",
-      "description": "The U.S. Soccer Federation's hiring of Roberto Martínez is mainly about getting the team into the quarterfinals of a World Cup. Can he improve on Mauricio Pochettino's foundations?",
-      "published": "2026-12-21T14:51:21Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762743_1296x729_16-9.jpg",
-      "byline": "Jeff Carlisle",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "USA"
-      ],
-      "players": [],
       "score": 30
-    },
-    {
-      "id": "50847152",
-      "headline": "ESPN's (unofficial) South African Football Awards for 2026",
-      "description": "In terms of both club and international achievements, 2026 was an historic year for South African football.",
-      "published": "2026-12-21T10:22:30Z",
-      "url": "https://www.espn.com/espn/story/_/id/50847152/espn-unofficial-south-african-football-awards-2026",
-      "image": "https://a.espncdn.com/photo/2026/0915/r1716929_1296x729_16-9.jpg",
-      "byline": "Leonard Solms",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "South Africa"
-      ],
-      "players": [
-        "Relebohile Mofokeng",
-        "Thapelo Maseko"
-      ],
-      "score": 23
     },
     {
       "id": "50799464",
@@ -382,6 +493,22 @@
       "score": 22
     },
     {
+      "id": "50846666",
+      "headline": "How new USMNT boss Roberto Martínez will be different from Mauricio Pochettino",
+      "description": "The U.S. Soccer Federation's hiring of Roberto Martínez is mainly about getting the team into the quarterfinals of a World Cup. Can he improve on Mauricio Pochettino's foundations?",
+      "published": "2026-12-21T14:51:21Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762743_1296x729_16-9.jpg",
+      "byline": "Jeff Carlisle",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "USA"
+      ],
+      "players": [],
+      "score": 20
+    },
+    {
       "id": "50498344",
       "headline": "Why FIFA reelection will be a formality for Teflon-like Gianni Infantino",
       "description": "Despite scandals, controversy and legal challenges, Gianni Infantino looks all but certain to secure a landslide reelection as FIFA president and another four years in charge.",
@@ -408,6 +535,25 @@
       "teams": [],
       "players": [],
       "score": 15
+    },
+    {
+      "id": "50847152",
+      "headline": "ESPN's (unofficial) South African Football Awards for 2026",
+      "description": "In terms of both club and international achievements, 2026 was an historic year for South African football.",
+      "published": "2026-12-21T10:22:30Z",
+      "url": "https://www.espn.com/espn/story/_/id/50847152/espn-unofficial-south-african-football-awards-2026",
+      "image": "https://a.espncdn.com/photo/2026/0915/r1716929_1296x729_16-9.jpg",
+      "byline": "Leonard Solms",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "South Africa"
+      ],
+      "players": [
+        "Relebohile Mofokeng",
+        "Thapelo Maseko"
+      ],
+      "score": 13
     },
     {
       "id": "50843217",
@@ -557,24 +703,6 @@
       "score": 13
     },
     {
-      "id": "50387949",
-      "headline": "Ronaldo's Portugal career ended in shame, but at his peak he was a dominant force",
-      "description": "Though his national team career finished in parody and mockery, we should remember Cristiano Ronaldo for what he was at his peak: an almost unstoppable player for his country.",
-      "published": "2026-11-06T01:13:29Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50387949/cristiano-ronaldo-portugal-retirement-reaction-analysis-euro-2016-fifa-world-cup",
-      "image": "https://a.espncdn.com/photo/2026/1105/r1741457_1296x729_16-9.jpg",
-      "byline": "Mark Ogden",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Portugal"
-      ],
-      "players": [
-        "Cristiano Ronaldo"
-      ],
-      "score": 13
-    },
-    {
       "id": "50821573",
       "headline": "Burley doubts if Martinez is the correct head coach for USMNT",
       "description": "The FC TV crew react to reports linking Roberto Martinez to the USMNT head coach position.",
@@ -719,129 +847,6 @@
       ],
       "players": [],
       "score": 10
-    },
-    {
-      "id": "50506499",
-      "headline": "2030 World Cup Power Rankings: Who are the top 15 nations in the men's game?",
-      "description": "England's statement win over Spain has shaken up ESPN's World Cup Power Rankings, but our experts still back La Roja as the team to beat.",
-      "published": "2026-11-18T14:02:00Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50506499/soccer-world-cup-power-rankings-usmnt-spain",
-      "image": "https://a.espncdn.com/photo/2026/1118/r1747490_1296x729_16-9.jpg",
-      "byline": "James Tyler",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Spain",
-        "France",
-        "England",
-        "Portugal",
-        "Brazil",
-        "Morocco",
-        "Argentina",
-        "Germany",
-        "Norway",
-        "Netherlands",
-        "Belgium",
-        "Colombia",
-        "Japan"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50509967",
-      "headline": "France FA boss Diallo confirms bid to challenge Infantino for FIFA presidency",
-      "description": "French Football Federation leader Philippe Diallo confirmed his intention on Tuesday to challenge Gianni Infantino for the FIFA presidency.",
-      "published": "2026-11-17T13:44:49Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50509967/france-fa-diallo-confirms-challenge-infantino-fifa",
-      "image": "https://a.espncdn.com/photo/2026/0728/r1694552_1296x729_16-9.jpg",
-      "byline": "Associated Press",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "France"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50502389",
-      "headline": "The USMNT doesn't need a hero like Pep Guardiola as its next manager",
-      "description": "The U.S. men's national team is saying goodbye to Mauricio Pochettino while hoping to attract Pep Guardiola as its next manager. But is a superstar coach what this team really needs?",
-      "published": "2026-11-17T10:47:56Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50502389/usmnt-pep-guardiola-mauricio-pochettino-manchester-city",
-      "image": "https://a.espncdn.com/photo/2026/1117/r1747006_1296x729_16-9.jpg",
-      "byline": "Ryan O'Hanlon",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "USA"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50507180",
-      "headline": "Stoic until the end, Japan's Hajime Moriyasu can finally let emotions flow",
-      "description": "Even up until the eve of his final game in charge of Japan, Hajime Moriyasu remained solely focused on the task ahead.",
-      "published": "2026-11-17T07:02:56Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50507180/hajime-moriyasu-japan-reign-ends-tuesday",
-      "image": "https://a.espncdn.com/photo/2026/1117/r1746964_1296x729_16-9.jpg",
-      "byline": "Gabriel Tan",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Japan"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50500125",
-      "headline": "Klopp: FIFA worse under Infantino than Blatter",
-      "description": "Klopp: FIFA worse under Infantino than Blatter",
-      "published": "2026-11-16T10:01:50Z",
-      "url": "https://www.espn.com/video/clip/_/id/50500125/fifa-worse-infantino-blatter",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1116/dm_261116_COM_SOC_Presser_Klopp_FIFA_worse_under_Infantino_than_Blatter_161126_GLOBAL/dm_261116_COM_SOC_Presser_Klopp_FIFA_worse_under_Infantino_than_Blatter_161126_GLOBAL.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Germany"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50479233",
-      "headline": "Stars set Singapore alight as Japan exact revenge on Brazil with dramatic late win",
-      "description": "Japan have exacted revenge over Brazil for their World Cup elimination with a dramatic 3-2 win in Singapore on Saturday.",
-      "published": "2026-11-14T15:24:28Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50479233/japan-revenge-brazil-dramatic-late-win",
-      "image": "https://a.espncdn.com/photo/2026/1114/r1745640_1296x729_16-9.jpg",
-      "byline": "Gabriel Tan",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Japan",
-        "Brazil"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50800034",
-      "headline": "FIFA shuts down plan for 64-team World Cup in 2030, entry quotas agreed for 48",
-      "description": "FIFA shut down a proposal for a 64-team men's World Cup in 2030 by confirming entry quotas Thursday for another edition of 48 teams.",
-      "published": "2026-12-16T17:01:18Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
-      "image": "https://a.espncdn.com/photo/2026/0810/r1700041_1296x729_16-9.jpg",
-      "byline": "Associated Press",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [],
-      "players": [],
-      "score": 6
     }
   ]
 }
