@@ -1,10 +1,10 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-27T23:45:46.208Z",
+  "updated": "2026-12-28T03:27:10.850Z",
   "counts": {
     "offfield": 9,
-    "injury": 3,
-    "news": 34,
+    "injury": 2,
+    "news": 35,
     "preview": 2
   },
   "items": [
@@ -12,7 +12,7 @@
       "id": "50894950",
       "headline": "Tony Popovic steps down as Socceroos boss: 'The greatest honour of my coaching career'",
       "description": "The Socceroos are without a coach after Football Australia confirmed on Monday that out-of-contract Tony Popovic will depart his role and take up a new position in club football.",
-      "published": "2026-12-27T23:16:35Z",
+      "published": "2026-12-28T01:26:04Z",
       "url": "https://www.espn.com/soccer/story/_/id/50894950/tony-popovic-steps-socceroos-boss",
       "image": "https://a.espncdn.com/photo/2025/0604/r1502564_1296x729_16-9.jpg",
       "byline": "Joey Lynch",
@@ -22,7 +22,7 @@
         "Australia"
       ],
       "players": [],
-      "score": 221
+      "score": 219
     },
     {
       "id": "50887469",
@@ -40,7 +40,7 @@
       "players": [
         "Vinícius Júnior"
       ],
-      "score": 179
+      "score": 174
     },
     {
       "id": "50818287",
@@ -58,35 +58,16 @@
       "players": [
         "Jack McGlynn"
       ],
-      "score": 151
+      "score": 146
     },
     {
-      "id": "50892415",
-      "headline": "Marcus Rashford scores for Man United for the first time in more than 2 years",
-      "description": "Marcus Rashford scored a goal for Manchester United for the first time in more than two years and helped the team move up to 14 points and out of the drop zone.",
-      "published": "2026-12-27T19:38:45Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764629_1296x729_16-9.jpg",
-      "byline": "ESPN News Services",
-      "kind": "injury",
-      "kindLabel": "Injury",
-      "teams": [
-        "Brazil"
-      ],
-      "players": [
-        "Marcus Rashford",
-        "Vinícius Júnior"
-      ],
-      "score": 141
-    },
-    {
-      "id": "50813188",
-      "headline": "Man United move out of relegation zone with 2-0 win over Nottingham Forest",
-      "description": "Marcus Rashford's first Manchester United goal in more than two years helped Mauricio Pochettino's side beat Nottingham Forest to move off the bottom and out of the Premier League relegation zone.",
-      "published": "2026-12-27T19:35:37Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879195",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764667_1296x729_16-9.jpg",
-      "byline": "PA",
+      "id": "50895524",
+      "headline": "Man United move out of relegation zone with win over Forest",
+      "description": "Marcus Rashford's first goal for Manchester United in two years lifts the Red Devils to a much-needed 2-0 win over Nottingham Forest.",
+      "published": "2026-12-27T23:27:09Z",
+      "url": "https://www.espn.com/video/clip/_/id/50895524/man-united-move-relegation-zone-win-forest",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_EPL_Highlight_Man_United_move_out_of_relegation_zone_with_win_over_Forest__20262812_AUS_ONLY/dm_261227_EPL_Highlight_Man_United_move_out_of_relegation_zone_with_win_over_Forest__20262812_AUS_ONLY.jpg",
+      "byline": null,
       "kind": "injury",
       "kindLabel": "Injury",
       "teams": [
@@ -98,13 +79,31 @@
       "score": 141
     },
     {
-      "id": "50851408",
-      "headline": "Premier League live updates: Arsenal visit Palace, United defeat Forest",
-      "description": "Arsenal look to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates.",
-      "published": "2026-12-27T19:11:13Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764659_1296x729_16-9.jpg",
-      "byline": "ESPN",
+      "id": "50895000",
+      "headline": "Arsenal's draw with Palace another sign that their defense is starting to falter",
+      "description": "Arsenal's Premier League title was built on an almost impregnable defense. This season, however, there are signs that the champions can be got at.",
+      "published": "2026-12-28T00:19:32Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764777_1296x729_16-9.jpg",
+      "byline": "James Olley",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Brazil"
+      ],
+      "players": [
+        "Vinícius Júnior"
+      ],
+      "score": 140
+    },
+    {
+      "id": "50895035",
+      "headline": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+      "description": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
+      "published": "2026-12-27T23:02:18Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764772_1296x729_16-9.jpg",
+      "byline": "James Olley",
       "kind": "injury",
       "kindLabel": "Injury",
       "teams": [
@@ -116,30 +115,30 @@
       "score": 140
     },
     {
-      "id": "50892088",
-      "headline": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
-      "description": "Thousands of Manchester United fans turned the inside of Old Trafford green and gold on Sunday in their latest protest against the club's ownership.",
-      "published": "2026-12-27T18:38:12Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764604_1296x729_16-9.jpg",
-      "byline": "PA",
-      "kind": "offfield",
-      "kindLabel": "Off the field",
+      "id": "50895294",
+      "headline": "Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
+      "description": "Mikel Arteta said Arsenal \"need to look in the mirror\" after they failed to restore their six-point lead at the Premier League summit following a 1-1 draw with Crystal Palace at Selhurst Park on Sunday.",
+      "published": "2026-12-28T00:17:23Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764778_594x334_16-9.jpg",
+      "byline": "ESPN News Services",
+      "kind": "news",
+      "kindLabel": "News",
       "teams": [
         "Brazil"
       ],
       "players": [
         "Vinícius Júnior"
       ],
-      "score": 137
+      "score": 128
     },
     {
-      "id": "50892651",
-      "headline": "Alonso: Fofana should apologise to Chelsea fans for his mistakes",
-      "description": "Chelsea manager Xabi Alonso believes Wesley Fofana needs to apologise to the Chelsea fans after getting booed in Chelsea's 3-1 victory over Coventry City in the Premier League.",
-      "published": "2026-12-27T18:32:35Z",
-      "url": "https://www.espn.com/video/clip/_/id/50892651/fofana-apologise-chelsea-fans-mistakes",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Alonso3A_Fofana_should_apologise_to_Chelsea_fans_for_his_mistakes__GLOBAL_2026-12-/dm_261227_COM_SOC_Analysis_Alonso3A_Fofana_should_apologise_to_Chelsea_fans_for_his_mistakes__GLOBAL_2026-12-.jpg",
+      "id": "50895056",
+      "headline": "Hutchison: Pochettino should not amend his current starting XI before Sunderland",
+      "description": "Don Hutchison believes that Pochettino should not make changes to Manchester United's current starting XI, following their 2-0 victory against Nottingham Forest in the Premier League.",
+      "published": "2026-12-27T23:36:23Z",
+      "url": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_Hutchison_Pochettino_should_not_amend_his_current_starting_XI_before_Sunderland/dm_261227_Hutchison_Pochettino_should_not_amend_his_current_starting_XI_before_Sunderland.jpg",
       "byline": null,
       "kind": "news",
       "kindLabel": "News",
@@ -149,52 +148,15 @@
       "players": [
         "Vinícius Júnior"
       ],
-      "score": 125
+      "score": 127
     },
     {
-      "id": "50892199",
-      "headline": "Xabi Alonso: Wesley Fofana 'needs to apologise' for Coventry error",
-      "description": "Xabi Alonso said that Wesley Fofana needs to \"explain himself and apologise\" after the defender made an error that led to Chelsea conceding in a 3-1 win over Coventry City on Sunday.",
-      "published": "2026-12-27T18:10:18Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764617_594x334_16-9.jpg",
-      "byline": "Nina Hristova",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Brazil"
-      ],
-      "players": [
-        "Wesley Fofana",
-        "Vinícius Júnior"
-      ],
-      "score": 125
-    },
-    {
-      "id": "50813183",
-      "headline": "Chelsea's João Pedro nets sublime hat-trick on return to sink Coventry",
-      "description": "João Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
-      "published": "2026-12-27T17:21:38Z",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401878736",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764585_1296x729_16-9.jpg",
-      "byline": "PA",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Brazil"
-      ],
-      "players": [
-        "Vinícius Júnior"
-      ],
-      "score": 123
-    },
-    {
-      "id": "50891753",
-      "headline": "Maresca: Donnarumma may need resting after his mistakes",
-      "description": "Manchester City manager Enzo Maresca believes Gianluigi Donnarumma may need 'resting' after his mistake against Newcastle in the Premier League.",
-      "published": "2026-12-27T15:56:24Z",
-      "url": "https://www.espn.com/video/clip/_/id/50891753/donnarumma-need-resting-mistakes",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Maresca3A_Donnarumma_may_need_resting_after_his_mistakes_GLOBAL_2026-12-27/dm_261227_COM_SOC_Analysis_Maresca3A_Donnarumma_may_need_resting_after_his_mistakes_GLOBAL_2026-12-27.jpg",
+      "id": "50895292",
+      "headline": "Nicol: Chelsea won't win the Premier League relying on João Pedro",
+      "description": "Steve Nicol warns Chelsea cannot rely solely on João Pedro if they want to contend for the Premier League title, despite his hat-trick against Coventry.",
+      "published": "2026-12-27T23:36:19Z",
+      "url": "https://www.espn.com/video/clip/_/id/50895292/chelsea-win-premier-league-relying-joao-pedro",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_Nicol_Chelsea_wont_win_the_Premier_League_relying_on_Joao_Pedro/dm_261227_Nicol_Chelsea_wont_win_the_Premier_League_relying_on_Joao_Pedro.jpg",
       "byline": null,
       "kind": "news",
       "kindLabel": "News",
@@ -204,7 +166,25 @@
       "players": [
         "Vinícius Júnior"
       ],
-      "score": 121
+      "score": 127
+    },
+    {
+      "id": "50895361",
+      "headline": "Hislop: Arsenal are currently playing predictable football",
+      "description": "Shaka Hislop reacts to Arsenal's 1-1 draw against Crystal Palace, questioning whether the squad are playing 'like the best team in English football' should.",
+      "published": "2026-12-27T23:36:13Z",
+      "url": "https://www.espn.com/video/clip/_/id/50895361/arsenal-currently-playing-predictable-football",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_Hislop_Arsenal_are_currently_playing_predictable_football/dm_261227_Hislop_Arsenal_are_currently_playing_predictable_football.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Brazil"
+      ],
+      "players": [
+        "Vinícius Júnior"
+      ],
+      "score": 127
     },
     {
       "id": "50871895",
@@ -222,7 +202,7 @@
         "Ademola Lookman",
         "Asisat Oshoala"
       ],
-      "score": 85
+      "score": 80
     },
     {
       "id": "50869812",
@@ -240,7 +220,7 @@
         "Belgium"
       ],
       "players": [],
-      "score": 75
+      "score": 70
     },
     {
       "id": "50865245",
@@ -842,6 +822,20 @@
       ],
       "players": [],
       "score": 10
+    },
+    {
+      "id": "50800034",
+      "headline": "FIFA shuts down plan for 64-team World Cup in 2030, entry quotas agreed for 48",
+      "description": "FIFA shut down a proposal for a 64-team men's World Cup in 2030 by confirming entry quotas Thursday for another edition of 48 teams.",
+      "published": "2026-12-16T17:01:18Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup",
+      "image": "https://a.espncdn.com/photo/2026/0810/r1700041_1296x729_16-9.jpg",
+      "byline": "Associated Press",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [],
+      "players": [],
+      "score": 6
     }
   ]
 }
