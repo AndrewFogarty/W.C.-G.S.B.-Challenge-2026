@@ -1,13 +1,30 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-30T08:40:50.576Z",
+  "updated": "2026-12-30T16:35:15.897Z",
   "counts": {
-    "offfield": 11,
-    "news": 34,
-    "injury": 1,
-    "preview": 2
+    "news": 36,
+    "offfield": 12
   },
   "items": [
+    {
+      "id": "50918646",
+      "headline": "Lautaro Martínez: World Cup winner vs. England will be remembered alongside Maradona",
+      "description": "Argentina striker Lautaro Martínez has compared his World Cup goal against England to a famous strike from Diego Maradona back in 1986.",
+      "published": "2026-12-30T10:30:08Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50918646/lautaro-martinez-world-cup-winner-england-diego-maradona",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765552_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina",
+        "England"
+      ],
+      "players": [
+        "Lautaro Martínez"
+      ],
+      "score": 204
+    },
     {
       "id": "50910019",
       "headline": "Pochettino: Balogun red card controversy impacted USMNT negatively",
@@ -23,7 +40,7 @@
         "Bosnia"
       ],
       "players": [],
-      "score": 196
+      "score": 174
     },
     {
       "id": "50909273",
@@ -41,15 +58,15 @@
       "players": [
         "Folarin Balogun"
       ],
-      "score": 192
+      "score": 170
     },
     {
-      "id": "50918216",
-      "headline": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
-      "description": "Wayne Rooney has said he does not believe Marcus Rashford \"wants to be\" at Manchester United and has identified Ivan Toney as the ideal January signing.",
-      "published": "2026-12-30T08:01:12Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50918216/wayne-rooney-marcus-rashford-man-united",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765541_1296x729_16-9.jpg",
+      "id": "50918388",
+      "headline": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+      "description": "Manchester United winger Amad Diallo will be allowed to leave in January and could move to Paris Saint-Germain. Transfer Talk has the latest.",
+      "published": "2026-12-30T15:48:10Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+      "image": "https://a.espncdn.com/photo/2026/1108/r1743054_1296x729_16-9.jpg",
       "byline": "ESPN",
       "kind": "offfield",
       "kindLabel": "Off the field",
@@ -57,17 +74,36 @@
         "Argentina"
       ],
       "players": [
-        "Marcus Rashford",
-        "Ivan Toney",
-        "Nico Paz"
+        "Amad Diallo",
+        "Lautaro Martínez"
       ],
       "score": 144
+    },
+    {
+      "id": "50919438",
+      "headline": "Chelsea ban players and staff from Fantasy Premier League - sources",
+      "description": "Chelsea have banned players and staff from playing Fantasy Premier League (FPL) amid concerns over team news leaks, sources have told ESPN.",
+      "published": "2026-12-30T13:04:22Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765593_1296x729_16-9.jpg",
+      "byline": "James Olley",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Morgan Rogers",
+        "João Pedro",
+        "Lautaro Martínez"
+      ],
+      "score": 140
     },
     {
       "id": "50859056",
       "headline": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
       "description": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
-      "published": "2026-12-30T07:58:35Z",
+      "published": "2026-12-30T13:03:45Z",
       "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
       "image": "https://a.espncdn.com/photo/2026/1226/r1764272_1296x729_16-9.jpg",
       "byline": "Ashwin Raman",
@@ -82,9 +118,107 @@
         "Alex Scott",
         "Pablo Barrios",
         "Pape Gueye",
-        "Nico Paz"
+        "Lautaro Martínez"
       ],
-      "score": 144
+      "score": 140
+    },
+    {
+      "id": "50919389",
+      "headline": "Santos GK Diógenes dies after boating accident that killed 3 others",
+      "description": "Fire and rescue services have recovered the body of Santos goalkeeper Diógenes, who went missing following a boating accident on Tuesday that killed three other people, the Brazilian club said in a statement.",
+      "published": "2026-12-30T14:42:40Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50919389/santos-diogenes-dies-boating-accident-killed-3-others",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765583_1296x729_16-9.jpg",
+      "byline": "ESPN News Services",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lautaro Martínez"
+      ],
+      "score": 130
+    },
+    {
+      "id": "50870360",
+      "headline": "2027 World Cup teams ranked: All 35 national teams that can win next summer",
+      "description": "There are 35 national teams that can still win the 2027 Women's World Cup. We rank them all!",
+      "published": "2026-12-30T13:03:13Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50870360/2027-world-cup-teams-ranked-35-womens-national-teams-win",
+      "image": "https://a.espncdn.com/photo/2026/0603/r1667518_1296x729_16-9.jpg",
+      "byline": "Jeff Kassouf",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina",
+        "USA",
+        "England",
+        "Spain",
+        "Mexico",
+        "France",
+        "Germany",
+        "Brazil"
+      ],
+      "players": [
+        "Lautaro Martínez"
+      ],
+      "score": 128
+    },
+    {
+      "id": "50919207",
+      "headline": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
+      "description": "Dougie Freedman, who has been linked with taking on the vacant director of football job at Manchester United, has left his role at a club in Saudi Arabia.",
+      "published": "2026-12-30T12:31:15Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765582_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina",
+        "Saudi Arabia"
+      ],
+      "players": [
+        "Lautaro Martínez"
+      ],
+      "score": 127
+    },
+    {
+      "id": "50903752",
+      "headline": "Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers)",
+      "description": "Let's take a look at some of the wildest bets of 2026, from small bets that paid off big and even a few big bets that went awry.",
+      "published": "2026-12-30T12:24:49Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50903752/wildest-bets-2026-longshots-favorites-parlays",
+      "image": "https://a.espncdn.com/photo/2026/1229/espn_wildest-bets_16x9.jpg",
+      "byline": "Doug Greenberg and David Purdum",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lautaro Martínez"
+      ],
+      "score": 127
+    },
+    {
+      "id": "50918952",
+      "headline": "David Moyes warns Everton fans: 'Be careful what you wish for'",
+      "description": "David Moyes has warned Everton fans to be \"careful what you wish for\" after coming under pressure in recent weeks.",
+      "published": "2026-12-30T10:44:56Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50918952/david-moyes-everton-man-city-transfer-market",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765568_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Argentina"
+      ],
+      "players": [
+        "Lautaro Martínez"
+      ],
+      "score": 124
     },
     {
       "id": "50903442",
@@ -102,198 +236,7 @@
       "players": [
         "Cristiano Ronaldo"
       ],
-      "score": 140
-    },
-    {
-      "id": "50914480",
-      "headline": "Wrexham 'working hard' on January signings to boost push for Premier League",
-      "description": "Wrexham manager Phil Parkinson said the club were \"working hard\" on making signings in the January transfer window after seeing their promotion hopes suffer a setback.",
-      "published": "2026-12-30T00:20:48Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50914480/wrexham-january-transfer-window-phil-parkinson-promotion",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765443_1296x729_16-9.jpg",
-      "byline": "ESPN News Services",
-      "kind": "injury",
-      "kindLabel": "Injury",
-      "teams": [
-        "USA"
-      ],
-      "players": [
-        "Folarin Balogun"
-      ],
-      "score": 134
-    },
-    {
-      "id": "50918294",
-      "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
-      "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion race.",
-      "published": "2026-12-30T08:18:34Z",
-      "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
-      "byline": "Ed Dove",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Jordan Ayew",
-        "Japhet Tanganga",
-        "Nico Paz"
-      ],
-      "score": 132
-    },
-    {
-      "id": "50870360",
-      "headline": "2027 World Cup teams ranked: All 35 national teams that can win next summer",
-      "description": "There are 35 national teams that can still win the 2027 Women's World Cup. We rank them all!",
-      "published": "2026-12-30T07:58:58Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50870360/2027-world-cup-teams-ranked-35-womens-national-teams-win",
-      "image": "https://a.espncdn.com/photo/2026/0603/r1667518_1296x729_16-9.jpg",
-      "byline": "Jeff Kassouf",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Argentina",
-        "USA",
-        "England",
-        "Spain",
-        "Mexico",
-        "France",
-        "Germany",
-        "Brazil"
-      ],
-      "players": [
-        "Nico Paz"
-      ],
-      "score": 132
-    },
-    {
-      "id": "50914201",
-      "headline": "Arteta: Max Dowman has a 'special talent' worth using",
-      "description": "Mikel Arteta praised Max Dowman ahead of Arsenal's Premier League fixture vs. Fulham, saying the player has a special talent worth using.",
-      "published": "2026-12-29T23:34:08Z",
-      "url": "https://www.espn.com/video/clip/_/id/50914201/max-dowman-special-talent-worth-using",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1229/dm_261229_Arteta_Max_Dowman_has_a_special_talent_worth_using/dm_261229_Arteta_Max_Dowman_has_a_special_talent_worth_using.jpg",
-      "byline": null,
-      "kind": "preview",
-      "kindLabel": "Match preview",
-      "teams": [
-        "USA"
-      ],
-      "players": [
-        "Folarin Balogun"
-      ],
-      "score": 128
-    },
-    {
-      "id": "50916199",
-      "headline": "Santos goalkeeper Diógenes missing after boat accident",
-      "description": "Rio de Janeiro police said Santos goalkeeper Diógenes is missing following a boating incident on Tuesday, with authorities confirming three fatalities among the 25 people involved.",
-      "published": "2026-12-30T04:49:55Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50916199/santos-goalkeeper-diogenes-missing-boat-accident",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765517_1296x729_16-9.jpg",
-      "byline": "ESPN News Services",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "USA"
-      ],
-      "players": [
-        "Folarin Balogun"
-      ],
-      "score": 127
-    },
-    {
-      "id": "50915660",
-      "headline": "Sources: KC Current trade Haley Hopkins to Orlando Pride for $400K",
-      "description": "The 2026 NWSL Championship winners Kansas City Current are moving forward Haley Hopkins to Orlando Pride SC, sources told ESPN.",
-      "published": "2026-12-30T02:22:43Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50915660/kansas-city-trades-championship-run-hero-haley-hopkins-orlando",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765478_1296x729_16-9.jpg",
-      "byline": "Jeff Kassouf",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "USA"
-      ],
-      "players": [
-        "Haley Hopkins",
-        "Folarin Balogun"
-      ],
-      "score": 124
-    },
-    {
-      "id": "50913390",
-      "headline": "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
-      "description": "With Manchester City's future uncertain, Enzo Maresca may have to get more from his squad to sustain a title challenge without January signings.",
-      "published": "2026-12-30T01:12:12Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50913390/manchester-city-enzo-maresca-transfers",
-      "image": "https://a.espncdn.com/photo/2026/1229/r1765420_1296x729_16-9.jpg",
-      "byline": "Mark Ogden",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "USA"
-      ],
-      "players": [
-        "Folarin Balogun"
-      ],
-      "score": 122
-    },
-    {
-      "id": "50914408",
-      "headline": "Central Coast Mariners turn to NZ World Cup coach for A-League Men job",
-      "description": "Central Coast have turned to former New Zealand boss Darren Bazeley as their new A-League Men boss.",
-      "published": "2026-12-30T00:24:36Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50914408/a-league-men-central-coast-mariners-darren-bazeley",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765439_1296x518_5-2.jpg",
-      "byline": "AAP",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "USA",
-        "New Zealand"
-      ],
-      "players": [
-        "Folarin Balogun"
-      ],
-      "score": 121
-    },
-    {
-      "id": "50914282",
-      "headline": "Jack Wilshere commits to Luton amid links to Bristol City",
-      "description": "Jack Wilshere reaffirmed his commitment to Luton amid speculation linking him with Bristol City, following his side's 3-1 win over AFC Wimbledon.",
-      "published": "2026-12-29T23:50:31Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50914282/jack-wilshere-commits-luton-amid-links-bristol-city",
-      "image": "https://a.espncdn.com/photo/2026/1229/r1765432_1296x729_16-9.jpg",
-      "byline": "PA",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "USA"
-      ],
-      "players": [
-        "Folarin Balogun"
-      ],
-      "score": 120
-    },
-    {
-      "id": "50914002",
-      "headline": "Hislop: Spurs should have been prepared for quick Brighton free-kick",
-      "description": "Shaka Hislop believes that Tottenham should have prepared for Brighton's free-kick, arguing that the team should have dealt with the situation better.",
-      "published": "2026-12-29T23:12:32Z",
-      "url": "https://www.espn.com/video/clip/_/id/50914002/spurs-prepared-quick-brighton-free-kick",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1229/dm_261229_Hislop_Spurs_should_have_been_prepared_for_quick_Brighton_free_kick/dm_261229_Hislop_Spurs_should_have_been_prepared_for_quick_Brighton_free_kick.jpg",
-      "byline": null,
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "USA"
-      ],
-      "players": [
-        "Folarin Balogun"
-      ],
-      "score": 119
+      "score": 118
     },
     {
       "id": "50871895",
@@ -311,7 +254,7 @@
         "Ademola Lookman",
         "Asisat Oshoala"
       ],
-      "score": 105
+      "score": 83
     },
     {
       "id": "50894950",
@@ -327,7 +270,7 @@
         "Australia"
       ],
       "players": [],
-      "score": 99
+      "score": 77
     },
     {
       "id": "50887469",
@@ -345,7 +288,7 @@
       "players": [
         "Vinícius Júnior"
       ],
-      "score": 55
+      "score": 45
     },
     {
       "id": "50818287",
@@ -363,7 +306,7 @@
       "players": [
         "Jack McGlynn"
       ],
-      "score": 45
+      "score": 35
     },
     {
       "id": "50799464",
@@ -412,47 +355,6 @@
       ],
       "players": [],
       "score": 22
-    },
-    {
-      "id": "50453174",
-      "headline": "How will Argentina replace Lionel Messi ahead of 2030 World Cup?",
-      "description": "Argentina need several players to shoulder the responsibilities that, for two decades, were concentrated in the greatest player in their history.",
-      "published": "2026-11-12T10:14:06Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50453174/argentina-replacements-lionel-messi",
-      "image": "https://a.espncdn.com/photo/2026/1110/soc_argentina-after-messi_16x9.jpg",
-      "byline": "Mariano Mancuso, ESPN Argentina",
-      "kind": "preview",
-      "kindLabel": "Match preview",
-      "teams": [
-        "Argentina"
-      ],
-      "players": [
-        "Nico Paz",
-        "Julián Álvarez",
-        "Alexis Mac Allister",
-        "Lautaro Martínez",
-        "Enzo Fernández",
-        "Lionel Messi"
-      ],
-      "score": 22
-    },
-    {
-      "id": "50869812",
-      "headline": "Roberto Martínez is a risky USMNT coach hire for these three reasons",
-      "description": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
-      "published": "2026-12-25T08:35:13Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763808_1296x729_16-9.jpg",
-      "byline": "Ryan O'Hanlon",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "USA",
-        "Portugal",
-        "Belgium"
-      ],
-      "players": [],
-      "score": 20
     },
     {
       "id": "50498344",
@@ -614,6 +516,24 @@
         "Lionel Messi"
       ],
       "score": 13
+    },
+    {
+      "id": "50869812",
+      "headline": "Roberto Martínez is a risky USMNT coach hire for these three reasons",
+      "description": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+      "published": "2026-12-25T08:35:13Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763808_1296x729_16-9.jpg",
+      "byline": "Ryan O'Hanlon",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "USA",
+        "Portugal",
+        "Belgium"
+      ],
+      "players": [],
+      "score": 10
     },
     {
       "id": "50865245",
@@ -866,6 +786,71 @@
       "kindLabel": "News",
       "teams": [
         "France"
+      ],
+      "players": [],
+      "score": 10
+    },
+    {
+      "id": "50502389",
+      "headline": "The USMNT doesn't need a hero like Pep Guardiola as its next manager",
+      "description": "The U.S. men's national team is saying goodbye to Mauricio Pochettino while hoping to attract Pep Guardiola as its next manager. But is a superstar coach what this team really needs?",
+      "published": "2026-11-17T10:47:56Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50502389/usmnt-pep-guardiola-mauricio-pochettino-manchester-city",
+      "image": "https://a.espncdn.com/photo/2026/1117/r1747006_1296x729_16-9.jpg",
+      "byline": "Ryan O'Hanlon",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "USA"
+      ],
+      "players": [],
+      "score": 10
+    },
+    {
+      "id": "50507180",
+      "headline": "Stoic until the end, Japan's Hajime Moriyasu can finally let emotions flow",
+      "description": "Even up until the eve of his final game in charge of Japan, Hajime Moriyasu remained solely focused on the task ahead.",
+      "published": "2026-11-17T07:02:56Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50507180/hajime-moriyasu-japan-reign-ends-tuesday",
+      "image": "https://a.espncdn.com/photo/2026/1117/r1746964_1296x729_16-9.jpg",
+      "byline": "Gabriel Tan",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Japan"
+      ],
+      "players": [],
+      "score": 10
+    },
+    {
+      "id": "50500125",
+      "headline": "Klopp: FIFA worse under Infantino than Blatter",
+      "description": "Klopp: FIFA worse under Infantino than Blatter",
+      "published": "2026-11-16T10:01:50Z",
+      "url": "https://www.espn.com/video/clip/_/id/50500125/fifa-worse-infantino-blatter",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1116/dm_261116_COM_SOC_Presser_Klopp_FIFA_worse_under_Infantino_than_Blatter_161126_GLOBAL/dm_261116_COM_SOC_Presser_Klopp_FIFA_worse_under_Infantino_than_Blatter_161126_GLOBAL.jpg",
+      "byline": null,
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Germany"
+      ],
+      "players": [],
+      "score": 10
+    },
+    {
+      "id": "50479233",
+      "headline": "Stars set Singapore alight as Japan exact revenge on Brazil with dramatic late win",
+      "description": "Japan have exacted revenge over Brazil for their World Cup elimination with a dramatic 3-2 win in Singapore on Saturday.",
+      "published": "2026-11-14T15:24:28Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50479233/japan-revenge-brazil-dramatic-late-win",
+      "image": "https://a.espncdn.com/photo/2026/1114/r1745640_1296x729_16-9.jpg",
+      "byline": "Gabriel Tan",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Japan",
+        "Brazil"
       ],
       "players": [],
       "score": 10
