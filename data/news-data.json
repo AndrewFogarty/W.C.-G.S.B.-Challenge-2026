@@ -1,13 +1,28 @@
 {
   "source": "ESPN FIFA World Cup + per-player news feeds",
-  "updated": "2026-12-31T10:31:52.005Z",
+  "updated": "2026-12-31T18:05:54.066Z",
   "counts": {
     "news": 36,
     "injury": 1,
-    "offfield": 10,
-    "celebration": 1
+    "offfield": 11
   },
   "items": [
+    {
+      "id": "50910380",
+      "headline": "USMNT's 2026 in review: A World Cup at home, Pochettino departs, new wave arrives",
+      "description": "A World Cup on home soil, a coaching change, and the arrival of a new generational talent: The USMNT had a lot to look back on in 2026.",
+      "published": "2026-12-31T12:10:55Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50910380/usmnt-2026-home-world-cup-mauricio-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/0706/r1685300_1296x729_16-9.jpg",
+      "byline": "Cesar Hernandez",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "USA"
+      ],
+      "players": [],
+      "score": 201
+    },
     {
       "id": "50928020",
       "headline": "African football was cinema in 2026 - ESPN's film-themed awards, from amazing to meh",
@@ -24,23 +39,27 @@
       "players": [
         "Achraf Hakimi"
       ],
-      "score": 212
+      "score": 191
     },
     {
-      "id": "50910380",
-      "headline": "USMNT's 2026 in review: A World Cup at home, Pochettino departs, new wave arrives",
-      "description": "A World Cup on home soil, a coaching change, and the arrival of a new generational talent: The USMNT had a lot to look back on in 2026.",
-      "published": "2026-12-31T09:06:48Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50910380/usmnt-2026-home-world-cup-mauricio-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/0706/r1685300_1296x729_16-9.jpg",
-      "byline": "Cesar Hernandez",
-      "kind": "news",
-      "kindLabel": "News",
+      "id": "50930698",
+      "headline": "Endrick set for surgery on broken foot - Real Madrid",
+      "description": "Real Madrid's Brazilian forward Endrick has sustained a fracture in his left foot -- an injury suffered during Wednesday's training session -- which will require surgery.",
+      "published": "2026-12-31T18:02:59Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1766046_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "injury",
+      "kindLabel": "Injury",
       "teams": [
-        "USA"
+        "Cabo Verde",
+        "Brazil"
       ],
-      "players": [],
-      "score": 198
+      "players": [
+        "Endrick",
+        "Achraf Hakimi"
+      ],
+      "score": 147
     },
     {
       "id": "50918646",
@@ -59,36 +78,16 @@
       "players": [
         "Lautaro Martínez"
       ],
-      "score": 157
-    },
-    {
-      "id": "49703019",
-      "headline": "VAR review: Why was Newcastle's Dan Burn sent off with two balls on the pitch?",
-      "description": "Newcastle's Dan Burn was sent off for a serious foul play challenge on Nottingham Forest's Ryan Yates, but was the ball out of play?",
-      "published": "2026-12-31T09:33:06Z",
-      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-red-penalty-handball-technology",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1765986_1296x729_16-9.jpg",
-      "byline": "Andy Davies",
-      "kind": "injury",
-      "kindLabel": "Injury",
-      "teams": [
-        "Cabo Verde"
-      ],
-      "players": [
-        "Ryan Yates",
-        "Dan Burn",
-        "Achraf Hakimi"
-      ],
       "score": 146
     },
     {
-      "id": "50911361",
-      "headline": "Manchester United's January transfer window: Budget, needs and potential exits",
-      "description": "Kobbie Mainoo to go? Sign Robert Lewandowski? With relegation still a real risk, Mark Ogden and Gab Marcotti debate the bold January moves that could rescue Manchester United's season.",
-      "published": "2026-12-31T09:16:27Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1765900_1295x729_16-9.png",
-      "byline": "Mark Ogden and Gabriele Marcotti",
+      "id": "50929590",
+      "headline": "JJ Gabriel deal agreed by Real Madrid and Man United",
+      "description": "Real Madrid and Manchester United have agreed a deal for JJ Gabriel, both clubs have confirmed.",
+      "published": "2026-12-31T18:01:41Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
+      "image": "https://a.espncdn.com/photo/2026/0512/r1657348_1296x729_16-9.jpg",
+      "byline": "Rob Dawson",
       "kind": "offfield",
       "kindLabel": "Off the field",
       "teams": [
@@ -97,61 +96,72 @@
       "players": [
         "Achraf Hakimi"
       ],
-      "score": 143
+      "score": 145
     },
     {
-      "id": "50918605",
-      "headline": "Five South American U21 stars who could transfer in January",
-      "description": "South America continues to be a destination to find some of the world's best young talent and here are five U21 players who could be leaving the continent soon.",
-      "published": "2026-12-31T09:05:49Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50918605/south-american-stars-transfer-january-brazil-argentina",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765556_1296x729_16-9.jpg",
-      "byline": "Tim Vickery",
+      "id": "50930577",
+      "headline": "Why Ogden can't rule out Rashford leaving Man Utd in January",
+      "description": "Mark Ogden explains why Marcus Rashford's return to form doesn't guarantee the forward will stay at Manchester United beyond the January transfer window.",
+      "published": "2026-12-31T17:32:44Z",
+      "url": "https://www.espn.com/video/clip/_/id/50930577/why-ogden-rule-rashford-leaving-man-utd-january",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/dm_261231_Why_Ogden_cant_rule_out_Rashford_leaving_Man_Utd_in_January/dm_261231_Why_Ogden_cant_rule_out_Rashford_leaving_Man_Utd_in_January.jpg",
+      "byline": null,
       "kind": "offfield",
       "kindLabel": "Off the field",
-      "teams": [
-        "Cabo Verde",
-        "Brazil",
-        "Argentina"
-      ],
-      "players": [
-        "Leonel Flores",
-        "Facundo Herrera",
-        "Santiago Espíndola",
-        "Breno Bidon",
-        "Arthur Dias",
-        "Achraf Hakimi"
-      ],
-      "score": 143
-    },
-    {
-      "id": "50907446",
-      "headline": "Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
-      "description": "There have been some bright spots to celebrate over the course of the year, and the most significant would be the breakout year enjoyed by athletes in the outgoing year across multiple sports, including football.",
-      "published": "2026-12-31T09:34:24Z",
-      "url": "https://www.espn.com/espn/story/_/id/50907446/nigeria-breakout-stars-2026-usor-bassey-ajayi-bright-lights-gloom",
-      "image": "https://a.espncdn.com/photo/2026/1229/r1765190_1296x729_16-9.jpg",
-      "byline": "Colin Udoh",
-      "kind": "celebration",
-      "kindLabel": "Celebration",
       "teams": [
         "Cabo Verde"
       ],
       "players": [
-        "Moses Usor",
-        "Charles Bassey",
+        "Marcus Rashford",
+        "Achraf Hakimi"
+      ],
+      "score": 144
+    },
+    {
+      "id": "50929049",
+      "headline": "Daniel Farke signs new contract at high-flying Leeds United",
+      "description": "Leeds United manager Daniel Farke has signed a new contract until the summer of 2029.",
+      "published": "2026-12-31T14:11:10Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united",
+      "image": "https://a.espncdn.com/photo/2026/0207/r1611552_1296x729_16-9.jpg",
+      "byline": "PA",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Cabo Verde"
+      ],
+      "players": [
         "Achraf Hakimi"
       ],
       "score": 139
     },
     {
-      "id": "50919001",
-      "headline": "Innovations that could alter soccer's future: A movement equation, turning stats, set-piece focus",
-      "description": "More set-piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
-      "published": "2026-12-31T09:47:34Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765572_1296x729_16-9.jpg",
-      "byline": "Sam Tighe",
+      "id": "50929948",
+      "headline": "Erling Haaland: I gave David Beckham a Man City shirt, 'he wasn't too happy'",
+      "description": "Erling Haaland has revealed that he met David Beckham and presented him with a Manchester City shirt -- but that it wasn't welcomed by the Manchester United legend.",
+      "published": "2026-12-31T16:22:17Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1766022_1296x729_16-9.jpg",
+      "byline": "ESPN",
+      "kind": "news",
+      "kindLabel": "News",
+      "teams": [
+        "Cabo Verde"
+      ],
+      "players": [
+        "Erling Haaland",
+        "Achraf Hakimi"
+      ],
+      "score": 130
+    },
+    {
+      "id": "50929804",
+      "headline": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
+      "description": "Turki Alalshikh says an X post confirming his takeover of Derby is \"fake\" as he continues to be linked with a move for the Championship strugglers.",
+      "published": "2026-12-31T16:11:50Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover",
+      "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
+      "byline": "PA",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
@@ -160,58 +170,57 @@
       "players": [
         "Achraf Hakimi"
       ],
-      "score": 132
+      "score": 130
     },
     {
-      "id": "50865171",
-      "headline": "Chawinga to Vozinha - The 12 players who defined African football in 2026",
-      "description": "These aren't the continent's finest players of 2026, or the most successful, but their individual stories, considered alongside one another, tell the story of the African football year.",
-      "published": "2026-12-31T09:35:56Z",
-      "url": "https://www.espn.com/espn/story/_/id/50865171/chawinga-vozinha-12-players-defined-african-football-2026",
-      "image": "https://a.espncdn.com/photo/2026/0615/r1673689_1296x729_16-9.jpg",
-      "byline": "Ed Dove",
+      "id": "50921183",
+      "headline": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+      "description": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+      "published": "2026-12-31T14:14:25Z",
+      "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics",
+      "image": "https://a.espncdn.com/photo/2026/0813/r1701114_1296x729_16-9.jpg",
+      "byline": "ESPN Staff",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
         "Cabo Verde",
-        "Senegal",
-        "Egypt",
-        "South Africa",
-        "Morocco"
+        "Belgium"
       ],
       "players": [
-        "Sadio Mané",
-        "Mohamed Salah",
-        "Vozinha",
-        "Temwa Chawinga",
-        "Michaely Kyria Bihina",
-        "Monique Ngock",
-        "Teboho Mokoena",
-        "Yan Diomande",
-        "Ayyoub Bouaddi",
+        "Travis Kelce",
+        "LeBron James",
+        "Patrick Mahomes",
+        "Folarin Balogun",
+        "Donovan Mitchell",
+        "Bam Adebayo",
+        "A'ja Wilson",
+        "Micah Parsons",
+        "Jack Hughes",
+        "Ceyair Wright",
+        "Russell Wilson",
+        "Anthony Davis",
         "Achraf Hakimi"
       ],
-      "score": 132
+      "score": 127
     },
     {
-      "id": "50918294",
-      "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
-      "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion race.",
-      "published": "2026-12-31T09:33:19Z",
-      "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
-      "byline": "Ed Dove",
+      "id": "50929013",
+      "headline": "Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
+      "description": "Kobbie Mainoo has been praised as \"one of the best\" midfielders in the world by Manchester United head coach Mauricio Pochettino.",
+      "published": "2026-12-31T14:06:39Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1766006_1296x729_16-9.jpg",
+      "byline": "ESPN",
       "kind": "news",
       "kindLabel": "News",
       "teams": [
         "Cabo Verde"
       ],
       "players": [
-        "Jordan Ayew",
-        "Japhet Tanganga",
+        "Kobbie Mainoo",
         "Achraf Hakimi"
       ],
-      "score": 132
+      "score": 127
     },
     {
       "id": "50910019",
@@ -228,7 +237,7 @@
         "Bosnia"
       ],
       "players": [],
-      "score": 127
+      "score": 116
     },
     {
       "id": "50909273",
@@ -246,7 +255,7 @@
       "players": [
         "Folarin Balogun"
       ],
-      "score": 123
+      "score": 112
     },
     {
       "id": "50903442",
@@ -264,7 +273,23 @@
       "players": [
         "Cristiano Ronaldo"
       ],
-      "score": 71
+      "score": 60
+    },
+    {
+      "id": "50894950",
+      "headline": "Tony Popovic steps down as Socceroos boss: 'The greatest honour of my coaching career'",
+      "description": "The Socceroos are without a coach after Football Australia confirmed on Monday that out-of-contract Tony Popovic will depart his role and take up a new position in club football.",
+      "published": "2026-12-28T01:26:04Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50894950/tony-popovic-steps-socceroos-boss",
+      "image": "https://a.espncdn.com/photo/2025/0604/r1502564_1296x729_16-9.jpg",
+      "byline": "Joey Lynch",
+      "kind": "offfield",
+      "kindLabel": "Off the field",
+      "teams": [
+        "Australia"
+      ],
+      "players": [],
+      "score": 32
     },
     {
       "id": "50871895",
@@ -282,23 +307,7 @@
         "Ademola Lookman",
         "Asisat Oshoala"
       ],
-      "score": 36
-    },
-    {
-      "id": "50894950",
-      "headline": "Tony Popovic steps down as Socceroos boss: 'The greatest honour of my coaching career'",
-      "description": "The Socceroos are without a coach after Football Australia confirmed on Monday that out-of-contract Tony Popovic will depart his role and take up a new position in club football.",
-      "published": "2026-12-28T01:26:04Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50894950/tony-popovic-steps-socceroos-boss",
-      "image": "https://a.espncdn.com/photo/2025/0604/r1502564_1296x729_16-9.jpg",
-      "byline": "Joey Lynch",
-      "kind": "offfield",
-      "kindLabel": "Off the field",
-      "teams": [
-        "Australia"
-      ],
-      "players": [],
-      "score": 32
+      "score": 29
     },
     {
       "id": "50887469",
@@ -846,23 +855,6 @@
       "kindLabel": "News",
       "teams": [
         "Germany"
-      ],
-      "players": [],
-      "score": 10
-    },
-    {
-      "id": "50479233",
-      "headline": "Stars set Singapore alight as Japan exact revenge on Brazil with dramatic late win",
-      "description": "Japan have exacted revenge over Brazil for their World Cup elimination with a dramatic 3-2 win in Singapore on Saturday.",
-      "published": "2026-11-14T15:24:28Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50479233/japan-revenge-brazil-dramatic-late-win",
-      "image": "https://a.espncdn.com/photo/2026/1114/r1745640_1296x729_16-9.jpg",
-      "byline": "Gabriel Tan",
-      "kind": "news",
-      "kindLabel": "News",
-      "teams": [
-        "Japan",
-        "Brazil"
       ],
       "players": [],
       "score": 10
